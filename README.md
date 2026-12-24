@@ -25,7 +25,7 @@ npm run dev
 
 ## Add a book
 
-Put one file in `public/books/`, named after the book's id: `public/books/daodejing.json`. That is all. The library finds it, in order of file name.
+Put one file in `public/books/`, named after the book's id: `public/books/yijing.json`. That is all. The library finds it, in order of file name.
 
 The format is `judou/1`, described in [`judou-kit/format/SPEC.md`](judou-kit/format/SPEC.md). Run `npm run check-books` before you commit; a book with a problem does not build.
 

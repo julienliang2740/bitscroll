@@ -23,10 +23,12 @@ describe('public/books', () => {
   test('has no problems', () => {
     expect(readBookFolder(BOOKS).problems).toEqual([]);
   });
+});
 
-  test('lists each book with its titles and chapters', () => {
-    const { listings } = readBookFolder(BOOKS);
-    expect(listings.map(({ id }) => id)).toEqual(expect.arrayContaining(['daodejing', 'lunyu', 'yijing']));
+describe("the kit's books", () => {
+  test('are listed with their titles and chapters', () => {
+    const { listings } = readBookFolder('judou-kit/books');
+    expect(listings.map(({ id }) => id)).toEqual(['daodejing', 'lunyu', 'yijing']);
     expect(listings.find(({ id }) => id === 'daodejing')).toEqual({
       id: 'daodejing',
       title: { zh: '道德經', simp: '道德经', pinyin: 'Dào Dé Jīng', en: 'Tao Te Ching' },
