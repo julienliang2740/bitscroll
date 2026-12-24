@@ -1,0 +1,2545 @@
+{
+ "source": "books/yijing.json",
+ "chapters": [
+  {
+   "id": "1",
+   "lines": [
+    {
+     "characters": "乾元亨利貞",
+     "pinyin": [
+      "qián",
+      "yuán",
+      "hēng",
+      "lì",
+      "zhēn"
+     ],
+     "spans": [
+      {
+       "s": 0,
+       "e": 1,
+       "text": "乾",
+       "level": "char",
+       "from": "note",
+       "gloss": "Qián, the hexagram's name",
+       "note": "Heaven, the creative, strength that does not tire."
+      },
+      {
+       "s": 1,
+       "e": 2,
+       "text": "元",
+       "level": "char",
+       "from": "note",
+       "gloss": "primal, originating; great"
+      },
+      {
+       "s": 1,
+       "e": 3,
+       "text": "元亨",
+       "level": "word",
+       "from": "note",
+       "gloss": "great success"
+      },
+      {
+       "s": 1,
+       "e": 5,
+       "text": "元亨利貞",
+       "level": "phrase",
+       "from": "note",
+       "gloss": "primal, prevailing, beneficial, steadfast",
+       "note": "Two readings. As four virtues, the later Confucian reading. Or as two phrases, 'great success; favourable to hold firm', which is closer to the early divination text."
+      },
+      {
+       "s": 2,
+       "e": 3,
+       "text": "亨",
+       "level": "char",
+       "from": "note",
+       "gloss": "to go through smoothly; success",
+       "note": "In the earliest layer it may mean a ritual offering (享)."
+      },
+      {
+       "s": 3,
+       "e": 4,
+       "text": "利",
+       "level": "char",
+       "from": "glossary",
+       "gloss": "favourable, beneficial"
+      },
+      {
+       "s": 3,
+       "e": 5,
+       "text": "利貞",
+       "level": "word",
+       "from": "note",
+       "gloss": "favourable to stay steadfast"
+      },
+      {
+       "s": 4,
+       "e": 5,
+       "text": "貞",
+       "level": "char",
+       "from": "note",
+       "gloss": "steadfast, correct",
+       "note": "Its oldest sense is 'to divine, to put a question to the oracle'."
+      }
+     ],
+     "ladders": [
+      [
+       {
+        "level": "char",
+        "s": 0,
+        "e": 1,
+        "text": "乾"
+       },
+       {
+        "level": "line",
+        "s": 0,
+        "e": 5,
+        "text": "乾元亨利貞"
+       }
+      ],
+      [
+       {
+        "level": "char",
+        "s": 1,
+        "e": 2,
+        "text": "元"
+       },
+       {
+        "level": "word",
+        "s": 1,
+        "e": 3,
+        "text": "元亨"
+       },
+       {
+        "level": "phrase",
+        "s": 1,
+        "e": 5,
+        "text": "元亨利貞"
+       },
+       {
+        "level": "line",
+        "s": 0,
+        "e": 5,
+        "text": "乾元亨利貞"
+       }
+      ],
+      [
+       {
+        "level": "char",
+        "s": 2,
+        "e": 3,
+        "text": "亨"
+       },
+       {
+        "level": "word",
+        "s": 1,
+        "e": 3,
+        "text": "元亨"
+       },
+       {
+        "level": "phrase",
+        "s": 1,
+        "e": 5,
+        "text": "元亨利貞"
+       },
+       {
+        "level": "line",
+        "s": 0,
+        "e": 5,
+        "text": "乾元亨利貞"
+       }
+      ],
+      [
+       {
+        "level": "char",
+        "s": 3,
+        "e": 4,
+        "text": "利"
+       },
+       {
+        "level": "word",
+        "s": 3,
+        "e": 5,
+        "text": "利貞"
+       },
+       {
+        "level": "phrase",
+        "s": 1,
+        "e": 5,
+        "text": "元亨利貞"
+       },
+       {
+        "level": "line",
+        "s": 0,
+        "e": 5,
+        "text": "乾元亨利貞"
+       }
+      ],
+      [
+       {
+        "level": "char",
+        "s": 4,
+        "e": 5,
+        "text": "貞"
+       },
+       {
+        "level": "word",
+        "s": 3,
+        "e": 5,
+        "text": "利貞"
+       },
+       {
+        "level": "phrase",
+        "s": 1,
+        "e": 5,
+        "text": "元亨利貞"
+       },
+       {
+        "level": "line",
+        "s": 0,
+        "e": 5,
+        "text": "乾元亨利貞"
+       }
+      ]
+     ],
+     "parts": [
+      "元亨利貞@1",
+      "元亨@1",
+      "利貞@3"
+     ]
+    },
+    {
+     "characters": "初九潛龍勿用",
+     "pinyin": [
+      "chū",
+      "jiǔ",
+      "qián",
+      "lóng",
+      "wù",
+      "yòng"
+     ],
+     "spans": [
+      {
+       "s": 0,
+       "e": 1,
+       "text": "初",
+       "level": "char",
+       "from": "note",
+       "gloss": "first, beginning"
+      },
+      {
+       "s": 0,
+       "e": 2,
+       "text": "初九",
+       "level": "word",
+       "from": "glossary",
+       "gloss": "nine at the beginning: the bottom line",
+       "note": "Lines are counted from the bottom up. 初 is the first, 上 is the top."
+      },
+      {
+       "s": 1,
+       "e": 2,
+       "text": "九",
+       "level": "char",
+       "from": "glossary",
+       "gloss": "nine: a solid (yang) line",
+       "note": "Each line statement opens with its position and type. 九 marks a yang line, 六 a yin line."
+      },
+      {
+       "s": 2,
+       "e": 3,
+       "text": "潛",
+       "level": "char",
+       "from": "note",
+       "gloss": "submerged, hidden"
+      },
+      {
+       "s": 2,
+       "e": 4,
+       "text": "潛龍",
+       "level": "word",
+       "from": "note",
+       "gloss": "a hidden dragon",
+       "note": "Ability that is real but not yet ready to show itself."
+      },
+      {
+       "s": 3,
+       "e": 4,
+       "text": "龍",
+       "level": "char",
+       "from": "glossary",
+       "gloss": "dragon",
+       "note": "The dragon stands for yang energy and for the person of ability, whose situation changes from line to line."
+      },
+      {
+       "s": 4,
+       "e": 5,
+       "text": "勿",
+       "level": "char",
+       "from": "note",
+       "gloss": "do not"
+      },
+      {
+       "s": 4,
+       "e": 6,
+       "text": "勿用",
+       "level": "word",
+       "from": "note",
+       "gloss": "do not act"
+      },
+      {
+       "s": 5,
+       "e": 6,
+       "text": "用",
+       "level": "char",
+       "from": "note",
+       "gloss": "to use, to act"
+      }
+     ],
+     "ladders": [
+      [
+       {
+        "level": "char",
+        "s": 0,
+        "e": 1,
+        "text": "初"
+       },
+       {
+        "level": "word",
+        "s": 0,
+        "e": 2,
+        "text": "初九"
+       },
+       {
+        "level": "line",
+        "s": 0,
+        "e": 6,
+        "text": "初九潛龍勿用"
+       }
+      ],
+      [
+       {
+        "level": "char",
+        "s": 1,
+        "e": 2,
+        "text": "九"
+       },
+       {
+        "level": "word",
+        "s": 0,
+        "e": 2,
+        "text": "初九"
+       },
+       {
+        "level": "line",
+        "s": 0,
+        "e": 6,
+        "text": "初九潛龍勿用"
+       }
+      ],
+      [
+       {
+        "level": "char",
+        "s": 2,
+        "e": 3,
+        "text": "潛"
+       },
+       {
+        "level": "word",
+        "s": 2,
+        "e": 4,
+        "text": "潛龍"
+       },
+       {
+        "level": "line",
+        "s": 0,
+        "e": 6,
+        "text": "初九潛龍勿用"
+       }
+      ],
+      [
+       {
+        "level": "char",
+        "s": 3,
+        "e": 4,
+        "text": "龍"
+       },
+       {
+        "level": "word",
+        "s": 2,
+        "e": 4,
+        "text": "潛龍"
+       },
+       {
+        "level": "line",
+        "s": 0,
+        "e": 6,
+        "text": "初九潛龍勿用"
+       }
+      ],
+      [
+       {
+        "level": "char",
+        "s": 4,
+        "e": 5,
+        "text": "勿"
+       },
+       {
+        "level": "word",
+        "s": 4,
+        "e": 6,
+        "text": "勿用"
+       },
+       {
+        "level": "line",
+        "s": 0,
+        "e": 6,
+        "text": "初九潛龍勿用"
+       }
+      ],
+      [
+       {
+        "level": "char",
+        "s": 5,
+        "e": 6,
+        "text": "用"
+       },
+       {
+        "level": "word",
+        "s": 4,
+        "e": 6,
+        "text": "勿用"
+       },
+       {
+        "level": "line",
+        "s": 0,
+        "e": 6,
+        "text": "初九潛龍勿用"
+       }
+      ]
+     ],
+     "parts": [
+      "初九@0",
+      "潛龍@2",
+      "勿用@4"
+     ]
+    },
+    {
+     "characters": "九二見龍在田利見大人",
+     "pinyin": [
+      "jiǔ",
+      "èr",
+      "xiàn",
+      "lóng",
+      "zài",
+      "tián",
+      "lì",
+      "jiàn",
+      "dà",
+      "rén"
+     ],
+     "spans": [
+      {
+       "s": 0,
+       "e": 1,
+       "text": "九",
+       "level": "char",
+       "from": "glossary",
+       "gloss": "nine: a solid (yang) line",
+       "note": "Each line statement opens with its position and type. 九 marks a yang line, 六 a yin line."
+      },
+      {
+       "s": 0,
+       "e": 2,
+       "text": "九二",
+       "level": "word",
+       "from": "glossary",
+       "gloss": "nine in the second place"
+      },
+      {
+       "s": 1,
+       "e": 2,
+       "text": "二",
+       "level": "char",
+       "from": "note",
+       "gloss": "two, second"
+      },
+      {
+       "s": 2,
+       "e": 3,
+       "text": "見",
+       "level": "char",
+       "from": "note",
+       "gloss": "to appear",
+       "note": "Read xiàn, an early way of writing 現. The second 見 in this line is jiàn, 'to see'."
+      },
+      {
+       "s": 2,
+       "e": 4,
+       "text": "見龍",
+       "level": "word",
+       "from": "note",
+       "gloss": "the dragon appears"
+      },
+      {
+       "s": 2,
+       "e": 6,
+       "text": "見龍在田",
+       "level": "phrase",
+       "from": "note",
+       "gloss": "the dragon appears in the field"
+      },
+      {
+       "s": 3,
+       "e": 4,
+       "text": "龍",
+       "level": "char",
+       "from": "glossary",
+       "gloss": "dragon",
+       "note": "The dragon stands for yang energy and for the person of ability, whose situation changes from line to line."
+      },
+      {
+       "s": 4,
+       "e": 5,
+       "text": "在",
+       "level": "char",
+       "from": "glossary",
+       "gloss": "at, in, on"
+      },
+      {
+       "s": 4,
+       "e": 6,
+       "text": "在田",
+       "level": "word",
+       "from": "note",
+       "gloss": "in the field"
+      },
+      {
+       "s": 5,
+       "e": 6,
+       "text": "田",
+       "level": "char",
+       "from": "note",
+       "gloss": "field"
+      },
+      {
+       "s": 6,
+       "e": 7,
+       "text": "利",
+       "level": "char",
+       "from": "glossary",
+       "gloss": "favourable, beneficial"
+      },
+      {
+       "s": 6,
+       "e": 10,
+       "text": "利見大人",
+       "level": "phrase",
+       "from": "glossary",
+       "gloss": "it is favourable to see the great person"
+      },
+      {
+       "s": 7,
+       "e": 8,
+       "text": "見",
+       "level": "char",
+       "from": "note",
+       "gloss": "to see, to meet",
+       "note": "Read jiàn."
+      },
+      {
+       "s": 8,
+       "e": 9,
+       "text": "大",
+       "level": "char",
+       "from": "glossary",
+       "gloss": "great, big"
+      },
+      {
+       "s": 8,
+       "e": 10,
+       "text": "大人",
+       "level": "word",
+       "from": "glossary",
+       "gloss": "the great person: someone of high standing or great virtue"
+      },
+      {
+       "s": 9,
+       "e": 10,
+       "text": "人",
+       "level": "char",
+       "from": "glossary",
+       "gloss": "person"
+      }
+     ],
+     "ladders": [
+      [
+       {
+        "level": "char",
+        "s": 0,
+        "e": 1,
+        "text": "九"
+       },
+       {
+        "level": "word",
+        "s": 0,
+        "e": 2,
+        "text": "九二"
+       },
+       {
+        "level": "line",
+        "s": 0,
+        "e": 10,
+        "text": "九二見龍在田利見大人"
+       }
+      ],
+      [
+       {
+        "level": "char",
+        "s": 1,
+        "e": 2,
+        "text": "二"
+       },
+       {
+        "level": "word",
+        "s": 0,
+        "e": 2,
+        "text": "九二"
+       },
+       {
+        "level": "line",
+        "s": 0,
+        "e": 10,
+        "text": "九二見龍在田利見大人"
+       }
+      ],
+      [
+       {
+        "level": "char",
+        "s": 2,
+        "e": 3,
+        "text": "見"
+       },
+       {
+        "level": "word",
+        "s": 2,
+        "e": 4,
+        "text": "見龍"
+       },
+       {
+        "level": "phrase",
+        "s": 2,
+        "e": 6,
+        "text": "見龍在田"
+       },
+       {
+        "level": "line",
+        "s": 0,
+        "e": 10,
+        "text": "九二見龍在田利見大人"
+       }
+      ],
+      [
+       {
+        "level": "char",
+        "s": 3,
+        "e": 4,
+        "text": "龍"
+       },
+       {
+        "level": "word",
+        "s": 2,
+        "e": 4,
+        "text": "見龍"
+       },
+       {
+        "level": "phrase",
+        "s": 2,
+        "e": 6,
+        "text": "見龍在田"
+       },
+       {
+        "level": "line",
+        "s": 0,
+        "e": 10,
+        "text": "九二見龍在田利見大人"
+       }
+      ],
+      [
+       {
+        "level": "char",
+        "s": 4,
+        "e": 5,
+        "text": "在"
+       },
+       {
+        "level": "word",
+        "s": 4,
+        "e": 6,
+        "text": "在田"
+       },
+       {
+        "level": "phrase",
+        "s": 2,
+        "e": 6,
+        "text": "見龍在田"
+       },
+       {
+        "level": "line",
+        "s": 0,
+        "e": 10,
+        "text": "九二見龍在田利見大人"
+       }
+      ],
+      [
+       {
+        "level": "char",
+        "s": 5,
+        "e": 6,
+        "text": "田"
+       },
+       {
+        "level": "word",
+        "s": 4,
+        "e": 6,
+        "text": "在田"
+       },
+       {
+        "level": "phrase",
+        "s": 2,
+        "e": 6,
+        "text": "見龍在田"
+       },
+       {
+        "level": "line",
+        "s": 0,
+        "e": 10,
+        "text": "九二見龍在田利見大人"
+       }
+      ],
+      [
+       {
+        "level": "char",
+        "s": 6,
+        "e": 7,
+        "text": "利"
+       },
+       {
+        "level": "phrase",
+        "s": 6,
+        "e": 10,
+        "text": "利見大人"
+       },
+       {
+        "level": "line",
+        "s": 0,
+        "e": 10,
+        "text": "九二見龍在田利見大人"
+       }
+      ],
+      [
+       {
+        "level": "char",
+        "s": 7,
+        "e": 8,
+        "text": "見"
+       },
+       {
+        "level": "phrase",
+        "s": 6,
+        "e": 10,
+        "text": "利見大人"
+       },
+       {
+        "level": "line",
+        "s": 0,
+        "e": 10,
+        "text": "九二見龍在田利見大人"
+       }
+      ],
+      [
+       {
+        "level": "char",
+        "s": 8,
+        "e": 9,
+        "text": "大"
+       },
+       {
+        "level": "word",
+        "s": 8,
+        "e": 10,
+        "text": "大人"
+       },
+       {
+        "level": "phrase",
+        "s": 6,
+        "e": 10,
+        "text": "利見大人"
+       },
+       {
+        "level": "line",
+        "s": 0,
+        "e": 10,
+        "text": "九二見龍在田利見大人"
+       }
+      ],
+      [
+       {
+        "level": "char",
+        "s": 9,
+        "e": 10,
+        "text": "人"
+       },
+       {
+        "level": "word",
+        "s": 8,
+        "e": 10,
+        "text": "大人"
+       },
+       {
+        "level": "phrase",
+        "s": 6,
+        "e": 10,
+        "text": "利見大人"
+       },
+       {
+        "level": "line",
+        "s": 0,
+        "e": 10,
+        "text": "九二見龍在田利見大人"
+       }
+      ]
+     ],
+     "parts": [
+      "九二@0",
+      "見龍在田@2",
+      "見龍@2",
+      "在田@4",
+      "利見大人@6",
+      "大人@8"
+     ]
+    },
+    {
+     "characters": "九三君子終日乾乾夕惕若厲無咎",
+     "pinyin": [
+      "jiǔ",
+      "sān",
+      "jūn",
+      "zǐ",
+      "zhōng",
+      "rì",
+      "qián",
+      "qián",
+      "xī",
+      "tì",
+      "ruò",
+      "lì",
+      "wú",
+      "jiù"
+     ],
+     "spans": [
+      {
+       "s": 0,
+       "e": 1,
+       "text": "九",
+       "level": "char",
+       "from": "glossary",
+       "gloss": "nine: a solid (yang) line",
+       "note": "Each line statement opens with its position and type. 九 marks a yang line, 六 a yin line."
+      },
+      {
+       "s": 0,
+       "e": 2,
+       "text": "九三",
+       "level": "word",
+       "from": "glossary",
+       "gloss": "nine in the third place"
+      },
+      {
+       "s": 1,
+       "e": 2,
+       "text": "三",
+       "level": "char",
+       "from": "note",
+       "gloss": "three, third"
+      },
+      {
+       "s": 2,
+       "e": 3,
+       "text": "君",
+       "level": "char",
+       "from": "glossary",
+       "gloss": "lord, ruler"
+      },
+      {
+       "s": 2,
+       "e": 4,
+       "text": "君子",
+       "level": "word",
+       "from": "glossary",
+       "gloss": "the noble person"
+      },
+      {
+       "s": 2,
+       "e": 8,
+       "text": "君子終日乾乾",
+       "level": "phrase",
+       "from": "note",
+       "gloss": "the noble one strives all day long"
+      },
+      {
+       "s": 3,
+       "e": 4,
+       "text": "子",
+       "level": "char",
+       "from": "glossary",
+       "gloss": "son; a respected person"
+      },
+      {
+       "s": 4,
+       "e": 5,
+       "text": "終",
+       "level": "char",
+       "from": "glossary",
+       "gloss": "end; all the way through"
+      },
+      {
+       "s": 4,
+       "e": 6,
+       "text": "終日",
+       "level": "word",
+       "from": "note",
+       "gloss": "all day long"
+      },
+      {
+       "s": 5,
+       "e": 6,
+       "text": "日",
+       "level": "char",
+       "from": "glossary",
+       "gloss": "day; sun"
+      },
+      {
+       "s": 6,
+       "e": 7,
+       "text": "乾",
+       "level": "char",
+       "from": "glossary",
+       "gloss": "Qián; strong, tirelessly active"
+      },
+      {
+       "s": 6,
+       "e": 8,
+       "text": "乾乾",
+       "level": "word",
+       "from": "note",
+       "gloss": "striving without rest",
+       "note": "Doubling a word makes it descriptive: 'ever so active'."
+      },
+      {
+       "s": 7,
+       "e": 8,
+       "text": "乾",
+       "level": "char",
+       "from": "glossary",
+       "gloss": "Qián; strong, tirelessly active"
+      },
+      {
+       "s": 8,
+       "e": 9,
+       "text": "夕",
+       "level": "char",
+       "from": "note",
+       "gloss": "evening, nightfall"
+      },
+      {
+       "s": 8,
+       "e": 11,
+       "text": "夕惕若",
+       "level": "phrase",
+       "from": "note",
+       "gloss": "at nightfall, still wary"
+      },
+      {
+       "s": 9,
+       "e": 10,
+       "text": "惕",
+       "level": "char",
+       "from": "note",
+       "gloss": "wary, alert"
+      },
+      {
+       "s": 10,
+       "e": 11,
+       "text": "若",
+       "level": "char",
+       "from": "note",
+       "gloss": "in such a manner (suffix)",
+       "note": "Attached to a descriptive word, like English '-ly'."
+      },
+      {
+       "s": 11,
+       "e": 12,
+       "text": "厲",
+       "level": "char",
+       "from": "note",
+       "gloss": "danger, a harsh situation"
+      },
+      {
+       "s": 12,
+       "e": 13,
+       "text": "無",
+       "level": "char",
+       "from": "glossary",
+       "gloss": "without, no"
+      },
+      {
+       "s": 12,
+       "e": 14,
+       "text": "無咎",
+       "level": "word",
+       "from": "glossary",
+       "gloss": "no blame",
+       "note": "A standard verdict: no harm or fault results. The received text writes 无 for 無."
+      },
+      {
+       "s": 13,
+       "e": 14,
+       "text": "咎",
+       "level": "char",
+       "from": "glossary",
+       "gloss": "blame, fault"
+      }
+     ],
+     "ladders": [
+      [
+       {
+        "level": "char",
+        "s": 0,
+        "e": 1,
+        "text": "九"
+       },
+       {
+        "level": "word",
+        "s": 0,
+        "e": 2,
+        "text": "九三"
+       },
+       {
+        "level": "line",
+        "s": 0,
+        "e": 14,
+        "text": "九三君子終日乾乾夕惕若厲無咎"
+       }
+      ],
+      [
+       {
+        "level": "char",
+        "s": 1,
+        "e": 2,
+        "text": "三"
+       },
+       {
+        "level": "word",
+        "s": 0,
+        "e": 2,
+        "text": "九三"
+       },
+       {
+        "level": "line",
+        "s": 0,
+        "e": 14,
+        "text": "九三君子終日乾乾夕惕若厲無咎"
+       }
+      ],
+      [
+       {
+        "level": "char",
+        "s": 2,
+        "e": 3,
+        "text": "君"
+       },
+       {
+        "level": "word",
+        "s": 2,
+        "e": 4,
+        "text": "君子"
+       },
+       {
+        "level": "phrase",
+        "s": 2,
+        "e": 8,
+        "text": "君子終日乾乾"
+       },
+       {
+        "level": "line",
+        "s": 0,
+        "e": 14,
+        "text": "九三君子終日乾乾夕惕若厲無咎"
+       }
+      ],
+      [
+       {
+        "level": "char",
+        "s": 3,
+        "e": 4,
+        "text": "子"
+       },
+       {
+        "level": "word",
+        "s": 2,
+        "e": 4,
+        "text": "君子"
+       },
+       {
+        "level": "phrase",
+        "s": 2,
+        "e": 8,
+        "text": "君子終日乾乾"
+       },
+       {
+        "level": "line",
+        "s": 0,
+        "e": 14,
+        "text": "九三君子終日乾乾夕惕若厲無咎"
+       }
+      ],
+      [
+       {
+        "level": "char",
+        "s": 4,
+        "e": 5,
+        "text": "終"
+       },
+       {
+        "level": "word",
+        "s": 4,
+        "e": 6,
+        "text": "終日"
+       },
+       {
+        "level": "phrase",
+        "s": 2,
+        "e": 8,
+        "text": "君子終日乾乾"
+       },
+       {
+        "level": "line",
+        "s": 0,
+        "e": 14,
+        "text": "九三君子終日乾乾夕惕若厲無咎"
+       }
+      ],
+      [
+       {
+        "level": "char",
+        "s": 5,
+        "e": 6,
+        "text": "日"
+       },
+       {
+        "level": "word",
+        "s": 4,
+        "e": 6,
+        "text": "終日"
+       },
+       {
+        "level": "phrase",
+        "s": 2,
+        "e": 8,
+        "text": "君子終日乾乾"
+       },
+       {
+        "level": "line",
+        "s": 0,
+        "e": 14,
+        "text": "九三君子終日乾乾夕惕若厲無咎"
+       }
+      ],
+      [
+       {
+        "level": "char",
+        "s": 6,
+        "e": 7,
+        "text": "乾"
+       },
+       {
+        "level": "word",
+        "s": 6,
+        "e": 8,
+        "text": "乾乾"
+       },
+       {
+        "level": "phrase",
+        "s": 2,
+        "e": 8,
+        "text": "君子終日乾乾"
+       },
+       {
+        "level": "line",
+        "s": 0,
+        "e": 14,
+        "text": "九三君子終日乾乾夕惕若厲無咎"
+       }
+      ],
+      [
+       {
+        "level": "char",
+        "s": 7,
+        "e": 8,
+        "text": "乾"
+       },
+       {
+        "level": "word",
+        "s": 6,
+        "e": 8,
+        "text": "乾乾"
+       },
+       {
+        "level": "phrase",
+        "s": 2,
+        "e": 8,
+        "text": "君子終日乾乾"
+       },
+       {
+        "level": "line",
+        "s": 0,
+        "e": 14,
+        "text": "九三君子終日乾乾夕惕若厲無咎"
+       }
+      ],
+      [
+       {
+        "level": "char",
+        "s": 8,
+        "e": 9,
+        "text": "夕"
+       },
+       {
+        "level": "phrase",
+        "s": 8,
+        "e": 11,
+        "text": "夕惕若"
+       },
+       {
+        "level": "line",
+        "s": 0,
+        "e": 14,
+        "text": "九三君子終日乾乾夕惕若厲無咎"
+       }
+      ],
+      [
+       {
+        "level": "char",
+        "s": 9,
+        "e": 10,
+        "text": "惕"
+       },
+       {
+        "level": "phrase",
+        "s": 8,
+        "e": 11,
+        "text": "夕惕若"
+       },
+       {
+        "level": "line",
+        "s": 0,
+        "e": 14,
+        "text": "九三君子終日乾乾夕惕若厲無咎"
+       }
+      ],
+      [
+       {
+        "level": "char",
+        "s": 10,
+        "e": 11,
+        "text": "若"
+       },
+       {
+        "level": "phrase",
+        "s": 8,
+        "e": 11,
+        "text": "夕惕若"
+       },
+       {
+        "level": "line",
+        "s": 0,
+        "e": 14,
+        "text": "九三君子終日乾乾夕惕若厲無咎"
+       }
+      ],
+      [
+       {
+        "level": "char",
+        "s": 11,
+        "e": 12,
+        "text": "厲"
+       },
+       {
+        "level": "line",
+        "s": 0,
+        "e": 14,
+        "text": "九三君子終日乾乾夕惕若厲無咎"
+       }
+      ],
+      [
+       {
+        "level": "char",
+        "s": 12,
+        "e": 13,
+        "text": "無"
+       },
+       {
+        "level": "word",
+        "s": 12,
+        "e": 14,
+        "text": "無咎"
+       },
+       {
+        "level": "line",
+        "s": 0,
+        "e": 14,
+        "text": "九三君子終日乾乾夕惕若厲無咎"
+       }
+      ],
+      [
+       {
+        "level": "char",
+        "s": 13,
+        "e": 14,
+        "text": "咎"
+       },
+       {
+        "level": "word",
+        "s": 12,
+        "e": 14,
+        "text": "無咎"
+       },
+       {
+        "level": "line",
+        "s": 0,
+        "e": 14,
+        "text": "九三君子終日乾乾夕惕若厲無咎"
+       }
+      ]
+     ],
+     "parts": [
+      "九三@0",
+      "君子終日乾乾@2",
+      "君子@2",
+      "終日@4",
+      "乾乾@6",
+      "夕惕若@8",
+      "無咎@12"
+     ]
+    },
+    {
+     "characters": "九四或躍在淵無咎",
+     "pinyin": [
+      "jiǔ",
+      "sì",
+      "huò",
+      "yuè",
+      "zài",
+      "yuān",
+      "wú",
+      "jiù"
+     ],
+     "spans": [
+      {
+       "s": 0,
+       "e": 1,
+       "text": "九",
+       "level": "char",
+       "from": "glossary",
+       "gloss": "nine: a solid (yang) line",
+       "note": "Each line statement opens with its position and type. 九 marks a yang line, 六 a yin line."
+      },
+      {
+       "s": 0,
+       "e": 2,
+       "text": "九四",
+       "level": "word",
+       "from": "glossary",
+       "gloss": "nine in the fourth place"
+      },
+      {
+       "s": 1,
+       "e": 2,
+       "text": "四",
+       "level": "char",
+       "from": "note",
+       "gloss": "four, fourth"
+      },
+      {
+       "s": 2,
+       "e": 3,
+       "text": "或",
+       "level": "char",
+       "from": "note",
+       "gloss": "perhaps, sometimes"
+      },
+      {
+       "s": 2,
+       "e": 6,
+       "text": "或躍在淵",
+       "level": "phrase",
+       "from": "note",
+       "gloss": "it may leap, or remain in the deep",
+       "note": "A moment of testing. The dragon tries a leap but can still drop back to the depths, and either choice is without blame."
+      },
+      {
+       "s": 3,
+       "e": 4,
+       "text": "躍",
+       "level": "char",
+       "from": "note",
+       "gloss": "to leap"
+      },
+      {
+       "s": 4,
+       "e": 5,
+       "text": "在",
+       "level": "char",
+       "from": "glossary",
+       "gloss": "at, in, on"
+      },
+      {
+       "s": 4,
+       "e": 6,
+       "text": "在淵",
+       "level": "word",
+       "from": "note",
+       "gloss": "in the deep"
+      },
+      {
+       "s": 5,
+       "e": 6,
+       "text": "淵",
+       "level": "char",
+       "from": "note",
+       "gloss": "the deep, an abyss of water"
+      },
+      {
+       "s": 6,
+       "e": 7,
+       "text": "無",
+       "level": "char",
+       "from": "glossary",
+       "gloss": "without, no"
+      },
+      {
+       "s": 6,
+       "e": 8,
+       "text": "無咎",
+       "level": "word",
+       "from": "glossary",
+       "gloss": "no blame",
+       "note": "A standard verdict: no harm or fault results. The received text writes 无 for 無."
+      },
+      {
+       "s": 7,
+       "e": 8,
+       "text": "咎",
+       "level": "char",
+       "from": "glossary",
+       "gloss": "blame, fault"
+      }
+     ],
+     "ladders": [
+      [
+       {
+        "level": "char",
+        "s": 0,
+        "e": 1,
+        "text": "九"
+       },
+       {
+        "level": "word",
+        "s": 0,
+        "e": 2,
+        "text": "九四"
+       },
+       {
+        "level": "line",
+        "s": 0,
+        "e": 8,
+        "text": "九四或躍在淵無咎"
+       }
+      ],
+      [
+       {
+        "level": "char",
+        "s": 1,
+        "e": 2,
+        "text": "四"
+       },
+       {
+        "level": "word",
+        "s": 0,
+        "e": 2,
+        "text": "九四"
+       },
+       {
+        "level": "line",
+        "s": 0,
+        "e": 8,
+        "text": "九四或躍在淵無咎"
+       }
+      ],
+      [
+       {
+        "level": "char",
+        "s": 2,
+        "e": 3,
+        "text": "或"
+       },
+       {
+        "level": "phrase",
+        "s": 2,
+        "e": 6,
+        "text": "或躍在淵"
+       },
+       {
+        "level": "line",
+        "s": 0,
+        "e": 8,
+        "text": "九四或躍在淵無咎"
+       }
+      ],
+      [
+       {
+        "level": "char",
+        "s": 3,
+        "e": 4,
+        "text": "躍"
+       },
+       {
+        "level": "phrase",
+        "s": 2,
+        "e": 6,
+        "text": "或躍在淵"
+       },
+       {
+        "level": "line",
+        "s": 0,
+        "e": 8,
+        "text": "九四或躍在淵無咎"
+       }
+      ],
+      [
+       {
+        "level": "char",
+        "s": 4,
+        "e": 5,
+        "text": "在"
+       },
+       {
+        "level": "word",
+        "s": 4,
+        "e": 6,
+        "text": "在淵"
+       },
+       {
+        "level": "phrase",
+        "s": 2,
+        "e": 6,
+        "text": "或躍在淵"
+       },
+       {
+        "level": "line",
+        "s": 0,
+        "e": 8,
+        "text": "九四或躍在淵無咎"
+       }
+      ],
+      [
+       {
+        "level": "char",
+        "s": 5,
+        "e": 6,
+        "text": "淵"
+       },
+       {
+        "level": "word",
+        "s": 4,
+        "e": 6,
+        "text": "在淵"
+       },
+       {
+        "level": "phrase",
+        "s": 2,
+        "e": 6,
+        "text": "或躍在淵"
+       },
+       {
+        "level": "line",
+        "s": 0,
+        "e": 8,
+        "text": "九四或躍在淵無咎"
+       }
+      ],
+      [
+       {
+        "level": "char",
+        "s": 6,
+        "e": 7,
+        "text": "無"
+       },
+       {
+        "level": "word",
+        "s": 6,
+        "e": 8,
+        "text": "無咎"
+       },
+       {
+        "level": "line",
+        "s": 0,
+        "e": 8,
+        "text": "九四或躍在淵無咎"
+       }
+      ],
+      [
+       {
+        "level": "char",
+        "s": 7,
+        "e": 8,
+        "text": "咎"
+       },
+       {
+        "level": "word",
+        "s": 6,
+        "e": 8,
+        "text": "無咎"
+       },
+       {
+        "level": "line",
+        "s": 0,
+        "e": 8,
+        "text": "九四或躍在淵無咎"
+       }
+      ]
+     ],
+     "parts": [
+      "九四@0",
+      "或躍在淵@2",
+      "在淵@4",
+      "無咎@6"
+     ]
+    },
+    {
+     "characters": "九五飛龍在天利見大人",
+     "pinyin": [
+      "jiǔ",
+      "wǔ",
+      "fēi",
+      "lóng",
+      "zài",
+      "tiān",
+      "lì",
+      "jiàn",
+      "dà",
+      "rén"
+     ],
+     "spans": [
+      {
+       "s": 0,
+       "e": 1,
+       "text": "九",
+       "level": "char",
+       "from": "glossary",
+       "gloss": "nine: a solid (yang) line",
+       "note": "Each line statement opens with its position and type. 九 marks a yang line, 六 a yin line."
+      },
+      {
+       "s": 0,
+       "e": 2,
+       "text": "九五",
+       "level": "word",
+       "from": "glossary",
+       "gloss": "nine in the fifth place",
+       "note": "The fifth line is the ruler's seat. This is why 九五之尊 came to mean the emperor."
+      },
+      {
+       "s": 1,
+       "e": 2,
+       "text": "五",
+       "level": "char",
+       "from": "note",
+       "gloss": "five, fifth"
+      },
+      {
+       "s": 2,
+       "e": 3,
+       "text": "飛",
+       "level": "char",
+       "from": "note",
+       "gloss": "to fly"
+      },
+      {
+       "s": 2,
+       "e": 4,
+       "text": "飛龍",
+       "level": "word",
+       "from": "note",
+       "gloss": "a flying dragon"
+      },
+      {
+       "s": 2,
+       "e": 6,
+       "text": "飛龍在天",
+       "level": "phrase",
+       "from": "note",
+       "gloss": "a flying dragon in the sky",
+       "note": "The high point of the hexagram: ability in its proper place and in full use."
+      },
+      {
+       "s": 3,
+       "e": 4,
+       "text": "龍",
+       "level": "char",
+       "from": "glossary",
+       "gloss": "dragon",
+       "note": "The dragon stands for yang energy and for the person of ability, whose situation changes from line to line."
+      },
+      {
+       "s": 4,
+       "e": 5,
+       "text": "在",
+       "level": "char",
+       "from": "glossary",
+       "gloss": "at, in, on"
+      },
+      {
+       "s": 4,
+       "e": 6,
+       "text": "在天",
+       "level": "word",
+       "from": "note",
+       "gloss": "in the sky"
+      },
+      {
+       "s": 5,
+       "e": 6,
+       "text": "天",
+       "level": "char",
+       "from": "note",
+       "gloss": "sky, heaven"
+      },
+      {
+       "s": 6,
+       "e": 7,
+       "text": "利",
+       "level": "char",
+       "from": "glossary",
+       "gloss": "favourable, beneficial"
+      },
+      {
+       "s": 6,
+       "e": 10,
+       "text": "利見大人",
+       "level": "phrase",
+       "from": "glossary",
+       "gloss": "it is favourable to see the great person"
+      },
+      {
+       "s": 7,
+       "e": 8,
+       "text": "見",
+       "level": "char",
+       "from": "note",
+       "gloss": "to see, to meet",
+       "note": "Read jiàn."
+      },
+      {
+       "s": 8,
+       "e": 9,
+       "text": "大",
+       "level": "char",
+       "from": "glossary",
+       "gloss": "great, big"
+      },
+      {
+       "s": 8,
+       "e": 10,
+       "text": "大人",
+       "level": "word",
+       "from": "glossary",
+       "gloss": "the great person: someone of high standing or great virtue"
+      },
+      {
+       "s": 9,
+       "e": 10,
+       "text": "人",
+       "level": "char",
+       "from": "glossary",
+       "gloss": "person"
+      }
+     ],
+     "ladders": [
+      [
+       {
+        "level": "char",
+        "s": 0,
+        "e": 1,
+        "text": "九"
+       },
+       {
+        "level": "word",
+        "s": 0,
+        "e": 2,
+        "text": "九五"
+       },
+       {
+        "level": "line",
+        "s": 0,
+        "e": 10,
+        "text": "九五飛龍在天利見大人"
+       }
+      ],
+      [
+       {
+        "level": "char",
+        "s": 1,
+        "e": 2,
+        "text": "五"
+       },
+       {
+        "level": "word",
+        "s": 0,
+        "e": 2,
+        "text": "九五"
+       },
+       {
+        "level": "line",
+        "s": 0,
+        "e": 10,
+        "text": "九五飛龍在天利見大人"
+       }
+      ],
+      [
+       {
+        "level": "char",
+        "s": 2,
+        "e": 3,
+        "text": "飛"
+       },
+       {
+        "level": "word",
+        "s": 2,
+        "e": 4,
+        "text": "飛龍"
+       },
+       {
+        "level": "phrase",
+        "s": 2,
+        "e": 6,
+        "text": "飛龍在天"
+       },
+       {
+        "level": "line",
+        "s": 0,
+        "e": 10,
+        "text": "九五飛龍在天利見大人"
+       }
+      ],
+      [
+       {
+        "level": "char",
+        "s": 3,
+        "e": 4,
+        "text": "龍"
+       },
+       {
+        "level": "word",
+        "s": 2,
+        "e": 4,
+        "text": "飛龍"
+       },
+       {
+        "level": "phrase",
+        "s": 2,
+        "e": 6,
+        "text": "飛龍在天"
+       },
+       {
+        "level": "line",
+        "s": 0,
+        "e": 10,
+        "text": "九五飛龍在天利見大人"
+       }
+      ],
+      [
+       {
+        "level": "char",
+        "s": 4,
+        "e": 5,
+        "text": "在"
+       },
+       {
+        "level": "word",
+        "s": 4,
+        "e": 6,
+        "text": "在天"
+       },
+       {
+        "level": "phrase",
+        "s": 2,
+        "e": 6,
+        "text": "飛龍在天"
+       },
+       {
+        "level": "line",
+        "s": 0,
+        "e": 10,
+        "text": "九五飛龍在天利見大人"
+       }
+      ],
+      [
+       {
+        "level": "char",
+        "s": 5,
+        "e": 6,
+        "text": "天"
+       },
+       {
+        "level": "word",
+        "s": 4,
+        "e": 6,
+        "text": "在天"
+       },
+       {
+        "level": "phrase",
+        "s": 2,
+        "e": 6,
+        "text": "飛龍在天"
+       },
+       {
+        "level": "line",
+        "s": 0,
+        "e": 10,
+        "text": "九五飛龍在天利見大人"
+       }
+      ],
+      [
+       {
+        "level": "char",
+        "s": 6,
+        "e": 7,
+        "text": "利"
+       },
+       {
+        "level": "phrase",
+        "s": 6,
+        "e": 10,
+        "text": "利見大人"
+       },
+       {
+        "level": "line",
+        "s": 0,
+        "e": 10,
+        "text": "九五飛龍在天利見大人"
+       }
+      ],
+      [
+       {
+        "level": "char",
+        "s": 7,
+        "e": 8,
+        "text": "見"
+       },
+       {
+        "level": "phrase",
+        "s": 6,
+        "e": 10,
+        "text": "利見大人"
+       },
+       {
+        "level": "line",
+        "s": 0,
+        "e": 10,
+        "text": "九五飛龍在天利見大人"
+       }
+      ],
+      [
+       {
+        "level": "char",
+        "s": 8,
+        "e": 9,
+        "text": "大"
+       },
+       {
+        "level": "word",
+        "s": 8,
+        "e": 10,
+        "text": "大人"
+       },
+       {
+        "level": "phrase",
+        "s": 6,
+        "e": 10,
+        "text": "利見大人"
+       },
+       {
+        "level": "line",
+        "s": 0,
+        "e": 10,
+        "text": "九五飛龍在天利見大人"
+       }
+      ],
+      [
+       {
+        "level": "char",
+        "s": 9,
+        "e": 10,
+        "text": "人"
+       },
+       {
+        "level": "word",
+        "s": 8,
+        "e": 10,
+        "text": "大人"
+       },
+       {
+        "level": "phrase",
+        "s": 6,
+        "e": 10,
+        "text": "利見大人"
+       },
+       {
+        "level": "line",
+        "s": 0,
+        "e": 10,
+        "text": "九五飛龍在天利見大人"
+       }
+      ]
+     ],
+     "parts": [
+      "九五@0",
+      "飛龍在天@2",
+      "飛龍@2",
+      "在天@4",
+      "利見大人@6",
+      "大人@8"
+     ]
+    },
+    {
+     "characters": "上九亢龍有悔",
+     "pinyin": [
+      "shàng",
+      "jiǔ",
+      "kàng",
+      "lóng",
+      "yǒu",
+      "huǐ"
+     ],
+     "spans": [
+      {
+       "s": 0,
+       "e": 1,
+       "text": "上",
+       "level": "char",
+       "from": "note",
+       "gloss": "top, upper"
+      },
+      {
+       "s": 0,
+       "e": 2,
+       "text": "上九",
+       "level": "word",
+       "from": "glossary",
+       "gloss": "nine at the top: the sixth line"
+      },
+      {
+       "s": 1,
+       "e": 2,
+       "text": "九",
+       "level": "char",
+       "from": "glossary",
+       "gloss": "nine: a solid (yang) line",
+       "note": "Each line statement opens with its position and type. 九 marks a yang line, 六 a yin line."
+      },
+      {
+       "s": 2,
+       "e": 3,
+       "text": "亢",
+       "level": "char",
+       "from": "note",
+       "gloss": "overreaching, too high"
+      },
+      {
+       "s": 2,
+       "e": 4,
+       "text": "亢龍",
+       "level": "word",
+       "from": "note",
+       "gloss": "a dragon that has flown too high"
+      },
+      {
+       "s": 3,
+       "e": 4,
+       "text": "龍",
+       "level": "char",
+       "from": "glossary",
+       "gloss": "dragon",
+       "note": "The dragon stands for yang energy and for the person of ability, whose situation changes from line to line."
+      },
+      {
+       "s": 4,
+       "e": 5,
+       "text": "有",
+       "level": "char",
+       "from": "glossary",
+       "gloss": "to have; there is"
+      },
+      {
+       "s": 4,
+       "e": 6,
+       "text": "有悔",
+       "level": "word",
+       "from": "note",
+       "gloss": "there will be regret"
+      },
+      {
+       "s": 5,
+       "e": 6,
+       "text": "悔",
+       "level": "char",
+       "from": "note",
+       "gloss": "regret"
+      }
+     ],
+     "ladders": [
+      [
+       {
+        "level": "char",
+        "s": 0,
+        "e": 1,
+        "text": "上"
+       },
+       {
+        "level": "word",
+        "s": 0,
+        "e": 2,
+        "text": "上九"
+       },
+       {
+        "level": "line",
+        "s": 0,
+        "e": 6,
+        "text": "上九亢龍有悔"
+       }
+      ],
+      [
+       {
+        "level": "char",
+        "s": 1,
+        "e": 2,
+        "text": "九"
+       },
+       {
+        "level": "word",
+        "s": 0,
+        "e": 2,
+        "text": "上九"
+       },
+       {
+        "level": "line",
+        "s": 0,
+        "e": 6,
+        "text": "上九亢龍有悔"
+       }
+      ],
+      [
+       {
+        "level": "char",
+        "s": 2,
+        "e": 3,
+        "text": "亢"
+       },
+       {
+        "level": "word",
+        "s": 2,
+        "e": 4,
+        "text": "亢龍"
+       },
+       {
+        "level": "line",
+        "s": 0,
+        "e": 6,
+        "text": "上九亢龍有悔"
+       }
+      ],
+      [
+       {
+        "level": "char",
+        "s": 3,
+        "e": 4,
+        "text": "龍"
+       },
+       {
+        "level": "word",
+        "s": 2,
+        "e": 4,
+        "text": "亢龍"
+       },
+       {
+        "level": "line",
+        "s": 0,
+        "e": 6,
+        "text": "上九亢龍有悔"
+       }
+      ],
+      [
+       {
+        "level": "char",
+        "s": 4,
+        "e": 5,
+        "text": "有"
+       },
+       {
+        "level": "word",
+        "s": 4,
+        "e": 6,
+        "text": "有悔"
+       },
+       {
+        "level": "line",
+        "s": 0,
+        "e": 6,
+        "text": "上九亢龍有悔"
+       }
+      ],
+      [
+       {
+        "level": "char",
+        "s": 5,
+        "e": 6,
+        "text": "悔"
+       },
+       {
+        "level": "word",
+        "s": 4,
+        "e": 6,
+        "text": "有悔"
+       },
+       {
+        "level": "line",
+        "s": 0,
+        "e": 6,
+        "text": "上九亢龍有悔"
+       }
+      ]
+     ],
+     "parts": [
+      "上九@0",
+      "亢龍@2",
+      "有悔@4"
+     ]
+    },
+    {
+     "characters": "用九見群龍無首吉",
+     "pinyin": [
+      "yòng",
+      "jiǔ",
+      "xiàn",
+      "qún",
+      "lóng",
+      "wú",
+      "shǒu",
+      "jí"
+     ],
+     "spans": [
+      {
+       "s": 0,
+       "e": 1,
+       "text": "用",
+       "level": "char",
+       "from": "note",
+       "gloss": "to use"
+      },
+      {
+       "s": 0,
+       "e": 2,
+       "text": "用九",
+       "level": "word",
+       "from": "note",
+       "gloss": "the use of the nines",
+       "note": "An extra statement found only here and, as 用六, in the second hexagram. It applies when all six lines are changing lines."
+      },
+      {
+       "s": 1,
+       "e": 2,
+       "text": "九",
+       "level": "char",
+       "from": "glossary",
+       "gloss": "nine: a solid (yang) line",
+       "note": "Each line statement opens with its position and type. 九 marks a yang line, 六 a yin line."
+      },
+      {
+       "s": 2,
+       "e": 3,
+       "text": "見",
+       "level": "char",
+       "from": "note",
+       "gloss": "to appear",
+       "note": "Read xiàn, as in line 3."
+      },
+      {
+       "s": 2,
+       "e": 7,
+       "text": "見群龍無首",
+       "level": "phrase",
+       "from": "note",
+       "gloss": "a host of dragons appears, none leading"
+      },
+      {
+       "s": 3,
+       "e": 4,
+       "text": "群",
+       "level": "char",
+       "from": "note",
+       "gloss": "group, flock"
+      },
+      {
+       "s": 3,
+       "e": 5,
+       "text": "群龍",
+       "level": "word",
+       "from": "note",
+       "gloss": "a host of dragons"
+      },
+      {
+       "s": 4,
+       "e": 5,
+       "text": "龍",
+       "level": "char",
+       "from": "glossary",
+       "gloss": "dragon",
+       "note": "The dragon stands for yang energy and for the person of ability, whose situation changes from line to line."
+      },
+      {
+       "s": 5,
+       "e": 6,
+       "text": "無",
+       "level": "char",
+       "from": "glossary",
+       "gloss": "without, no"
+      },
+      {
+       "s": 5,
+       "e": 7,
+       "text": "無首",
+       "level": "word",
+       "from": "note",
+       "gloss": "without a leader"
+      },
+      {
+       "s": 6,
+       "e": 7,
+       "text": "首",
+       "level": "char",
+       "from": "note",
+       "gloss": "head; leader"
+      },
+      {
+       "s": 7,
+       "e": 8,
+       "text": "吉",
+       "level": "char",
+       "from": "glossary",
+       "gloss": "auspicious, good fortune"
+      }
+     ],
+     "ladders": [
+      [
+       {
+        "level": "char",
+        "s": 0,
+        "e": 1,
+        "text": "用"
+       },
+       {
+        "level": "word",
+        "s": 0,
+        "e": 2,
+        "text": "用九"
+       },
+       {
+        "level": "line",
+        "s": 0,
+        "e": 8,
+        "text": "用九見群龍無首吉"
+       }
+      ],
+      [
+       {
+        "level": "char",
+        "s": 1,
+        "e": 2,
+        "text": "九"
+       },
+       {
+        "level": "word",
+        "s": 0,
+        "e": 2,
+        "text": "用九"
+       },
+       {
+        "level": "line",
+        "s": 0,
+        "e": 8,
+        "text": "用九見群龍無首吉"
+       }
+      ],
+      [
+       {
+        "level": "char",
+        "s": 2,
+        "e": 3,
+        "text": "見"
+       },
+       {
+        "level": "phrase",
+        "s": 2,
+        "e": 7,
+        "text": "見群龍無首"
+       },
+       {
+        "level": "line",
+        "s": 0,
+        "e": 8,
+        "text": "用九見群龍無首吉"
+       }
+      ],
+      [
+       {
+        "level": "char",
+        "s": 3,
+        "e": 4,
+        "text": "群"
+       },
+       {
+        "level": "word",
+        "s": 3,
+        "e": 5,
+        "text": "群龍"
+       },
+       {
+        "level": "phrase",
+        "s": 2,
+        "e": 7,
+        "text": "見群龍無首"
+       },
+       {
+        "level": "line",
+        "s": 0,
+        "e": 8,
+        "text": "用九見群龍無首吉"
+       }
+      ],
+      [
+       {
+        "level": "char",
+        "s": 4,
+        "e": 5,
+        "text": "龍"
+       },
+       {
+        "level": "word",
+        "s": 3,
+        "e": 5,
+        "text": "群龍"
+       },
+       {
+        "level": "phrase",
+        "s": 2,
+        "e": 7,
+        "text": "見群龍無首"
+       },
+       {
+        "level": "line",
+        "s": 0,
+        "e": 8,
+        "text": "用九見群龍無首吉"
+       }
+      ],
+      [
+       {
+        "level": "char",
+        "s": 5,
+        "e": 6,
+        "text": "無"
+       },
+       {
+        "level": "word",
+        "s": 5,
+        "e": 7,
+        "text": "無首"
+       },
+       {
+        "level": "phrase",
+        "s": 2,
+        "e": 7,
+        "text": "見群龍無首"
+       },
+       {
+        "level": "line",
+        "s": 0,
+        "e": 8,
+        "text": "用九見群龍無首吉"
+       }
+      ],
+      [
+       {
+        "level": "char",
+        "s": 6,
+        "e": 7,
+        "text": "首"
+       },
+       {
+        "level": "word",
+        "s": 5,
+        "e": 7,
+        "text": "無首"
+       },
+       {
+        "level": "phrase",
+        "s": 2,
+        "e": 7,
+        "text": "見群龍無首"
+       },
+       {
+        "level": "line",
+        "s": 0,
+        "e": 8,
+        "text": "用九見群龍無首吉"
+       }
+      ],
+      [
+       {
+        "level": "char",
+        "s": 7,
+        "e": 8,
+        "text": "吉"
+       },
+       {
+        "level": "line",
+        "s": 0,
+        "e": 8,
+        "text": "用九見群龍無首吉"
+       }
+      ]
+     ],
+     "parts": [
+      "用九@0",
+      "見群龍無首@2",
+      "群龍@3",
+      "無首@5"
+     ]
+    }
+   ]
+  }
+ ]
+}

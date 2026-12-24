@@ -1,0 +1,47 @@
+{
+  "format": "judou/1",
+  "id": "edge",
+  "title": { "zh": "邊界", "simp": "边界", "pinyin": "Biān Jiè", "en": "Edge cases" },
+  "attribution": "Test fixture, not a real text",
+  "glossary": {
+    "之": "linking particle",
+    "乾": { "gloss": "strong, active", "note": "Glossary note for 乾." },
+    "君子": "the noble person",
+    "君": "lord",
+    "子": "son",
+    "學而時習之": "glossary entry as long as the whole line (must be ignored on that line)"
+  },
+  "chapters": [
+    {
+      "id": "a",
+      "title": { "zh": "甲", "en": "Edge A" },
+      "lines": [
+        { "text": "道。", "pinyin": "dào", "gloss": "A line with one character: the ladder is the whole line only." },
+        { "text": "乾乾乾", "pinyin": "qián qián qián", "gloss": "Overlapping occurrences.",
+          "notes": [
+            { "at": "乾乾", "n": 2, "gloss": "second overlapping 乾乾 (characters 2-3)" },
+            { "at": "乾", "n": 3, "gloss": "third 乾, from a line note", "note": "Overrides the glossary at this position only." }
+          ] },
+        { "text": "𠀀之道", "pinyin": "hē zhī dào", "gloss": "First character is outside the Basic Multilingual Plane (U+20000).",
+          "notes": [ { "at": "𠀀之", "gloss": "a two-character note starting on an astral character" } ] },
+        { "text": "學而時習之，不亦說乎？", "simp": "学而时习之，不亦说乎？", "pinyin": "xué ér shí xí zhī bù yì yuè hū",
+          "gloss": "Notes match the characters only; punctuation is skipped.",
+          "notes": [
+            { "at": "之不", "gloss": "a note that runs across the comma" },
+            { "at": "說", "gloss": "pleased", "kind": "word" }
+          ] },
+        { "text": "學而時習之", "gloss": "No pinyin, no simp, no notes. A glossary key equal to the whole line is not applied." },
+        { "label": "1.9", "text": "「君子」之道", "pinyin": "jūn zǐ zhī dào", "gloss": "Opening and closing quotes; glossary word and its characters.",
+          "notes": [ { "at": "君子", "gloss": "line note wins over the glossary for the same range" } ] }
+      ]
+    },
+    {
+      "id": "b",
+      "title": { "zh": "乙", "en": "Edge B" },
+      "hexagram": "101010",
+      "lines": [
+        { "text": "初九：潛龍，勿用。", "pinyin": "chū jiǔ qián lóng wù yòng", "gloss": "Chapter with a mixed hexagram: bottom line solid, then broken, alternating upward." }
+      ]
+    }
+  ]
+}

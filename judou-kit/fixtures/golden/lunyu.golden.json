@@ -1,0 +1,3483 @@
+{
+ "source": "books/lunyu.json",
+ "chapters": [
+  {
+   "id": "1",
+   "lines": [
+    {
+     "characters": "子曰",
+     "pinyin": [
+      "zǐ",
+      "yuē"
+     ],
+     "spans": [
+      {
+       "s": 0,
+       "e": 1,
+       "text": "子",
+       "level": "char",
+       "from": "note",
+       "gloss": "the Master",
+       "note": "On its own in the Analects, 子 means Confucius."
+      },
+      {
+       "s": 1,
+       "e": 2,
+       "text": "曰",
+       "level": "char",
+       "from": "glossary",
+       "gloss": "said, says"
+      }
+     ],
+     "ladders": [
+      [
+       {
+        "level": "char",
+        "s": 0,
+        "e": 1,
+        "text": "子"
+       },
+       {
+        "level": "line",
+        "s": 0,
+        "e": 2,
+        "text": "子曰"
+       }
+      ],
+      [
+       {
+        "level": "char",
+        "s": 1,
+        "e": 2,
+        "text": "曰"
+       },
+       {
+        "level": "line",
+        "s": 0,
+        "e": 2,
+        "text": "子曰"
+       }
+      ]
+     ],
+     "parts": []
+    },
+    {
+     "characters": "學而時習之不亦說乎",
+     "pinyin": [
+      "xué",
+      "ér",
+      "shí",
+      "xí",
+      "zhī",
+      "bù",
+      "yì",
+      "yuè",
+      "hū"
+     ],
+     "spans": [
+      {
+       "s": 0,
+       "e": 1,
+       "text": "學",
+       "level": "char",
+       "from": "note",
+       "gloss": "to learn, to study",
+       "note": "Learning in the Analects is mostly moral and practical: the rites, the Odes, and how to conduct oneself."
+      },
+      {
+       "s": 0,
+       "e": 5,
+       "text": "學而時習之",
+       "level": "phrase",
+       "from": "note",
+       "gloss": "to learn and regularly practise it"
+      },
+      {
+       "s": 1,
+       "e": 2,
+       "text": "而",
+       "level": "char",
+       "from": "glossary",
+       "gloss": "and, and yet, but (joins verbs or clauses)"
+      },
+      {
+       "s": 2,
+       "e": 3,
+       "text": "時",
+       "level": "char",
+       "from": "note",
+       "gloss": "at the right times; regularly",
+       "note": "Early readers take it as 'at the proper season'. Zhu Xi reads it as 'constantly'."
+      },
+      {
+       "s": 2,
+       "e": 4,
+       "text": "時習",
+       "level": "word",
+       "from": "note",
+       "gloss": "to practise at the proper times"
+      },
+      {
+       "s": 3,
+       "e": 4,
+       "text": "習",
+       "level": "char",
+       "from": "note",
+       "gloss": "to practise, to rehearse",
+       "note": "The top of the character is 羽, wings: a young bird trying its wings again and again."
+      },
+      {
+       "s": 4,
+       "e": 5,
+       "text": "之",
+       "level": "char",
+       "from": "glossary",
+       "gloss": "it, them; also the linking particle: A 之 B means B of A"
+      },
+      {
+       "s": 5,
+       "e": 6,
+       "text": "不",
+       "level": "char",
+       "from": "glossary",
+       "gloss": "not"
+      },
+      {
+       "s": 5,
+       "e": 7,
+       "text": "不亦",
+       "level": "word",
+       "from": "glossary",
+       "gloss": "is it not … ?",
+       "note": "不亦 X 乎 is a set frame for a rhetorical question: 'Is that not X?' It expects the answer yes."
+      },
+      {
+       "s": 5,
+       "e": 9,
+       "text": "不亦說乎",
+       "level": "phrase",
+       "from": "note",
+       "gloss": "is that not a pleasure?"
+      },
+      {
+       "s": 6,
+       "e": 7,
+       "text": "亦",
+       "level": "char",
+       "from": "glossary",
+       "gloss": "also, too"
+      },
+      {
+       "s": 7,
+       "e": 8,
+       "text": "說",
+       "level": "char",
+       "from": "note",
+       "gloss": "pleased, glad",
+       "note": "Read yuè here. It is the old way of writing 悅. The everyday reading shuō means 'to speak'."
+      },
+      {
+       "s": 8,
+       "e": 9,
+       "text": "乎",
+       "level": "char",
+       "from": "glossary",
+       "gloss": "question particle, like a spoken question mark"
+      }
+     ],
+     "ladders": [
+      [
+       {
+        "level": "char",
+        "s": 0,
+        "e": 1,
+        "text": "學"
+       },
+       {
+        "level": "phrase",
+        "s": 0,
+        "e": 5,
+        "text": "學而時習之"
+       },
+       {
+        "level": "line",
+        "s": 0,
+        "e": 9,
+        "text": "學而時習之不亦說乎"
+       }
+      ],
+      [
+       {
+        "level": "char",
+        "s": 1,
+        "e": 2,
+        "text": "而"
+       },
+       {
+        "level": "phrase",
+        "s": 0,
+        "e": 5,
+        "text": "學而時習之"
+       },
+       {
+        "level": "line",
+        "s": 0,
+        "e": 9,
+        "text": "學而時習之不亦說乎"
+       }
+      ],
+      [
+       {
+        "level": "char",
+        "s": 2,
+        "e": 3,
+        "text": "時"
+       },
+       {
+        "level": "word",
+        "s": 2,
+        "e": 4,
+        "text": "時習"
+       },
+       {
+        "level": "phrase",
+        "s": 0,
+        "e": 5,
+        "text": "學而時習之"
+       },
+       {
+        "level": "line",
+        "s": 0,
+        "e": 9,
+        "text": "學而時習之不亦說乎"
+       }
+      ],
+      [
+       {
+        "level": "char",
+        "s": 3,
+        "e": 4,
+        "text": "習"
+       },
+       {
+        "level": "word",
+        "s": 2,
+        "e": 4,
+        "text": "時習"
+       },
+       {
+        "level": "phrase",
+        "s": 0,
+        "e": 5,
+        "text": "學而時習之"
+       },
+       {
+        "level": "line",
+        "s": 0,
+        "e": 9,
+        "text": "學而時習之不亦說乎"
+       }
+      ],
+      [
+       {
+        "level": "char",
+        "s": 4,
+        "e": 5,
+        "text": "之"
+       },
+       {
+        "level": "phrase",
+        "s": 0,
+        "e": 5,
+        "text": "學而時習之"
+       },
+       {
+        "level": "line",
+        "s": 0,
+        "e": 9,
+        "text": "學而時習之不亦說乎"
+       }
+      ],
+      [
+       {
+        "level": "char",
+        "s": 5,
+        "e": 6,
+        "text": "不"
+       },
+       {
+        "level": "word",
+        "s": 5,
+        "e": 7,
+        "text": "不亦"
+       },
+       {
+        "level": "phrase",
+        "s": 5,
+        "e": 9,
+        "text": "不亦說乎"
+       },
+       {
+        "level": "line",
+        "s": 0,
+        "e": 9,
+        "text": "學而時習之不亦說乎"
+       }
+      ],
+      [
+       {
+        "level": "char",
+        "s": 6,
+        "e": 7,
+        "text": "亦"
+       },
+       {
+        "level": "word",
+        "s": 5,
+        "e": 7,
+        "text": "不亦"
+       },
+       {
+        "level": "phrase",
+        "s": 5,
+        "e": 9,
+        "text": "不亦說乎"
+       },
+       {
+        "level": "line",
+        "s": 0,
+        "e": 9,
+        "text": "學而時習之不亦說乎"
+       }
+      ],
+      [
+       {
+        "level": "char",
+        "s": 7,
+        "e": 8,
+        "text": "說"
+       },
+       {
+        "level": "phrase",
+        "s": 5,
+        "e": 9,
+        "text": "不亦說乎"
+       },
+       {
+        "level": "line",
+        "s": 0,
+        "e": 9,
+        "text": "學而時習之不亦說乎"
+       }
+      ],
+      [
+       {
+        "level": "char",
+        "s": 8,
+        "e": 9,
+        "text": "乎"
+       },
+       {
+        "level": "phrase",
+        "s": 5,
+        "e": 9,
+        "text": "不亦說乎"
+       },
+       {
+        "level": "line",
+        "s": 0,
+        "e": 9,
+        "text": "學而時習之不亦說乎"
+       }
+      ]
+     ],
+     "parts": [
+      "學而時習之@0",
+      "時習@2",
+      "不亦說乎@5",
+      "不亦@5"
+     ]
+    },
+    {
+     "characters": "有朋自遠方來不亦樂乎",
+     "pinyin": [
+      "yǒu",
+      "péng",
+      "zì",
+      "yuǎn",
+      "fāng",
+      "lái",
+      "bù",
+      "yì",
+      "lè",
+      "hū"
+     ],
+     "spans": [
+      {
+       "s": 0,
+       "e": 1,
+       "text": "有",
+       "level": "char",
+       "from": "note",
+       "gloss": "there is, to have"
+      },
+      {
+       "s": 0,
+       "e": 2,
+       "text": "有朋",
+       "level": "word",
+       "from": "note",
+       "gloss": "to have friends"
+      },
+      {
+       "s": 0,
+       "e": 6,
+       "text": "有朋自遠方來",
+       "level": "phrase",
+       "from": "note",
+       "gloss": "to have friends come from far away"
+      },
+      {
+       "s": 1,
+       "e": 2,
+       "text": "朋",
+       "level": "char",
+       "from": "note",
+       "gloss": "friend, companion",
+       "note": "An old commentary says those who study under the same teacher are 朋."
+      },
+      {
+       "s": 2,
+       "e": 3,
+       "text": "自",
+       "level": "char",
+       "from": "note",
+       "gloss": "from"
+      },
+      {
+       "s": 2,
+       "e": 6,
+       "text": "自遠方來",
+       "level": "phrase",
+       "from": "note",
+       "gloss": "come from far away"
+      },
+      {
+       "s": 3,
+       "e": 4,
+       "text": "遠",
+       "level": "char",
+       "from": "glossary",
+       "gloss": "far, distant"
+      },
+      {
+       "s": 3,
+       "e": 5,
+       "text": "遠方",
+       "level": "word",
+       "from": "note",
+       "gloss": "a distant place"
+      },
+      {
+       "s": 4,
+       "e": 5,
+       "text": "方",
+       "level": "char",
+       "from": "glossary",
+       "gloss": "place, region; direction"
+      },
+      {
+       "s": 5,
+       "e": 6,
+       "text": "來",
+       "level": "char",
+       "from": "note",
+       "gloss": "to come"
+      },
+      {
+       "s": 6,
+       "e": 7,
+       "text": "不",
+       "level": "char",
+       "from": "glossary",
+       "gloss": "not"
+      },
+      {
+       "s": 6,
+       "e": 8,
+       "text": "不亦",
+       "level": "word",
+       "from": "glossary",
+       "gloss": "is it not … ?",
+       "note": "不亦 X 乎 is a set frame for a rhetorical question: 'Is that not X?' It expects the answer yes."
+      },
+      {
+       "s": 6,
+       "e": 10,
+       "text": "不亦樂乎",
+       "level": "phrase",
+       "from": "note",
+       "gloss": "is that not a joy?"
+      },
+      {
+       "s": 7,
+       "e": 8,
+       "text": "亦",
+       "level": "char",
+       "from": "glossary",
+       "gloss": "also, too"
+      },
+      {
+       "s": 8,
+       "e": 9,
+       "text": "樂",
+       "level": "char",
+       "from": "note",
+       "gloss": "joy, delight",
+       "note": "Read lè, 'joy'. The other reading, yuè, means 'music'. Commentators contrast the inward pleasure of 說 with the shared joy of 樂."
+      },
+      {
+       "s": 9,
+       "e": 10,
+       "text": "乎",
+       "level": "char",
+       "from": "glossary",
+       "gloss": "question particle, like a spoken question mark"
+      }
+     ],
+     "ladders": [
+      [
+       {
+        "level": "char",
+        "s": 0,
+        "e": 1,
+        "text": "有"
+       },
+       {
+        "level": "word",
+        "s": 0,
+        "e": 2,
+        "text": "有朋"
+       },
+       {
+        "level": "phrase",
+        "s": 0,
+        "e": 6,
+        "text": "有朋自遠方來"
+       },
+       {
+        "level": "line",
+        "s": 0,
+        "e": 10,
+        "text": "有朋自遠方來不亦樂乎"
+       }
+      ],
+      [
+       {
+        "level": "char",
+        "s": 1,
+        "e": 2,
+        "text": "朋"
+       },
+       {
+        "level": "word",
+        "s": 0,
+        "e": 2,
+        "text": "有朋"
+       },
+       {
+        "level": "phrase",
+        "s": 0,
+        "e": 6,
+        "text": "有朋自遠方來"
+       },
+       {
+        "level": "line",
+        "s": 0,
+        "e": 10,
+        "text": "有朋自遠方來不亦樂乎"
+       }
+      ],
+      [
+       {
+        "level": "char",
+        "s": 2,
+        "e": 3,
+        "text": "自"
+       },
+       {
+        "level": "phrase",
+        "s": 2,
+        "e": 6,
+        "text": "自遠方來"
+       },
+       {
+        "level": "phrase",
+        "s": 0,
+        "e": 6,
+        "text": "有朋自遠方來"
+       },
+       {
+        "level": "line",
+        "s": 0,
+        "e": 10,
+        "text": "有朋自遠方來不亦樂乎"
+       }
+      ],
+      [
+       {
+        "level": "char",
+        "s": 3,
+        "e": 4,
+        "text": "遠"
+       },
+       {
+        "level": "word",
+        "s": 3,
+        "e": 5,
+        "text": "遠方"
+       },
+       {
+        "level": "phrase",
+        "s": 2,
+        "e": 6,
+        "text": "自遠方來"
+       },
+       {
+        "level": "phrase",
+        "s": 0,
+        "e": 6,
+        "text": "有朋自遠方來"
+       },
+       {
+        "level": "line",
+        "s": 0,
+        "e": 10,
+        "text": "有朋自遠方來不亦樂乎"
+       }
+      ],
+      [
+       {
+        "level": "char",
+        "s": 4,
+        "e": 5,
+        "text": "方"
+       },
+       {
+        "level": "word",
+        "s": 3,
+        "e": 5,
+        "text": "遠方"
+       },
+       {
+        "level": "phrase",
+        "s": 2,
+        "e": 6,
+        "text": "自遠方來"
+       },
+       {
+        "level": "phrase",
+        "s": 0,
+        "e": 6,
+        "text": "有朋自遠方來"
+       },
+       {
+        "level": "line",
+        "s": 0,
+        "e": 10,
+        "text": "有朋自遠方來不亦樂乎"
+       }
+      ],
+      [
+       {
+        "level": "char",
+        "s": 5,
+        "e": 6,
+        "text": "來"
+       },
+       {
+        "level": "phrase",
+        "s": 2,
+        "e": 6,
+        "text": "自遠方來"
+       },
+       {
+        "level": "phrase",
+        "s": 0,
+        "e": 6,
+        "text": "有朋自遠方來"
+       },
+       {
+        "level": "line",
+        "s": 0,
+        "e": 10,
+        "text": "有朋自遠方來不亦樂乎"
+       }
+      ],
+      [
+       {
+        "level": "char",
+        "s": 6,
+        "e": 7,
+        "text": "不"
+       },
+       {
+        "level": "word",
+        "s": 6,
+        "e": 8,
+        "text": "不亦"
+       },
+       {
+        "level": "phrase",
+        "s": 6,
+        "e": 10,
+        "text": "不亦樂乎"
+       },
+       {
+        "level": "line",
+        "s": 0,
+        "e": 10,
+        "text": "有朋自遠方來不亦樂乎"
+       }
+      ],
+      [
+       {
+        "level": "char",
+        "s": 7,
+        "e": 8,
+        "text": "亦"
+       },
+       {
+        "level": "word",
+        "s": 6,
+        "e": 8,
+        "text": "不亦"
+       },
+       {
+        "level": "phrase",
+        "s": 6,
+        "e": 10,
+        "text": "不亦樂乎"
+       },
+       {
+        "level": "line",
+        "s": 0,
+        "e": 10,
+        "text": "有朋自遠方來不亦樂乎"
+       }
+      ],
+      [
+       {
+        "level": "char",
+        "s": 8,
+        "e": 9,
+        "text": "樂"
+       },
+       {
+        "level": "phrase",
+        "s": 6,
+        "e": 10,
+        "text": "不亦樂乎"
+       },
+       {
+        "level": "line",
+        "s": 0,
+        "e": 10,
+        "text": "有朋自遠方來不亦樂乎"
+       }
+      ],
+      [
+       {
+        "level": "char",
+        "s": 9,
+        "e": 10,
+        "text": "乎"
+       },
+       {
+        "level": "phrase",
+        "s": 6,
+        "e": 10,
+        "text": "不亦樂乎"
+       },
+       {
+        "level": "line",
+        "s": 0,
+        "e": 10,
+        "text": "有朋自遠方來不亦樂乎"
+       }
+      ]
+     ],
+     "parts": [
+      "有朋自遠方來@0",
+      "有朋@0",
+      "自遠方來@2",
+      "遠方@3",
+      "不亦樂乎@6",
+      "不亦@6"
+     ]
+    },
+    {
+     "characters": "人不知而不慍不亦君子乎",
+     "pinyin": [
+      "rén",
+      "bù",
+      "zhī",
+      "ér",
+      "bù",
+      "yùn",
+      "bù",
+      "yì",
+      "jūn",
+      "zǐ",
+      "hū"
+     ],
+     "spans": [
+      {
+       "s": 0,
+       "e": 1,
+       "text": "人",
+       "level": "char",
+       "from": "glossary",
+       "gloss": "person, people; other people"
+      },
+      {
+       "s": 0,
+       "e": 3,
+       "text": "人不知",
+       "level": "phrase",
+       "from": "note",
+       "gloss": "others do not recognise you"
+      },
+      {
+       "s": 0,
+       "e": 6,
+       "text": "人不知而不慍",
+       "level": "phrase",
+       "from": "note",
+       "gloss": "unrecognised by others, yet not resentful"
+      },
+      {
+       "s": 1,
+       "e": 2,
+       "text": "不",
+       "level": "char",
+       "from": "glossary",
+       "gloss": "not"
+      },
+      {
+       "s": 2,
+       "e": 3,
+       "text": "知",
+       "level": "char",
+       "from": "note",
+       "gloss": "to know; here, to recognise one's worth"
+      },
+      {
+       "s": 3,
+       "e": 4,
+       "text": "而",
+       "level": "char",
+       "from": "glossary",
+       "gloss": "and, and yet, but (joins verbs or clauses)"
+      },
+      {
+       "s": 4,
+       "e": 5,
+       "text": "不",
+       "level": "char",
+       "from": "glossary",
+       "gloss": "not"
+      },
+      {
+       "s": 4,
+       "e": 6,
+       "text": "不慍",
+       "level": "word",
+       "from": "note",
+       "gloss": "without resentment"
+      },
+      {
+       "s": 5,
+       "e": 6,
+       "text": "慍",
+       "level": "char",
+       "from": "note",
+       "gloss": "to feel resentment, to sulk"
+      },
+      {
+       "s": 6,
+       "e": 7,
+       "text": "不",
+       "level": "char",
+       "from": "glossary",
+       "gloss": "not"
+      },
+      {
+       "s": 6,
+       "e": 8,
+       "text": "不亦",
+       "level": "word",
+       "from": "glossary",
+       "gloss": "is it not … ?",
+       "note": "不亦 X 乎 is a set frame for a rhetorical question: 'Is that not X?' It expects the answer yes."
+      },
+      {
+       "s": 6,
+       "e": 11,
+       "text": "不亦君子乎",
+       "level": "phrase",
+       "from": "note",
+       "gloss": "is that not being a noble person?"
+      },
+      {
+       "s": 7,
+       "e": 8,
+       "text": "亦",
+       "level": "char",
+       "from": "glossary",
+       "gloss": "also, too"
+      },
+      {
+       "s": 8,
+       "e": 9,
+       "text": "君",
+       "level": "char",
+       "from": "glossary",
+       "gloss": "lord, ruler"
+      },
+      {
+       "s": 8,
+       "e": 10,
+       "text": "君子",
+       "level": "word",
+       "from": "glossary",
+       "gloss": "noble person, person of cultivated character",
+       "note": "Literally 'lord's son'. Confucius shifts it from a rank you are born with to a character you earn."
+      },
+      {
+       "s": 9,
+       "e": 10,
+       "text": "子",
+       "level": "char",
+       "from": "glossary",
+       "gloss": "son; also Master, a title of respect"
+      },
+      {
+       "s": 10,
+       "e": 11,
+       "text": "乎",
+       "level": "char",
+       "from": "glossary",
+       "gloss": "question particle, like a spoken question mark"
+      }
+     ],
+     "ladders": [
+      [
+       {
+        "level": "char",
+        "s": 0,
+        "e": 1,
+        "text": "人"
+       },
+       {
+        "level": "phrase",
+        "s": 0,
+        "e": 3,
+        "text": "人不知"
+       },
+       {
+        "level": "phrase",
+        "s": 0,
+        "e": 6,
+        "text": "人不知而不慍"
+       },
+       {
+        "level": "line",
+        "s": 0,
+        "e": 11,
+        "text": "人不知而不慍不亦君子乎"
+       }
+      ],
+      [
+       {
+        "level": "char",
+        "s": 1,
+        "e": 2,
+        "text": "不"
+       },
+       {
+        "level": "phrase",
+        "s": 0,
+        "e": 3,
+        "text": "人不知"
+       },
+       {
+        "level": "phrase",
+        "s": 0,
+        "e": 6,
+        "text": "人不知而不慍"
+       },
+       {
+        "level": "line",
+        "s": 0,
+        "e": 11,
+        "text": "人不知而不慍不亦君子乎"
+       }
+      ],
+      [
+       {
+        "level": "char",
+        "s": 2,
+        "e": 3,
+        "text": "知"
+       },
+       {
+        "level": "phrase",
+        "s": 0,
+        "e": 3,
+        "text": "人不知"
+       },
+       {
+        "level": "phrase",
+        "s": 0,
+        "e": 6,
+        "text": "人不知而不慍"
+       },
+       {
+        "level": "line",
+        "s": 0,
+        "e": 11,
+        "text": "人不知而不慍不亦君子乎"
+       }
+      ],
+      [
+       {
+        "level": "char",
+        "s": 3,
+        "e": 4,
+        "text": "而"
+       },
+       {
+        "level": "phrase",
+        "s": 0,
+        "e": 6,
+        "text": "人不知而不慍"
+       },
+       {
+        "level": "line",
+        "s": 0,
+        "e": 11,
+        "text": "人不知而不慍不亦君子乎"
+       }
+      ],
+      [
+       {
+        "level": "char",
+        "s": 4,
+        "e": 5,
+        "text": "不"
+       },
+       {
+        "level": "word",
+        "s": 4,
+        "e": 6,
+        "text": "不慍"
+       },
+       {
+        "level": "phrase",
+        "s": 0,
+        "e": 6,
+        "text": "人不知而不慍"
+       },
+       {
+        "level": "line",
+        "s": 0,
+        "e": 11,
+        "text": "人不知而不慍不亦君子乎"
+       }
+      ],
+      [
+       {
+        "level": "char",
+        "s": 5,
+        "e": 6,
+        "text": "慍"
+       },
+       {
+        "level": "word",
+        "s": 4,
+        "e": 6,
+        "text": "不慍"
+       },
+       {
+        "level": "phrase",
+        "s": 0,
+        "e": 6,
+        "text": "人不知而不慍"
+       },
+       {
+        "level": "line",
+        "s": 0,
+        "e": 11,
+        "text": "人不知而不慍不亦君子乎"
+       }
+      ],
+      [
+       {
+        "level": "char",
+        "s": 6,
+        "e": 7,
+        "text": "不"
+       },
+       {
+        "level": "word",
+        "s": 6,
+        "e": 8,
+        "text": "不亦"
+       },
+       {
+        "level": "phrase",
+        "s": 6,
+        "e": 11,
+        "text": "不亦君子乎"
+       },
+       {
+        "level": "line",
+        "s": 0,
+        "e": 11,
+        "text": "人不知而不慍不亦君子乎"
+       }
+      ],
+      [
+       {
+        "level": "char",
+        "s": 7,
+        "e": 8,
+        "text": "亦"
+       },
+       {
+        "level": "word",
+        "s": 6,
+        "e": 8,
+        "text": "不亦"
+       },
+       {
+        "level": "phrase",
+        "s": 6,
+        "e": 11,
+        "text": "不亦君子乎"
+       },
+       {
+        "level": "line",
+        "s": 0,
+        "e": 11,
+        "text": "人不知而不慍不亦君子乎"
+       }
+      ],
+      [
+       {
+        "level": "char",
+        "s": 8,
+        "e": 9,
+        "text": "君"
+       },
+       {
+        "level": "word",
+        "s": 8,
+        "e": 10,
+        "text": "君子"
+       },
+       {
+        "level": "phrase",
+        "s": 6,
+        "e": 11,
+        "text": "不亦君子乎"
+       },
+       {
+        "level": "line",
+        "s": 0,
+        "e": 11,
+        "text": "人不知而不慍不亦君子乎"
+       }
+      ],
+      [
+       {
+        "level": "char",
+        "s": 9,
+        "e": 10,
+        "text": "子"
+       },
+       {
+        "level": "word",
+        "s": 8,
+        "e": 10,
+        "text": "君子"
+       },
+       {
+        "level": "phrase",
+        "s": 6,
+        "e": 11,
+        "text": "不亦君子乎"
+       },
+       {
+        "level": "line",
+        "s": 0,
+        "e": 11,
+        "text": "人不知而不慍不亦君子乎"
+       }
+      ],
+      [
+       {
+        "level": "char",
+        "s": 10,
+        "e": 11,
+        "text": "乎"
+       },
+       {
+        "level": "phrase",
+        "s": 6,
+        "e": 11,
+        "text": "不亦君子乎"
+       },
+       {
+        "level": "line",
+        "s": 0,
+        "e": 11,
+        "text": "人不知而不慍不亦君子乎"
+       }
+      ]
+     ],
+     "parts": [
+      "人不知而不慍@0",
+      "人不知@0",
+      "不慍@4",
+      "不亦君子乎@6",
+      "不亦@6",
+      "君子@8"
+     ]
+    },
+    {
+     "characters": "有子曰",
+     "pinyin": [
+      "yǒu",
+      "zǐ",
+      "yuē"
+     ],
+     "spans": [
+      {
+       "s": 0,
+       "e": 1,
+       "text": "有",
+       "level": "char",
+       "from": "note",
+       "gloss": "You (a surname here)"
+      },
+      {
+       "s": 0,
+       "e": 2,
+       "text": "有子",
+       "level": "word",
+       "from": "note",
+       "gloss": "Master You (You Ruo), a disciple of Confucius",
+       "note": "Only a few disciples get the title 子 in the Analects, which suggests his own students helped compile it."
+      },
+      {
+       "s": 1,
+       "e": 2,
+       "text": "子",
+       "level": "char",
+       "from": "note",
+       "gloss": "Master (a title of respect)"
+      },
+      {
+       "s": 2,
+       "e": 3,
+       "text": "曰",
+       "level": "char",
+       "from": "glossary",
+       "gloss": "said, says"
+      }
+     ],
+     "ladders": [
+      [
+       {
+        "level": "char",
+        "s": 0,
+        "e": 1,
+        "text": "有"
+       },
+       {
+        "level": "word",
+        "s": 0,
+        "e": 2,
+        "text": "有子"
+       },
+       {
+        "level": "line",
+        "s": 0,
+        "e": 3,
+        "text": "有子曰"
+       }
+      ],
+      [
+       {
+        "level": "char",
+        "s": 1,
+        "e": 2,
+        "text": "子"
+       },
+       {
+        "level": "word",
+        "s": 0,
+        "e": 2,
+        "text": "有子"
+       },
+       {
+        "level": "line",
+        "s": 0,
+        "e": 3,
+        "text": "有子曰"
+       }
+      ],
+      [
+       {
+        "level": "char",
+        "s": 2,
+        "e": 3,
+        "text": "曰"
+       },
+       {
+        "level": "line",
+        "s": 0,
+        "e": 3,
+        "text": "有子曰"
+       }
+      ]
+     ],
+     "parts": [
+      "有子@0"
+     ]
+    },
+    {
+     "characters": "其為人也孝弟而好犯上者鮮矣",
+     "pinyin": [
+      "qí",
+      "wéi",
+      "rén",
+      "yě",
+      "xiào",
+      "tì",
+      "ér",
+      "hào",
+      "fàn",
+      "shàng",
+      "zhě",
+      "xiǎn",
+      "yǐ"
+     ],
+     "spans": [
+      {
+       "s": 0,
+       "e": 1,
+       "text": "其",
+       "level": "char",
+       "from": "glossary",
+       "gloss": "his, her, its, their; also a mood word, 'surely'"
+      },
+      {
+       "s": 0,
+       "e": 4,
+       "text": "其為人也",
+       "level": "phrase",
+       "from": "note",
+       "gloss": "as for his character",
+       "note": "也 marks the topic and pauses before the comment."
+      },
+      {
+       "s": 0,
+       "e": 6,
+       "text": "其為人也孝弟",
+       "level": "phrase",
+       "from": "note",
+       "gloss": "one whose character is filial and fraternal"
+      },
+      {
+       "s": 1,
+       "e": 2,
+       "text": "為",
+       "level": "char",
+       "from": "glossary",
+       "gloss": "to be, to act as, to do",
+       "note": "Read wéi as a verb. The reading wèi means 'for, on behalf of'."
+      },
+      {
+       "s": 1,
+       "e": 3,
+       "text": "為人",
+       "level": "word",
+       "from": "note",
+       "gloss": "to conduct oneself as a person; one's character"
+      },
+      {
+       "s": 2,
+       "e": 3,
+       "text": "人",
+       "level": "char",
+       "from": "glossary",
+       "gloss": "person, people; other people"
+      },
+      {
+       "s": 3,
+       "e": 4,
+       "text": "也",
+       "level": "char",
+       "from": "glossary",
+       "gloss": "particle marking a statement, or a pause after the topic"
+      },
+      {
+       "s": 4,
+       "e": 5,
+       "text": "孝",
+       "level": "char",
+       "from": "note",
+       "gloss": "devotion to one's parents"
+      },
+      {
+       "s": 4,
+       "e": 6,
+       "text": "孝弟",
+       "level": "word",
+       "from": "glossary",
+       "gloss": "filial and fraternal",
+       "note": "Good to one's parents (孝) and respectful to elder brothers (弟). 弟 is read tì here and stands for 悌."
+      },
+      {
+       "s": 5,
+       "e": 6,
+       "text": "弟",
+       "level": "char",
+       "from": "note",
+       "gloss": "respect for elder brothers",
+       "note": "Read tì, standing for 悌. Its everyday reading is dì, 'younger brother'."
+      },
+      {
+       "s": 6,
+       "e": 7,
+       "text": "而",
+       "level": "char",
+       "from": "glossary",
+       "gloss": "and, and yet, but (joins verbs or clauses)"
+      },
+      {
+       "s": 6,
+       "e": 11,
+       "text": "而好犯上者",
+       "level": "phrase",
+       "from": "note",
+       "gloss": "yet who is fond of defying superiors"
+      },
+      {
+       "s": 7,
+       "e": 8,
+       "text": "好",
+       "level": "char",
+       "from": "glossary",
+       "gloss": "to be fond of",
+       "note": "Read hào as a verb. The everyday reading hǎo means 'good'."
+      },
+      {
+       "s": 7,
+       "e": 10,
+       "text": "好犯上",
+       "level": "phrase",
+       "from": "note",
+       "gloss": "fond of defying superiors"
+      },
+      {
+       "s": 8,
+       "e": 9,
+       "text": "犯",
+       "level": "char",
+       "from": "note",
+       "gloss": "to offend against, to defy"
+      },
+      {
+       "s": 8,
+       "e": 10,
+       "text": "犯上",
+       "level": "word",
+       "from": "glossary",
+       "gloss": "to defy one's superiors"
+      },
+      {
+       "s": 9,
+       "e": 10,
+       "text": "上",
+       "level": "char",
+       "from": "note",
+       "gloss": "superiors, those above"
+      },
+      {
+       "s": 10,
+       "e": 11,
+       "text": "者",
+       "level": "char",
+       "from": "glossary",
+       "gloss": "the one who, those who; turns what comes before into a noun"
+      },
+      {
+       "s": 11,
+       "e": 12,
+       "text": "鮮",
+       "level": "char",
+       "from": "glossary",
+       "gloss": "rare, few",
+       "note": "Read xiǎn. The reading xiān means 'fresh'."
+      },
+      {
+       "s": 11,
+       "e": 13,
+       "text": "鮮矣",
+       "level": "word",
+       "from": "note",
+       "gloss": "is rare indeed"
+      },
+      {
+       "s": 12,
+       "e": 13,
+       "text": "矣",
+       "level": "char",
+       "from": "glossary",
+       "gloss": "particle marking a completed state or a firm conclusion"
+      }
+     ],
+     "ladders": [
+      [
+       {
+        "level": "char",
+        "s": 0,
+        "e": 1,
+        "text": "其"
+       },
+       {
+        "level": "phrase",
+        "s": 0,
+        "e": 4,
+        "text": "其為人也"
+       },
+       {
+        "level": "phrase",
+        "s": 0,
+        "e": 6,
+        "text": "其為人也孝弟"
+       },
+       {
+        "level": "line",
+        "s": 0,
+        "e": 13,
+        "text": "其為人也孝弟而好犯上者鮮矣"
+       }
+      ],
+      [
+       {
+        "level": "char",
+        "s": 1,
+        "e": 2,
+        "text": "為"
+       },
+       {
+        "level": "word",
+        "s": 1,
+        "e": 3,
+        "text": "為人"
+       },
+       {
+        "level": "phrase",
+        "s": 0,
+        "e": 4,
+        "text": "其為人也"
+       },
+       {
+        "level": "phrase",
+        "s": 0,
+        "e": 6,
+        "text": "其為人也孝弟"
+       },
+       {
+        "level": "line",
+        "s": 0,
+        "e": 13,
+        "text": "其為人也孝弟而好犯上者鮮矣"
+       }
+      ],
+      [
+       {
+        "level": "char",
+        "s": 2,
+        "e": 3,
+        "text": "人"
+       },
+       {
+        "level": "word",
+        "s": 1,
+        "e": 3,
+        "text": "為人"
+       },
+       {
+        "level": "phrase",
+        "s": 0,
+        "e": 4,
+        "text": "其為人也"
+       },
+       {
+        "level": "phrase",
+        "s": 0,
+        "e": 6,
+        "text": "其為人也孝弟"
+       },
+       {
+        "level": "line",
+        "s": 0,
+        "e": 13,
+        "text": "其為人也孝弟而好犯上者鮮矣"
+       }
+      ],
+      [
+       {
+        "level": "char",
+        "s": 3,
+        "e": 4,
+        "text": "也"
+       },
+       {
+        "level": "phrase",
+        "s": 0,
+        "e": 4,
+        "text": "其為人也"
+       },
+       {
+        "level": "phrase",
+        "s": 0,
+        "e": 6,
+        "text": "其為人也孝弟"
+       },
+       {
+        "level": "line",
+        "s": 0,
+        "e": 13,
+        "text": "其為人也孝弟而好犯上者鮮矣"
+       }
+      ],
+      [
+       {
+        "level": "char",
+        "s": 4,
+        "e": 5,
+        "text": "孝"
+       },
+       {
+        "level": "word",
+        "s": 4,
+        "e": 6,
+        "text": "孝弟"
+       },
+       {
+        "level": "phrase",
+        "s": 0,
+        "e": 6,
+        "text": "其為人也孝弟"
+       },
+       {
+        "level": "line",
+        "s": 0,
+        "e": 13,
+        "text": "其為人也孝弟而好犯上者鮮矣"
+       }
+      ],
+      [
+       {
+        "level": "char",
+        "s": 5,
+        "e": 6,
+        "text": "弟"
+       },
+       {
+        "level": "word",
+        "s": 4,
+        "e": 6,
+        "text": "孝弟"
+       },
+       {
+        "level": "phrase",
+        "s": 0,
+        "e": 6,
+        "text": "其為人也孝弟"
+       },
+       {
+        "level": "line",
+        "s": 0,
+        "e": 13,
+        "text": "其為人也孝弟而好犯上者鮮矣"
+       }
+      ],
+      [
+       {
+        "level": "char",
+        "s": 6,
+        "e": 7,
+        "text": "而"
+       },
+       {
+        "level": "phrase",
+        "s": 6,
+        "e": 11,
+        "text": "而好犯上者"
+       },
+       {
+        "level": "line",
+        "s": 0,
+        "e": 13,
+        "text": "其為人也孝弟而好犯上者鮮矣"
+       }
+      ],
+      [
+       {
+        "level": "char",
+        "s": 7,
+        "e": 8,
+        "text": "好"
+       },
+       {
+        "level": "phrase",
+        "s": 7,
+        "e": 10,
+        "text": "好犯上"
+       },
+       {
+        "level": "phrase",
+        "s": 6,
+        "e": 11,
+        "text": "而好犯上者"
+       },
+       {
+        "level": "line",
+        "s": 0,
+        "e": 13,
+        "text": "其為人也孝弟而好犯上者鮮矣"
+       }
+      ],
+      [
+       {
+        "level": "char",
+        "s": 8,
+        "e": 9,
+        "text": "犯"
+       },
+       {
+        "level": "word",
+        "s": 8,
+        "e": 10,
+        "text": "犯上"
+       },
+       {
+        "level": "phrase",
+        "s": 7,
+        "e": 10,
+        "text": "好犯上"
+       },
+       {
+        "level": "phrase",
+        "s": 6,
+        "e": 11,
+        "text": "而好犯上者"
+       },
+       {
+        "level": "line",
+        "s": 0,
+        "e": 13,
+        "text": "其為人也孝弟而好犯上者鮮矣"
+       }
+      ],
+      [
+       {
+        "level": "char",
+        "s": 9,
+        "e": 10,
+        "text": "上"
+       },
+       {
+        "level": "word",
+        "s": 8,
+        "e": 10,
+        "text": "犯上"
+       },
+       {
+        "level": "phrase",
+        "s": 7,
+        "e": 10,
+        "text": "好犯上"
+       },
+       {
+        "level": "phrase",
+        "s": 6,
+        "e": 11,
+        "text": "而好犯上者"
+       },
+       {
+        "level": "line",
+        "s": 0,
+        "e": 13,
+        "text": "其為人也孝弟而好犯上者鮮矣"
+       }
+      ],
+      [
+       {
+        "level": "char",
+        "s": 10,
+        "e": 11,
+        "text": "者"
+       },
+       {
+        "level": "phrase",
+        "s": 6,
+        "e": 11,
+        "text": "而好犯上者"
+       },
+       {
+        "level": "line",
+        "s": 0,
+        "e": 13,
+        "text": "其為人也孝弟而好犯上者鮮矣"
+       }
+      ],
+      [
+       {
+        "level": "char",
+        "s": 11,
+        "e": 12,
+        "text": "鮮"
+       },
+       {
+        "level": "word",
+        "s": 11,
+        "e": 13,
+        "text": "鮮矣"
+       },
+       {
+        "level": "line",
+        "s": 0,
+        "e": 13,
+        "text": "其為人也孝弟而好犯上者鮮矣"
+       }
+      ],
+      [
+       {
+        "level": "char",
+        "s": 12,
+        "e": 13,
+        "text": "矣"
+       },
+       {
+        "level": "word",
+        "s": 11,
+        "e": 13,
+        "text": "鮮矣"
+       },
+       {
+        "level": "line",
+        "s": 0,
+        "e": 13,
+        "text": "其為人也孝弟而好犯上者鮮矣"
+       }
+      ]
+     ],
+     "parts": [
+      "其為人也孝弟@0",
+      "其為人也@0",
+      "為人@1",
+      "孝弟@4",
+      "而好犯上者@6",
+      "好犯上@7",
+      "犯上@8",
+      "鮮矣@11"
+     ]
+    },
+    {
+     "characters": "不好犯上而好作亂者未之有也",
+     "pinyin": [
+      "bù",
+      "hào",
+      "fàn",
+      "shàng",
+      "ér",
+      "hào",
+      "zuò",
+      "luàn",
+      "zhě",
+      "wèi",
+      "zhī",
+      "yǒu",
+      "yě"
+     ],
+     "spans": [
+      {
+       "s": 0,
+       "e": 1,
+       "text": "不",
+       "level": "char",
+       "from": "glossary",
+       "gloss": "not"
+      },
+      {
+       "s": 0,
+       "e": 4,
+       "text": "不好犯上",
+       "level": "phrase",
+       "from": "note",
+       "gloss": "not fond of defying superiors"
+      },
+      {
+       "s": 1,
+       "e": 2,
+       "text": "好",
+       "level": "char",
+       "from": "glossary",
+       "gloss": "to be fond of",
+       "note": "Read hào as a verb. The everyday reading hǎo means 'good'."
+      },
+      {
+       "s": 2,
+       "e": 3,
+       "text": "犯",
+       "level": "char",
+       "from": "note",
+       "gloss": "to offend against, to defy"
+      },
+      {
+       "s": 2,
+       "e": 4,
+       "text": "犯上",
+       "level": "word",
+       "from": "glossary",
+       "gloss": "to defy one's superiors"
+      },
+      {
+       "s": 3,
+       "e": 4,
+       "text": "上",
+       "level": "char",
+       "from": "note",
+       "gloss": "superiors, those above"
+      },
+      {
+       "s": 4,
+       "e": 5,
+       "text": "而",
+       "level": "char",
+       "from": "glossary",
+       "gloss": "and, and yet, but (joins verbs or clauses)"
+      },
+      {
+       "s": 4,
+       "e": 9,
+       "text": "而好作亂者",
+       "level": "phrase",
+       "from": "note",
+       "gloss": "yet who is fond of stirring up disorder"
+      },
+      {
+       "s": 5,
+       "e": 6,
+       "text": "好",
+       "level": "char",
+       "from": "glossary",
+       "gloss": "to be fond of",
+       "note": "Read hào as a verb. The everyday reading hǎo means 'good'."
+      },
+      {
+       "s": 6,
+       "e": 7,
+       "text": "作",
+       "level": "char",
+       "from": "note",
+       "gloss": "to make, to start"
+      },
+      {
+       "s": 6,
+       "e": 8,
+       "text": "作亂",
+       "level": "word",
+       "from": "note",
+       "gloss": "to stir up disorder, to rebel"
+      },
+      {
+       "s": 7,
+       "e": 8,
+       "text": "亂",
+       "level": "char",
+       "from": "note",
+       "gloss": "disorder, chaos"
+      },
+      {
+       "s": 8,
+       "e": 9,
+       "text": "者",
+       "level": "char",
+       "from": "glossary",
+       "gloss": "the one who, those who; turns what comes before into a noun"
+      },
+      {
+       "s": 9,
+       "e": 10,
+       "text": "未",
+       "level": "char",
+       "from": "note",
+       "gloss": "not yet, never"
+      },
+      {
+       "s": 9,
+       "e": 13,
+       "text": "未之有也",
+       "level": "phrase",
+       "from": "note",
+       "gloss": "there has never been such a one",
+       "note": "In a negative sentence a pronoun object moves in front of the verb: 未之有 for 未有之. Here 之 means that kind of person."
+      },
+      {
+       "s": 10,
+       "e": 11,
+       "text": "之",
+       "level": "char",
+       "from": "glossary",
+       "gloss": "it, them; also the linking particle: A 之 B means B of A"
+      },
+      {
+       "s": 11,
+       "e": 12,
+       "text": "有",
+       "level": "char",
+       "from": "note",
+       "gloss": "there is, to exist"
+      },
+      {
+       "s": 12,
+       "e": 13,
+       "text": "也",
+       "level": "char",
+       "from": "glossary",
+       "gloss": "particle marking a statement, or a pause after the topic"
+      }
+     ],
+     "ladders": [
+      [
+       {
+        "level": "char",
+        "s": 0,
+        "e": 1,
+        "text": "不"
+       },
+       {
+        "level": "phrase",
+        "s": 0,
+        "e": 4,
+        "text": "不好犯上"
+       },
+       {
+        "level": "line",
+        "s": 0,
+        "e": 13,
+        "text": "不好犯上而好作亂者未之有也"
+       }
+      ],
+      [
+       {
+        "level": "char",
+        "s": 1,
+        "e": 2,
+        "text": "好"
+       },
+       {
+        "level": "phrase",
+        "s": 0,
+        "e": 4,
+        "text": "不好犯上"
+       },
+       {
+        "level": "line",
+        "s": 0,
+        "e": 13,
+        "text": "不好犯上而好作亂者未之有也"
+       }
+      ],
+      [
+       {
+        "level": "char",
+        "s": 2,
+        "e": 3,
+        "text": "犯"
+       },
+       {
+        "level": "word",
+        "s": 2,
+        "e": 4,
+        "text": "犯上"
+       },
+       {
+        "level": "phrase",
+        "s": 0,
+        "e": 4,
+        "text": "不好犯上"
+       },
+       {
+        "level": "line",
+        "s": 0,
+        "e": 13,
+        "text": "不好犯上而好作亂者未之有也"
+       }
+      ],
+      [
+       {
+        "level": "char",
+        "s": 3,
+        "e": 4,
+        "text": "上"
+       },
+       {
+        "level": "word",
+        "s": 2,
+        "e": 4,
+        "text": "犯上"
+       },
+       {
+        "level": "phrase",
+        "s": 0,
+        "e": 4,
+        "text": "不好犯上"
+       },
+       {
+        "level": "line",
+        "s": 0,
+        "e": 13,
+        "text": "不好犯上而好作亂者未之有也"
+       }
+      ],
+      [
+       {
+        "level": "char",
+        "s": 4,
+        "e": 5,
+        "text": "而"
+       },
+       {
+        "level": "phrase",
+        "s": 4,
+        "e": 9,
+        "text": "而好作亂者"
+       },
+       {
+        "level": "line",
+        "s": 0,
+        "e": 13,
+        "text": "不好犯上而好作亂者未之有也"
+       }
+      ],
+      [
+       {
+        "level": "char",
+        "s": 5,
+        "e": 6,
+        "text": "好"
+       },
+       {
+        "level": "phrase",
+        "s": 4,
+        "e": 9,
+        "text": "而好作亂者"
+       },
+       {
+        "level": "line",
+        "s": 0,
+        "e": 13,
+        "text": "不好犯上而好作亂者未之有也"
+       }
+      ],
+      [
+       {
+        "level": "char",
+        "s": 6,
+        "e": 7,
+        "text": "作"
+       },
+       {
+        "level": "word",
+        "s": 6,
+        "e": 8,
+        "text": "作亂"
+       },
+       {
+        "level": "phrase",
+        "s": 4,
+        "e": 9,
+        "text": "而好作亂者"
+       },
+       {
+        "level": "line",
+        "s": 0,
+        "e": 13,
+        "text": "不好犯上而好作亂者未之有也"
+       }
+      ],
+      [
+       {
+        "level": "char",
+        "s": 7,
+        "e": 8,
+        "text": "亂"
+       },
+       {
+        "level": "word",
+        "s": 6,
+        "e": 8,
+        "text": "作亂"
+       },
+       {
+        "level": "phrase",
+        "s": 4,
+        "e": 9,
+        "text": "而好作亂者"
+       },
+       {
+        "level": "line",
+        "s": 0,
+        "e": 13,
+        "text": "不好犯上而好作亂者未之有也"
+       }
+      ],
+      [
+       {
+        "level": "char",
+        "s": 8,
+        "e": 9,
+        "text": "者"
+       },
+       {
+        "level": "phrase",
+        "s": 4,
+        "e": 9,
+        "text": "而好作亂者"
+       },
+       {
+        "level": "line",
+        "s": 0,
+        "e": 13,
+        "text": "不好犯上而好作亂者未之有也"
+       }
+      ],
+      [
+       {
+        "level": "char",
+        "s": 9,
+        "e": 10,
+        "text": "未"
+       },
+       {
+        "level": "phrase",
+        "s": 9,
+        "e": 13,
+        "text": "未之有也"
+       },
+       {
+        "level": "line",
+        "s": 0,
+        "e": 13,
+        "text": "不好犯上而好作亂者未之有也"
+       }
+      ],
+      [
+       {
+        "level": "char",
+        "s": 10,
+        "e": 11,
+        "text": "之"
+       },
+       {
+        "level": "phrase",
+        "s": 9,
+        "e": 13,
+        "text": "未之有也"
+       },
+       {
+        "level": "line",
+        "s": 0,
+        "e": 13,
+        "text": "不好犯上而好作亂者未之有也"
+       }
+      ],
+      [
+       {
+        "level": "char",
+        "s": 11,
+        "e": 12,
+        "text": "有"
+       },
+       {
+        "level": "phrase",
+        "s": 9,
+        "e": 13,
+        "text": "未之有也"
+       },
+       {
+        "level": "line",
+        "s": 0,
+        "e": 13,
+        "text": "不好犯上而好作亂者未之有也"
+       }
+      ],
+      [
+       {
+        "level": "char",
+        "s": 12,
+        "e": 13,
+        "text": "也"
+       },
+       {
+        "level": "phrase",
+        "s": 9,
+        "e": 13,
+        "text": "未之有也"
+       },
+       {
+        "level": "line",
+        "s": 0,
+        "e": 13,
+        "text": "不好犯上而好作亂者未之有也"
+       }
+      ]
+     ],
+     "parts": [
+      "不好犯上@0",
+      "犯上@2",
+      "而好作亂者@4",
+      "作亂@6",
+      "未之有也@9"
+     ]
+    },
+    {
+     "characters": "君子務本本立而道生",
+     "pinyin": [
+      "jūn",
+      "zǐ",
+      "wù",
+      "běn",
+      "běn",
+      "lì",
+      "ér",
+      "dào",
+      "shēng"
+     ],
+     "spans": [
+      {
+       "s": 0,
+       "e": 1,
+       "text": "君",
+       "level": "char",
+       "from": "glossary",
+       "gloss": "lord, ruler"
+      },
+      {
+       "s": 0,
+       "e": 2,
+       "text": "君子",
+       "level": "word",
+       "from": "glossary",
+       "gloss": "noble person, person of cultivated character",
+       "note": "Literally 'lord's son'. Confucius shifts it from a rank you are born with to a character you earn."
+      },
+      {
+       "s": 0,
+       "e": 4,
+       "text": "君子務本",
+       "level": "phrase",
+       "from": "note",
+       "gloss": "the noble person attends to the root"
+      },
+      {
+       "s": 1,
+       "e": 2,
+       "text": "子",
+       "level": "char",
+       "from": "glossary",
+       "gloss": "son; also Master, a title of respect"
+      },
+      {
+       "s": 2,
+       "e": 3,
+       "text": "務",
+       "level": "char",
+       "from": "note",
+       "gloss": "to devote effort to, to attend to"
+      },
+      {
+       "s": 2,
+       "e": 4,
+       "text": "務本",
+       "level": "word",
+       "from": "note",
+       "gloss": "to attend to the root"
+      },
+      {
+       "s": 3,
+       "e": 4,
+       "text": "本",
+       "level": "char",
+       "from": "glossary",
+       "gloss": "root; foundation"
+      },
+      {
+       "s": 4,
+       "e": 5,
+       "text": "本",
+       "level": "char",
+       "from": "glossary",
+       "gloss": "root; foundation"
+      },
+      {
+       "s": 4,
+       "e": 6,
+       "text": "本立",
+       "level": "word",
+       "from": "note",
+       "gloss": "the root is established"
+      },
+      {
+       "s": 4,
+       "e": 9,
+       "text": "本立而道生",
+       "level": "phrase",
+       "from": "note",
+       "gloss": "once the root is established, the Way grows"
+      },
+      {
+       "s": 5,
+       "e": 6,
+       "text": "立",
+       "level": "char",
+       "from": "note",
+       "gloss": "to stand, to be established"
+      },
+      {
+       "s": 6,
+       "e": 7,
+       "text": "而",
+       "level": "char",
+       "from": "glossary",
+       "gloss": "and, and yet, but (joins verbs or clauses)"
+      },
+      {
+       "s": 7,
+       "e": 8,
+       "text": "道",
+       "level": "char",
+       "from": "note",
+       "gloss": "the Way, the right course"
+      },
+      {
+       "s": 7,
+       "e": 9,
+       "text": "道生",
+       "level": "word",
+       "from": "note",
+       "gloss": "the Way comes to life"
+      },
+      {
+       "s": 8,
+       "e": 9,
+       "text": "生",
+       "level": "char",
+       "from": "note",
+       "gloss": "to be born, to grow"
+      }
+     ],
+     "ladders": [
+      [
+       {
+        "level": "char",
+        "s": 0,
+        "e": 1,
+        "text": "君"
+       },
+       {
+        "level": "word",
+        "s": 0,
+        "e": 2,
+        "text": "君子"
+       },
+       {
+        "level": "phrase",
+        "s": 0,
+        "e": 4,
+        "text": "君子務本"
+       },
+       {
+        "level": "line",
+        "s": 0,
+        "e": 9,
+        "text": "君子務本本立而道生"
+       }
+      ],
+      [
+       {
+        "level": "char",
+        "s": 1,
+        "e": 2,
+        "text": "子"
+       },
+       {
+        "level": "word",
+        "s": 0,
+        "e": 2,
+        "text": "君子"
+       },
+       {
+        "level": "phrase",
+        "s": 0,
+        "e": 4,
+        "text": "君子務本"
+       },
+       {
+        "level": "line",
+        "s": 0,
+        "e": 9,
+        "text": "君子務本本立而道生"
+       }
+      ],
+      [
+       {
+        "level": "char",
+        "s": 2,
+        "e": 3,
+        "text": "務"
+       },
+       {
+        "level": "word",
+        "s": 2,
+        "e": 4,
+        "text": "務本"
+       },
+       {
+        "level": "phrase",
+        "s": 0,
+        "e": 4,
+        "text": "君子務本"
+       },
+       {
+        "level": "line",
+        "s": 0,
+        "e": 9,
+        "text": "君子務本本立而道生"
+       }
+      ],
+      [
+       {
+        "level": "char",
+        "s": 3,
+        "e": 4,
+        "text": "本"
+       },
+       {
+        "level": "word",
+        "s": 2,
+        "e": 4,
+        "text": "務本"
+       },
+       {
+        "level": "phrase",
+        "s": 0,
+        "e": 4,
+        "text": "君子務本"
+       },
+       {
+        "level": "line",
+        "s": 0,
+        "e": 9,
+        "text": "君子務本本立而道生"
+       }
+      ],
+      [
+       {
+        "level": "char",
+        "s": 4,
+        "e": 5,
+        "text": "本"
+       },
+       {
+        "level": "word",
+        "s": 4,
+        "e": 6,
+        "text": "本立"
+       },
+       {
+        "level": "phrase",
+        "s": 4,
+        "e": 9,
+        "text": "本立而道生"
+       },
+       {
+        "level": "line",
+        "s": 0,
+        "e": 9,
+        "text": "君子務本本立而道生"
+       }
+      ],
+      [
+       {
+        "level": "char",
+        "s": 5,
+        "e": 6,
+        "text": "立"
+       },
+       {
+        "level": "word",
+        "s": 4,
+        "e": 6,
+        "text": "本立"
+       },
+       {
+        "level": "phrase",
+        "s": 4,
+        "e": 9,
+        "text": "本立而道生"
+       },
+       {
+        "level": "line",
+        "s": 0,
+        "e": 9,
+        "text": "君子務本本立而道生"
+       }
+      ],
+      [
+       {
+        "level": "char",
+        "s": 6,
+        "e": 7,
+        "text": "而"
+       },
+       {
+        "level": "phrase",
+        "s": 4,
+        "e": 9,
+        "text": "本立而道生"
+       },
+       {
+        "level": "line",
+        "s": 0,
+        "e": 9,
+        "text": "君子務本本立而道生"
+       }
+      ],
+      [
+       {
+        "level": "char",
+        "s": 7,
+        "e": 8,
+        "text": "道"
+       },
+       {
+        "level": "word",
+        "s": 7,
+        "e": 9,
+        "text": "道生"
+       },
+       {
+        "level": "phrase",
+        "s": 4,
+        "e": 9,
+        "text": "本立而道生"
+       },
+       {
+        "level": "line",
+        "s": 0,
+        "e": 9,
+        "text": "君子務本本立而道生"
+       }
+      ],
+      [
+       {
+        "level": "char",
+        "s": 8,
+        "e": 9,
+        "text": "生"
+       },
+       {
+        "level": "word",
+        "s": 7,
+        "e": 9,
+        "text": "道生"
+       },
+       {
+        "level": "phrase",
+        "s": 4,
+        "e": 9,
+        "text": "本立而道生"
+       },
+       {
+        "level": "line",
+        "s": 0,
+        "e": 9,
+        "text": "君子務本本立而道生"
+       }
+      ]
+     ],
+     "parts": [
+      "君子務本@0",
+      "君子@0",
+      "務本@2",
+      "本立而道生@4",
+      "本立@4",
+      "道生@7"
+     ]
+    },
+    {
+     "characters": "孝弟也者其為仁之本與",
+     "pinyin": [
+      "xiào",
+      "tì",
+      "yě",
+      "zhě",
+      "qí",
+      "wéi",
+      "rén",
+      "zhī",
+      "běn",
+      "yú"
+     ],
+     "spans": [
+      {
+       "s": 0,
+       "e": 1,
+       "text": "孝",
+       "level": "char",
+       "from": "note",
+       "gloss": "devotion to one's parents"
+      },
+      {
+       "s": 0,
+       "e": 2,
+       "text": "孝弟",
+       "level": "word",
+       "from": "glossary",
+       "gloss": "filial and fraternal",
+       "note": "Good to one's parents (孝) and respectful to elder brothers (弟). 弟 is read tì here and stands for 悌."
+      },
+      {
+       "s": 0,
+       "e": 4,
+       "text": "孝弟也者",
+       "level": "phrase",
+       "from": "note",
+       "gloss": "as for filial and fraternal conduct"
+      },
+      {
+       "s": 1,
+       "e": 2,
+       "text": "弟",
+       "level": "char",
+       "from": "note",
+       "gloss": "respect for elder brothers",
+       "note": "Read tì, standing for 悌."
+      },
+      {
+       "s": 2,
+       "e": 3,
+       "text": "也",
+       "level": "char",
+       "from": "glossary",
+       "gloss": "particle marking a statement, or a pause after the topic"
+      },
+      {
+       "s": 2,
+       "e": 4,
+       "text": "也者",
+       "level": "word",
+       "from": "note",
+       "gloss": "as for … (sets up the topic)",
+       "note": "也者 after a term marks it as the thing about to be defined."
+      },
+      {
+       "s": 3,
+       "e": 4,
+       "text": "者",
+       "level": "char",
+       "from": "glossary",
+       "gloss": "the one who, those who; turns what comes before into a noun"
+      },
+      {
+       "s": 4,
+       "e": 5,
+       "text": "其",
+       "level": "char",
+       "from": "glossary",
+       "gloss": "his, her, its, their; also a mood word, 'surely'"
+      },
+      {
+       "s": 4,
+       "e": 10,
+       "text": "其為仁之本與",
+       "level": "phrase",
+       "from": "note",
+       "gloss": "surely this is the root of humaneness!",
+       "note": "Zhu Xi groups 為仁 together: 'the root of practising humaneness'. For him humaneness itself is the deeper root."
+      },
+      {
+       "s": 5,
+       "e": 6,
+       "text": "為",
+       "level": "char",
+       "from": "glossary",
+       "gloss": "to be, to act as, to do",
+       "note": "Read wéi as a verb. The reading wèi means 'for, on behalf of'."
+      },
+      {
+       "s": 6,
+       "e": 7,
+       "text": "仁",
+       "level": "char",
+       "from": "glossary",
+       "gloss": "humaneness, goodness toward others",
+       "note": "The central virtue of the Analects. Confucius never gives it one fixed definition."
+      },
+      {
+       "s": 6,
+       "e": 9,
+       "text": "仁之本",
+       "level": "phrase",
+       "from": "note",
+       "gloss": "the root of humaneness"
+      },
+      {
+       "s": 7,
+       "e": 8,
+       "text": "之",
+       "level": "char",
+       "from": "glossary",
+       "gloss": "it, them; also the linking particle: A 之 B means B of A"
+      },
+      {
+       "s": 8,
+       "e": 9,
+       "text": "本",
+       "level": "char",
+       "from": "glossary",
+       "gloss": "root; foundation"
+      },
+      {
+       "s": 9,
+       "e": 10,
+       "text": "與",
+       "level": "char",
+       "from": "note",
+       "gloss": "surely … ! (closing particle)",
+       "note": "Read yú at the end of a sentence, later written 歟. It softens a claim into 'surely it is'. The everyday reading yǔ means 'and, with'."
+      }
+     ],
+     "ladders": [
+      [
+       {
+        "level": "char",
+        "s": 0,
+        "e": 1,
+        "text": "孝"
+       },
+       {
+        "level": "word",
+        "s": 0,
+        "e": 2,
+        "text": "孝弟"
+       },
+       {
+        "level": "phrase",
+        "s": 0,
+        "e": 4,
+        "text": "孝弟也者"
+       },
+       {
+        "level": "line",
+        "s": 0,
+        "e": 10,
+        "text": "孝弟也者其為仁之本與"
+       }
+      ],
+      [
+       {
+        "level": "char",
+        "s": 1,
+        "e": 2,
+        "text": "弟"
+       },
+       {
+        "level": "word",
+        "s": 0,
+        "e": 2,
+        "text": "孝弟"
+       },
+       {
+        "level": "phrase",
+        "s": 0,
+        "e": 4,
+        "text": "孝弟也者"
+       },
+       {
+        "level": "line",
+        "s": 0,
+        "e": 10,
+        "text": "孝弟也者其為仁之本與"
+       }
+      ],
+      [
+       {
+        "level": "char",
+        "s": 2,
+        "e": 3,
+        "text": "也"
+       },
+       {
+        "level": "word",
+        "s": 2,
+        "e": 4,
+        "text": "也者"
+       },
+       {
+        "level": "phrase",
+        "s": 0,
+        "e": 4,
+        "text": "孝弟也者"
+       },
+       {
+        "level": "line",
+        "s": 0,
+        "e": 10,
+        "text": "孝弟也者其為仁之本與"
+       }
+      ],
+      [
+       {
+        "level": "char",
+        "s": 3,
+        "e": 4,
+        "text": "者"
+       },
+       {
+        "level": "word",
+        "s": 2,
+        "e": 4,
+        "text": "也者"
+       },
+       {
+        "level": "phrase",
+        "s": 0,
+        "e": 4,
+        "text": "孝弟也者"
+       },
+       {
+        "level": "line",
+        "s": 0,
+        "e": 10,
+        "text": "孝弟也者其為仁之本與"
+       }
+      ],
+      [
+       {
+        "level": "char",
+        "s": 4,
+        "e": 5,
+        "text": "其"
+       },
+       {
+        "level": "phrase",
+        "s": 4,
+        "e": 10,
+        "text": "其為仁之本與"
+       },
+       {
+        "level": "line",
+        "s": 0,
+        "e": 10,
+        "text": "孝弟也者其為仁之本與"
+       }
+      ],
+      [
+       {
+        "level": "char",
+        "s": 5,
+        "e": 6,
+        "text": "為"
+       },
+       {
+        "level": "phrase",
+        "s": 4,
+        "e": 10,
+        "text": "其為仁之本與"
+       },
+       {
+        "level": "line",
+        "s": 0,
+        "e": 10,
+        "text": "孝弟也者其為仁之本與"
+       }
+      ],
+      [
+       {
+        "level": "char",
+        "s": 6,
+        "e": 7,
+        "text": "仁"
+       },
+       {
+        "level": "phrase",
+        "s": 6,
+        "e": 9,
+        "text": "仁之本"
+       },
+       {
+        "level": "phrase",
+        "s": 4,
+        "e": 10,
+        "text": "其為仁之本與"
+       },
+       {
+        "level": "line",
+        "s": 0,
+        "e": 10,
+        "text": "孝弟也者其為仁之本與"
+       }
+      ],
+      [
+       {
+        "level": "char",
+        "s": 7,
+        "e": 8,
+        "text": "之"
+       },
+       {
+        "level": "phrase",
+        "s": 6,
+        "e": 9,
+        "text": "仁之本"
+       },
+       {
+        "level": "phrase",
+        "s": 4,
+        "e": 10,
+        "text": "其為仁之本與"
+       },
+       {
+        "level": "line",
+        "s": 0,
+        "e": 10,
+        "text": "孝弟也者其為仁之本與"
+       }
+      ],
+      [
+       {
+        "level": "char",
+        "s": 8,
+        "e": 9,
+        "text": "本"
+       },
+       {
+        "level": "phrase",
+        "s": 6,
+        "e": 9,
+        "text": "仁之本"
+       },
+       {
+        "level": "phrase",
+        "s": 4,
+        "e": 10,
+        "text": "其為仁之本與"
+       },
+       {
+        "level": "line",
+        "s": 0,
+        "e": 10,
+        "text": "孝弟也者其為仁之本與"
+       }
+      ],
+      [
+       {
+        "level": "char",
+        "s": 9,
+        "e": 10,
+        "text": "與"
+       },
+       {
+        "level": "phrase",
+        "s": 4,
+        "e": 10,
+        "text": "其為仁之本與"
+       },
+       {
+        "level": "line",
+        "s": 0,
+        "e": 10,
+        "text": "孝弟也者其為仁之本與"
+       }
+      ]
+     ],
+     "parts": [
+      "孝弟也者@0",
+      "孝弟@0",
+      "也者@2",
+      "其為仁之本與@4",
+      "仁之本@6"
+     ]
+    },
+    {
+     "characters": "子曰巧言令色鮮矣仁",
+     "pinyin": [
+      "zǐ",
+      "yuē",
+      "qiǎo",
+      "yán",
+      "lìng",
+      "sè",
+      "xiǎn",
+      "yǐ",
+      "rén"
+     ],
+     "spans": [
+      {
+       "s": 0,
+       "e": 1,
+       "text": "子",
+       "level": "char",
+       "from": "note",
+       "gloss": "the Master"
+      },
+      {
+       "s": 0,
+       "e": 2,
+       "text": "子曰",
+       "level": "word",
+       "from": "note",
+       "gloss": "the Master said"
+      },
+      {
+       "s": 1,
+       "e": 2,
+       "text": "曰",
+       "level": "char",
+       "from": "glossary",
+       "gloss": "said, says"
+      },
+      {
+       "s": 2,
+       "e": 3,
+       "text": "巧",
+       "level": "char",
+       "from": "note",
+       "gloss": "clever, artful"
+      },
+      {
+       "s": 2,
+       "e": 4,
+       "text": "巧言",
+       "level": "word",
+       "from": "note",
+       "gloss": "clever words, smooth talk"
+      },
+      {
+       "s": 2,
+       "e": 6,
+       "text": "巧言令色",
+       "level": "phrase",
+       "from": "note",
+       "gloss": "smooth talk and an ingratiating face"
+      },
+      {
+       "s": 3,
+       "e": 4,
+       "text": "言",
+       "level": "char",
+       "from": "note",
+       "gloss": "words, speech"
+      },
+      {
+       "s": 4,
+       "e": 5,
+       "text": "令",
+       "level": "char",
+       "from": "note",
+       "gloss": "fine, pleasing",
+       "note": "An adjective here. More often 令 is the verb 'to order'."
+      },
+      {
+       "s": 4,
+       "e": 6,
+       "text": "令色",
+       "level": "word",
+       "from": "note",
+       "gloss": "an ingratiating expression"
+      },
+      {
+       "s": 5,
+       "e": 6,
+       "text": "色",
+       "level": "char",
+       "from": "note",
+       "gloss": "facial expression, countenance"
+      },
+      {
+       "s": 6,
+       "e": 7,
+       "text": "鮮",
+       "level": "char",
+       "from": "glossary",
+       "gloss": "rare, few",
+       "note": "Read xiǎn. The reading xiān means 'fresh'."
+      },
+      {
+       "s": 6,
+       "e": 9,
+       "text": "鮮矣仁",
+       "level": "phrase",
+       "from": "note",
+       "gloss": "rare indeed is humaneness",
+       "note": "Inverted for emphasis. The plain order would be 仁鮮矣."
+      },
+      {
+       "s": 7,
+       "e": 8,
+       "text": "矣",
+       "level": "char",
+       "from": "glossary",
+       "gloss": "particle marking a completed state or a firm conclusion"
+      },
+      {
+       "s": 8,
+       "e": 9,
+       "text": "仁",
+       "level": "char",
+       "from": "glossary",
+       "gloss": "humaneness, goodness toward others",
+       "note": "The central virtue of the Analects. Confucius never gives it one fixed definition."
+      }
+     ],
+     "ladders": [
+      [
+       {
+        "level": "char",
+        "s": 0,
+        "e": 1,
+        "text": "子"
+       },
+       {
+        "level": "word",
+        "s": 0,
+        "e": 2,
+        "text": "子曰"
+       },
+       {
+        "level": "line",
+        "s": 0,
+        "e": 9,
+        "text": "子曰巧言令色鮮矣仁"
+       }
+      ],
+      [
+       {
+        "level": "char",
+        "s": 1,
+        "e": 2,
+        "text": "曰"
+       },
+       {
+        "level": "word",
+        "s": 0,
+        "e": 2,
+        "text": "子曰"
+       },
+       {
+        "level": "line",
+        "s": 0,
+        "e": 9,
+        "text": "子曰巧言令色鮮矣仁"
+       }
+      ],
+      [
+       {
+        "level": "char",
+        "s": 2,
+        "e": 3,
+        "text": "巧"
+       },
+       {
+        "level": "word",
+        "s": 2,
+        "e": 4,
+        "text": "巧言"
+       },
+       {
+        "level": "phrase",
+        "s": 2,
+        "e": 6,
+        "text": "巧言令色"
+       },
+       {
+        "level": "line",
+        "s": 0,
+        "e": 9,
+        "text": "子曰巧言令色鮮矣仁"
+       }
+      ],
+      [
+       {
+        "level": "char",
+        "s": 3,
+        "e": 4,
+        "text": "言"
+       },
+       {
+        "level": "word",
+        "s": 2,
+        "e": 4,
+        "text": "巧言"
+       },
+       {
+        "level": "phrase",
+        "s": 2,
+        "e": 6,
+        "text": "巧言令色"
+       },
+       {
+        "level": "line",
+        "s": 0,
+        "e": 9,
+        "text": "子曰巧言令色鮮矣仁"
+       }
+      ],
+      [
+       {
+        "level": "char",
+        "s": 4,
+        "e": 5,
+        "text": "令"
+       },
+       {
+        "level": "word",
+        "s": 4,
+        "e": 6,
+        "text": "令色"
+       },
+       {
+        "level": "phrase",
+        "s": 2,
+        "e": 6,
+        "text": "巧言令色"
+       },
+       {
+        "level": "line",
+        "s": 0,
+        "e": 9,
+        "text": "子曰巧言令色鮮矣仁"
+       }
+      ],
+      [
+       {
+        "level": "char",
+        "s": 5,
+        "e": 6,
+        "text": "色"
+       },
+       {
+        "level": "word",
+        "s": 4,
+        "e": 6,
+        "text": "令色"
+       },
+       {
+        "level": "phrase",
+        "s": 2,
+        "e": 6,
+        "text": "巧言令色"
+       },
+       {
+        "level": "line",
+        "s": 0,
+        "e": 9,
+        "text": "子曰巧言令色鮮矣仁"
+       }
+      ],
+      [
+       {
+        "level": "char",
+        "s": 6,
+        "e": 7,
+        "text": "鮮"
+       },
+       {
+        "level": "phrase",
+        "s": 6,
+        "e": 9,
+        "text": "鮮矣仁"
+       },
+       {
+        "level": "line",
+        "s": 0,
+        "e": 9,
+        "text": "子曰巧言令色鮮矣仁"
+       }
+      ],
+      [
+       {
+        "level": "char",
+        "s": 7,
+        "e": 8,
+        "text": "矣"
+       },
+       {
+        "level": "phrase",
+        "s": 6,
+        "e": 9,
+        "text": "鮮矣仁"
+       },
+       {
+        "level": "line",
+        "s": 0,
+        "e": 9,
+        "text": "子曰巧言令色鮮矣仁"
+       }
+      ],
+      [
+       {
+        "level": "char",
+        "s": 8,
+        "e": 9,
+        "text": "仁"
+       },
+       {
+        "level": "phrase",
+        "s": 6,
+        "e": 9,
+        "text": "鮮矣仁"
+       },
+       {
+        "level": "line",
+        "s": 0,
+        "e": 9,
+        "text": "子曰巧言令色鮮矣仁"
+       }
+      ]
+     ],
+     "parts": [
+      "子曰@0",
+      "巧言令色@2",
+      "巧言@2",
+      "令色@4",
+      "鮮矣仁@6"
+     ]
+    }
+   ]
+  }
+ ]
+}

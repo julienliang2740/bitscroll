@@ -1,0 +1,766 @@
+{
+ "source": "fixtures/edge/edge.json",
+ "chapters": [
+  {
+   "id": "a",
+   "lines": [
+    {
+     "characters": "道",
+     "pinyin": [
+      "dào"
+     ],
+     "spans": [],
+     "ladders": [
+      [
+       {
+        "level": "line",
+        "s": 0,
+        "e": 1,
+        "text": "道"
+       }
+      ]
+     ],
+     "parts": []
+    },
+    {
+     "characters": "乾乾乾",
+     "pinyin": [
+      "qián",
+      "qián",
+      "qián"
+     ],
+     "spans": [
+      {
+       "s": 0,
+       "e": 1,
+       "text": "乾",
+       "level": "char",
+       "from": "glossary",
+       "gloss": "strong, active",
+       "note": "Glossary note for 乾."
+      },
+      {
+       "s": 1,
+       "e": 2,
+       "text": "乾",
+       "level": "char",
+       "from": "glossary",
+       "gloss": "strong, active",
+       "note": "Glossary note for 乾."
+      },
+      {
+       "s": 1,
+       "e": 3,
+       "text": "乾乾",
+       "level": "word",
+       "from": "note",
+       "gloss": "second overlapping 乾乾 (characters 2-3)"
+      },
+      {
+       "s": 2,
+       "e": 3,
+       "text": "乾",
+       "level": "char",
+       "from": "note",
+       "gloss": "third 乾, from a line note",
+       "note": "Overrides the glossary at this position only."
+      }
+     ],
+     "ladders": [
+      [
+       {
+        "level": "char",
+        "s": 0,
+        "e": 1,
+        "text": "乾"
+       },
+       {
+        "level": "line",
+        "s": 0,
+        "e": 3,
+        "text": "乾乾乾"
+       }
+      ],
+      [
+       {
+        "level": "char",
+        "s": 1,
+        "e": 2,
+        "text": "乾"
+       },
+       {
+        "level": "word",
+        "s": 1,
+        "e": 3,
+        "text": "乾乾"
+       },
+       {
+        "level": "line",
+        "s": 0,
+        "e": 3,
+        "text": "乾乾乾"
+       }
+      ],
+      [
+       {
+        "level": "char",
+        "s": 2,
+        "e": 3,
+        "text": "乾"
+       },
+       {
+        "level": "word",
+        "s": 1,
+        "e": 3,
+        "text": "乾乾"
+       },
+       {
+        "level": "line",
+        "s": 0,
+        "e": 3,
+        "text": "乾乾乾"
+       }
+      ]
+     ],
+     "parts": [
+      "乾乾@1"
+     ]
+    },
+    {
+     "characters": "𠀀之道",
+     "pinyin": [
+      "hē",
+      "zhī",
+      "dào"
+     ],
+     "spans": [
+      {
+       "s": 0,
+       "e": 2,
+       "text": "𠀀之",
+       "level": "word",
+       "from": "note",
+       "gloss": "a two-character note starting on an astral character"
+      },
+      {
+       "s": 1,
+       "e": 2,
+       "text": "之",
+       "level": "char",
+       "from": "glossary",
+       "gloss": "linking particle"
+      }
+     ],
+     "ladders": [
+      [
+       {
+        "level": "char",
+        "s": 0,
+        "e": 1,
+        "text": "𠀀",
+        "bare": true
+       },
+       {
+        "level": "word",
+        "s": 0,
+        "e": 2,
+        "text": "𠀀之"
+       },
+       {
+        "level": "line",
+        "s": 0,
+        "e": 3,
+        "text": "𠀀之道"
+       }
+      ],
+      [
+       {
+        "level": "char",
+        "s": 1,
+        "e": 2,
+        "text": "之"
+       },
+       {
+        "level": "word",
+        "s": 0,
+        "e": 2,
+        "text": "𠀀之"
+       },
+       {
+        "level": "line",
+        "s": 0,
+        "e": 3,
+        "text": "𠀀之道"
+       }
+      ],
+      [
+       {
+        "level": "char",
+        "s": 2,
+        "e": 3,
+        "text": "道",
+        "bare": true
+       },
+       {
+        "level": "line",
+        "s": 0,
+        "e": 3,
+        "text": "𠀀之道"
+       }
+      ]
+     ],
+     "parts": [
+      "𠀀之@0"
+     ]
+    },
+    {
+     "characters": "學而時習之不亦說乎",
+     "pinyin": [
+      "xué",
+      "ér",
+      "shí",
+      "xí",
+      "zhī",
+      "bù",
+      "yì",
+      "yuè",
+      "hū"
+     ],
+     "spans": [
+      {
+       "s": 0,
+       "e": 5,
+       "text": "學而時習之",
+       "level": "phrase",
+       "from": "glossary",
+       "gloss": "glossary entry as long as the whole line (must be ignored on that line)"
+      },
+      {
+       "s": 4,
+       "e": 5,
+       "text": "之",
+       "level": "char",
+       "from": "glossary",
+       "gloss": "linking particle"
+      },
+      {
+       "s": 4,
+       "e": 6,
+       "text": "之不",
+       "level": "word",
+       "from": "note",
+       "gloss": "a note that runs across the comma"
+      },
+      {
+       "s": 7,
+       "e": 8,
+       "text": "說",
+       "level": "word",
+       "from": "note",
+       "gloss": "pleased"
+      }
+     ],
+     "ladders": [
+      [
+       {
+        "level": "char",
+        "s": 0,
+        "e": 1,
+        "text": "學",
+        "bare": true
+       },
+       {
+        "level": "phrase",
+        "s": 0,
+        "e": 5,
+        "text": "學而時習之"
+       },
+       {
+        "level": "line",
+        "s": 0,
+        "e": 9,
+        "text": "學而時習之不亦說乎"
+       }
+      ],
+      [
+       {
+        "level": "char",
+        "s": 1,
+        "e": 2,
+        "text": "而",
+        "bare": true
+       },
+       {
+        "level": "phrase",
+        "s": 0,
+        "e": 5,
+        "text": "學而時習之"
+       },
+       {
+        "level": "line",
+        "s": 0,
+        "e": 9,
+        "text": "學而時習之不亦說乎"
+       }
+      ],
+      [
+       {
+        "level": "char",
+        "s": 2,
+        "e": 3,
+        "text": "時",
+        "bare": true
+       },
+       {
+        "level": "phrase",
+        "s": 0,
+        "e": 5,
+        "text": "學而時習之"
+       },
+       {
+        "level": "line",
+        "s": 0,
+        "e": 9,
+        "text": "學而時習之不亦說乎"
+       }
+      ],
+      [
+       {
+        "level": "char",
+        "s": 3,
+        "e": 4,
+        "text": "習",
+        "bare": true
+       },
+       {
+        "level": "phrase",
+        "s": 0,
+        "e": 5,
+        "text": "學而時習之"
+       },
+       {
+        "level": "line",
+        "s": 0,
+        "e": 9,
+        "text": "學而時習之不亦說乎"
+       }
+      ],
+      [
+       {
+        "level": "char",
+        "s": 4,
+        "e": 5,
+        "text": "之"
+       },
+       {
+        "level": "word",
+        "s": 4,
+        "e": 6,
+        "text": "之不"
+       },
+       {
+        "level": "phrase",
+        "s": 0,
+        "e": 5,
+        "text": "學而時習之"
+       },
+       {
+        "level": "line",
+        "s": 0,
+        "e": 9,
+        "text": "學而時習之不亦說乎"
+       }
+      ],
+      [
+       {
+        "level": "char",
+        "s": 5,
+        "e": 6,
+        "text": "不",
+        "bare": true
+       },
+       {
+        "level": "word",
+        "s": 4,
+        "e": 6,
+        "text": "之不"
+       },
+       {
+        "level": "line",
+        "s": 0,
+        "e": 9,
+        "text": "學而時習之不亦說乎"
+       }
+      ],
+      [
+       {
+        "level": "char",
+        "s": 6,
+        "e": 7,
+        "text": "亦",
+        "bare": true
+       },
+       {
+        "level": "line",
+        "s": 0,
+        "e": 9,
+        "text": "學而時習之不亦說乎"
+       }
+      ],
+      [
+       {
+        "level": "word",
+        "s": 7,
+        "e": 8,
+        "text": "說"
+       },
+       {
+        "level": "line",
+        "s": 0,
+        "e": 9,
+        "text": "學而時習之不亦說乎"
+       }
+      ],
+      [
+       {
+        "level": "char",
+        "s": 8,
+        "e": 9,
+        "text": "乎",
+        "bare": true
+       },
+       {
+        "level": "line",
+        "s": 0,
+        "e": 9,
+        "text": "學而時習之不亦說乎"
+       }
+      ]
+     ],
+     "parts": [
+      "學而時習之@0",
+      "之不@4"
+     ]
+    },
+    {
+     "characters": "學而時習之",
+     "pinyin": [],
+     "spans": [
+      {
+       "s": 4,
+       "e": 5,
+       "text": "之",
+       "level": "char",
+       "from": "glossary",
+       "gloss": "linking particle"
+      }
+     ],
+     "ladders": [
+      [
+       {
+        "level": "char",
+        "s": 0,
+        "e": 1,
+        "text": "學",
+        "bare": true
+       },
+       {
+        "level": "line",
+        "s": 0,
+        "e": 5,
+        "text": "學而時習之"
+       }
+      ],
+      [
+       {
+        "level": "char",
+        "s": 1,
+        "e": 2,
+        "text": "而",
+        "bare": true
+       },
+       {
+        "level": "line",
+        "s": 0,
+        "e": 5,
+        "text": "學而時習之"
+       }
+      ],
+      [
+       {
+        "level": "char",
+        "s": 2,
+        "e": 3,
+        "text": "時",
+        "bare": true
+       },
+       {
+        "level": "line",
+        "s": 0,
+        "e": 5,
+        "text": "學而時習之"
+       }
+      ],
+      [
+       {
+        "level": "char",
+        "s": 3,
+        "e": 4,
+        "text": "習",
+        "bare": true
+       },
+       {
+        "level": "line",
+        "s": 0,
+        "e": 5,
+        "text": "學而時習之"
+       }
+      ],
+      [
+       {
+        "level": "char",
+        "s": 4,
+        "e": 5,
+        "text": "之"
+       },
+       {
+        "level": "line",
+        "s": 0,
+        "e": 5,
+        "text": "學而時習之"
+       }
+      ]
+     ],
+     "parts": []
+    },
+    {
+     "characters": "君子之道",
+     "pinyin": [
+      "jūn",
+      "zǐ",
+      "zhī",
+      "dào"
+     ],
+     "spans": [
+      {
+       "s": 0,
+       "e": 1,
+       "text": "君",
+       "level": "char",
+       "from": "glossary",
+       "gloss": "lord"
+      },
+      {
+       "s": 0,
+       "e": 2,
+       "text": "君子",
+       "level": "word",
+       "from": "note",
+       "gloss": "line note wins over the glossary for the same range"
+      },
+      {
+       "s": 1,
+       "e": 2,
+       "text": "子",
+       "level": "char",
+       "from": "glossary",
+       "gloss": "son"
+      },
+      {
+       "s": 2,
+       "e": 3,
+       "text": "之",
+       "level": "char",
+       "from": "glossary",
+       "gloss": "linking particle"
+      }
+     ],
+     "ladders": [
+      [
+       {
+        "level": "char",
+        "s": 0,
+        "e": 1,
+        "text": "君"
+       },
+       {
+        "level": "word",
+        "s": 0,
+        "e": 2,
+        "text": "君子"
+       },
+       {
+        "level": "line",
+        "s": 0,
+        "e": 4,
+        "text": "君子之道"
+       }
+      ],
+      [
+       {
+        "level": "char",
+        "s": 1,
+        "e": 2,
+        "text": "子"
+       },
+       {
+        "level": "word",
+        "s": 0,
+        "e": 2,
+        "text": "君子"
+       },
+       {
+        "level": "line",
+        "s": 0,
+        "e": 4,
+        "text": "君子之道"
+       }
+      ],
+      [
+       {
+        "level": "char",
+        "s": 2,
+        "e": 3,
+        "text": "之"
+       },
+       {
+        "level": "line",
+        "s": 0,
+        "e": 4,
+        "text": "君子之道"
+       }
+      ],
+      [
+       {
+        "level": "char",
+        "s": 3,
+        "e": 4,
+        "text": "道",
+        "bare": true
+       },
+       {
+        "level": "line",
+        "s": 0,
+        "e": 4,
+        "text": "君子之道"
+       }
+      ]
+     ],
+     "parts": [
+      "君子@0"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "b",
+   "lines": [
+    {
+     "characters": "初九潛龍勿用",
+     "pinyin": [
+      "chū",
+      "jiǔ",
+      "qián",
+      "lóng",
+      "wù",
+      "yòng"
+     ],
+     "spans": [],
+     "ladders": [
+      [
+       {
+        "level": "char",
+        "s": 0,
+        "e": 1,
+        "text": "初",
+        "bare": true
+       },
+       {
+        "level": "line",
+        "s": 0,
+        "e": 6,
+        "text": "初九潛龍勿用"
+       }
+      ],
+      [
+       {
+        "level": "char",
+        "s": 1,
+        "e": 2,
+        "text": "九",
+        "bare": true
+       },
+       {
+        "level": "line",
+        "s": 0,
+        "e": 6,
+        "text": "初九潛龍勿用"
+       }
+      ],
+      [
+       {
+        "level": "char",
+        "s": 2,
+        "e": 3,
+        "text": "潛",
+        "bare": true
+       },
+       {
+        "level": "line",
+        "s": 0,
+        "e": 6,
+        "text": "初九潛龍勿用"
+       }
+      ],
+      [
+       {
+        "level": "char",
+        "s": 3,
+        "e": 4,
+        "text": "龍",
+        "bare": true
+       },
+       {
+        "level": "line",
+        "s": 0,
+        "e": 6,
+        "text": "初九潛龍勿用"
+       }
+      ],
+      [
+       {
+        "level": "char",
+        "s": 4,
+        "e": 5,
+        "text": "勿",
+        "bare": true
+       },
+       {
+        "level": "line",
+        "s": 0,
+        "e": 6,
+        "text": "初九潛龍勿用"
+       }
+      ],
+      [
+       {
+        "level": "char",
+        "s": 5,
+        "e": 6,
+        "text": "用",
+        "bare": true
+       },
+       {
+        "level": "line",
+        "s": 0,
+        "e": 6,
+        "text": "初九潛龍勿用"
+       }
+      ]
+     ],
+     "parts": []
+    }
+   ]
+  }
+ ]
+}

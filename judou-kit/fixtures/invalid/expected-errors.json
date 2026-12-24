@@ -1,0 +1,83 @@
+{
+  "bad-book-id.json": {
+    "errors": [
+      "Book \"id\" must be letters and digits only."
+    ],
+    "stillLoads": true
+  },
+  "bad-chapter-id.json": {
+    "errors": [
+      "Chapter 1: \"id\" must be letters and digits only."
+    ],
+    "stillLoads": true
+  },
+  "duplicate-note.json": {
+    "errors": [
+      "Chapter 1, line 1: two notes cover \"常道\" at the same place."
+    ],
+    "stillLoads": true
+  },
+  "many-errors.json": {
+    "errors": [
+      "Chapter 1, line 1: pinyin has 2 syllables for 3 characters.",
+      "Chapter 1, line 2: pinyin has 1 syllables for 3 characters.",
+      "Chapter 1, line 3: \"simp\" must be the same length as \"text\".",
+      "Chapter 1, line 4: \"simp\" must be the same length as \"text\".",
+      "Chapter 1, line 5: note \"火\" is not in the text.",
+      "Chapter 1, line 6: note \"土\" is not in the text.",
+      "Chapter 1, line 7: note \"金\" is not in the text.",
+      "Chapter 1, line 8: note \"木\" is not in the text.",
+      "Chapter 1, line 9: note \"水\" (n=2) is not in the text.",
+      "Chapter 1, line 10: two notes cover \"上善\" at the same place."
+    ],
+    "stillLoads": true
+  },
+  "no-chapters.json": {
+    "errors": [
+      "This is not a Judou book: it needs a \"chapters\" list."
+    ],
+    "stillLoads": false
+  },
+  "not-json.json": {
+    "errors": [
+      "This file is not valid JSON: <parser message>"
+    ],
+    "stillLoads": false
+  },
+  "note-covers-whole-line.json": {
+    "errors": [
+      "Chapter 1, line 1: note \"上善若水\" covers the whole line; use the line's own \"gloss\" and \"note\"."
+    ],
+    "stillLoads": true
+  },
+  "note-not-in-text.json": {
+    "errors": [
+      "Chapter 1, line 1: note \"名\" is not in the text."
+    ],
+    "stillLoads": true
+  },
+  "note-occurrence-out-of-range.json": {
+    "errors": [
+      "Chapter 1, line 1: note \"道\" (n=4) is not in the text."
+    ],
+    "stillLoads": true
+  },
+  "note-with-punctuation.json": {
+    "errors": [
+      "Chapter 1, line 1: note \"道，非\" is not in the text."
+    ],
+    "stillLoads": true
+  },
+  "pinyin-count.json": {
+    "errors": [
+      "Chapter 1, line 1: pinyin has 5 syllables for 6 characters."
+    ],
+    "stillLoads": true
+  },
+  "simp-length.json": {
+    "errors": [
+      "Chapter 1, line 1: \"simp\" must be the same length as \"text\"."
+    ],
+    "stillLoads": true
+  }
+}

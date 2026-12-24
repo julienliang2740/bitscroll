@@ -1,0 +1,536 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Judou classics reader</title>
+<meta name="claude:search" content="Judou is a reader for classical Chinese texts such as the Tao Te Ching, the Analects and the I Ching. Each chapter is a page with one line of text per row; you tap a character to see its meaning and tap again to widen to the word, phrase and whole line. Pinyin, punctuation, translation and simplified script can be switched on and off. Indigo book-cover header, pale paper, red punctuation marks. An annotated reader, interlinear gloss viewer, study edition.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Gentium+Book+Plus:ital,wght@0,400;0,700;1,400&family=Noto+Serif+SC:wght@500;900&family=Noto+Serif+TC:wght@500;900&display=swap" rel="stylesheet">
+<style>
+/* Plan: a thread-bound book. Indigo cover for chrome, cool pale paper for the page, ink for text,
+   cinnabar only for punctuation (readers' red brush marks). One column of text; explanations live
+   in a sheet below (phone) or a side column (iPad landscape). */
+:root{
+  --paper:#EFF1EC; --panel:#F8F9F6; --ink:#1A1D23; --ink-2:#5A616D; --rule:#C8CCC6;
+  --cover:#23406C; --on-cover:#F1F3EE; --indigo:#23406C; --wash:#D5DEEC; --cinnabar:#C0361F;
+  --han:"Noto Serif TC","Songti TC","Noto Serif CJK TC","Source Han Serif TC","PMingLiU",serif;
+  --han-s:"Noto Serif SC","Songti SC","Noto Serif CJK SC","Source Han Serif SC","SimSun",serif;
+  --latin:"Gentium Book Plus","Gentium Plus","Charis SIL","Iowan Old Style","Palatino Linotype",Georgia,serif;
+  --hz:clamp(27px,7.6vw,32px);
+}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){color-scheme:dark;
+  --paper:#14161A; --panel:#1B1E23; --ink:#E8E6DF; --ink-2:#9BA1AA; --rule:#30343C;
+  --cover:#1B2A45; --on-cover:#E8E6DF; --indigo:#93B3E6; --wash:#27364F; --cinnabar:#F0694D;}}
+:root[data-theme="dark"]{color-scheme:dark;
+  --paper:#14161A; --panel:#1B1E23; --ink:#E8E6DF; --ink-2:#9BA1AA; --rule:#30343C;
+  --cover:#1B2A45; --on-cover:#E8E6DF; --indigo:#93B3E6; --wash:#27364F; --cinnabar:#F0694D;}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+*{box-sizing:border-box}
+html,body{height:100%}
+body{margin:0;background:var(--paper);color:var(--ink);font-family:var(--latin);font-size:16px;line-height:1.45;
+  display:grid;grid-template-columns:minmax(0,1fr);grid-template-rows:auto auto minmax(0,1fr) auto auto;
+  grid-template-areas:"bar" "tools" "page" "panel" "pager";overflow:hidden}
+body.has-sel{grid-template-rows:auto auto minmax(0,54fr) minmax(0,46fr) auto}
+button{font:inherit;color:inherit;cursor:pointer;-webkit-tap-highlight-color:transparent}
+:focus-visible{outline:2px solid var(--indigo);outline-offset:2px}
+[hidden]{display:none!important}
+@media (min-width:880px){
+  :root{--hz:36px}
+  body,body.has-sel{grid-template-columns:minmax(0,1fr) 400px;grid-template-rows:auto auto minmax(0,1fr) auto;
+    grid-template-areas:"bar bar" "tools panel" "page panel" "pager panel"}
+}
+</style>
+</head>
+<body class="no-tr">
+
+<style>
+.bar{grid-area:bar;background:var(--cover);color:var(--on-cover);display:flex;align-items:center;gap:12px;
+  padding:10px 16px 11px;position:relative}
+.bar::after{content:"";position:absolute;left:0;right:0;bottom:3px;border-bottom:1px dashed var(--on-cover);opacity:.45}
+.slip{background:var(--on-cover);color:#1A1D23;border:0;border-radius:2px;padding:5px 10px 6px;display:flex;
+  align-items:baseline;gap:9px;min-width:0;text-align:left}
+.slip-zh{font-family:var(--han);font-weight:900;font-size:19px;letter-spacing:.08em;white-space:nowrap}
+.slip-meta{font-size:13.5px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;min-width:0}
+.slip-go{font-size:12px;opacity:.7}
+.brand{margin-left:auto;font-family:var(--han);font-size:15px;white-space:nowrap;opacity:.9}
+.brand i{font-family:var(--latin);font-size:13px;margin-left:4px}
+</style>
+<header class="bar">
+  <button class="slip" id="open-lib" type="button" aria-label="Choose a book and chapter">
+    <span class="slip-zh" id="slip-zh"></span>
+    <span class="slip-meta" id="slip-meta"></span>
+    <span class="slip-go" aria-hidden="true">&#9662;</span>
+  </button>
+  <span class="brand">句讀<i>Jùdòu</i></span>
+</header>
+
+<style>
+.tools{grid-area:tools;display:flex;gap:5px;padding:9px 16px;border-bottom:1px solid var(--rule);overflow-x:auto}
+.tg{border:1px solid var(--rule);background:transparent;border-radius:99px;padding:4px 10px 5px;font-size:13.5px;
+  white-space:nowrap;color:var(--ink-2)}
+.tg[aria-pressed="true"]{color:var(--ink);border-color:var(--indigo);background:var(--wash)}
+</style>
+<div class="tools" role="group" aria-label="Display options">
+  <button class="tg" type="button" id="tg-py" aria-pressed="true">Pinyin</button>
+  <button class="tg" type="button" id="tg-punct" aria-pressed="true">Punctuation</button>
+  <button class="tg" type="button" id="tg-tr" aria-pressed="false">Translation</button>
+  <button class="tg" type="button" id="tg-simp" aria-pressed="false">Simplified</button>
+</div>
+
+<style>
+.page{grid-area:page;overflow-y:auto;padding:22px 16px 40px;--py-h:calc(var(--hz)*.5);--cell-w:1.42em}
+.no-py .page{--py-h:0px;--cell-w:1.16em}
+.col{max-width:720px;margin:0 auto}
+.ch-head{display:flex;gap:16px;align-items:flex-end;margin-bottom:18px}
+.hexa{display:flex;flex-direction:column-reverse;gap:5px;width:52px;flex:none;padding-bottom:7px}
+.yao{height:6px;background:var(--ink);border-radius:1px}
+.yao.yin{background:linear-gradient(90deg,var(--ink) 42%,transparent 42% 58%,var(--ink) 58%)}
+.ch-zh{font-family:var(--han);font-weight:900;font-size:clamp(34px,10vw,46px);line-height:1.1;margin:0;letter-spacing:.06em;text-wrap:balance}
+.simp .ch-zh,.simp .hz,.simp .slip-zh,.simp .rz,.simp .part b{font-family:var(--han-s)}
+.ch-en{margin:6px 0 0;font-size:16px}
+.ch-sum{margin:2px 0 0;color:var(--ink-2);font-style:italic;font-size:15px;max-width:52ch}
+.tip{margin:0 0 14px;padding:8px 12px;border-left:3px solid var(--indigo);background:var(--panel);font-size:14.5px}
+.lines{list-style:none;margin:0;padding:3px 0;border-top:3px solid var(--ink);border-bottom:3px solid var(--ink)}
+.ln{display:grid;grid-template-columns:30px minmax(0,1fr);border-top:1px solid var(--rule);padding:11px 0 12px;scroll-margin:14px}
+.ln:first-child{border-top-color:var(--ink)}
+.ln:last-child{border-bottom:1px solid var(--ink)}
+.lab{grid-column:2;font-size:13px;font-weight:700;letter-spacing:.06em;color:var(--indigo);margin-bottom:2px}
+.gut{grid-column:1;align-self:start;border:0;background:none;padding:0;text-align:left;color:var(--ink-2);
+  font-size:13px;font-variant-numeric:tabular-nums;display:flex;flex-direction:column;min-height:44px}
+.gut::before{content:"";height:var(--py-h)}
+.gut span{line-height:calc(var(--hz)*1.3)}
+.ln.cur .gut{color:var(--indigo);font-weight:700}
+.body{grid-column:2;min-width:0}
+.txt{display:flex;flex-wrap:wrap;align-items:flex-end;row-gap:.3em;font-size:var(--hz)}
+.g{display:inline-flex;align-items:flex-end;white-space:nowrap}
+.c{border:0;background:none;margin:0;padding:0 .04em;display:inline-flex;flex-direction:column;align-items:center;
+  min-width:var(--cell-w);border-radius:0;font-size:inherit}
+.py{font-family:var(--latin);font-size:.38em;line-height:var(--py-h);height:var(--py-h);overflow:hidden;color:var(--ink-2);white-space:nowrap}
+.hz{font-family:var(--han);font-weight:500;line-height:1.3}
+.p{font-family:var(--han);font-weight:500;line-height:1.3;color:var(--cinnabar);width:.56em;display:inline-flex;justify-content:center;align-self:stretch;align-items:flex-end}
+.p.qo{width:.66em;justify-content:flex-end}
+.p.qc{width:.66em;justify-content:flex-start}
+.no-punct .p{display:none}
+.c.on,.p.on{background:var(--wash)}
+.c.on-s{border-radius:7px 0 0 7px}.c.on-e{border-radius:0 7px 7px 0}.c.on-s.on-e{border-radius:7px}
+.c.anchor .hz{box-shadow:inset 0 -2px 0 var(--indigo)}
+@media (hover:hover){.c:hover .hz{color:var(--indigo)}}
+.tr{margin:5px 0 0;font-style:italic;color:var(--ink-2);font-size:15.5px;max-width:60ch}
+.no-tr .tr{display:none}
+.foot{margin:16px 0 0;font-size:13px;color:var(--ink-2);max-width:60ch}
+#tip-float{position:fixed;z-index:30;pointer-events:none;background:var(--ink);color:var(--paper);font-size:13.5px;
+  padding:4px 9px;border-radius:4px;max-width:260px;transform:translate(-50%,-100%)}
+</style>
+<main class="page" id="page" tabindex="-1"><div class="col" id="col"></div></main>
+<div id="tip-float" hidden></div>
+
+<style>
+.panel{grid-area:panel;background:var(--panel);border-top:1px solid var(--ink);overflow-y:auto;display:none}
+.has-sel .panel{display:block;animation:rise .18s ease-out}
+@keyframes rise{from{transform:translateY(10px);opacity:.6}}
+.p-head{position:sticky;top:0;background:var(--panel);display:flex;align-items:center;gap:10px;padding:9px 14px 7px;z-index:1}
+.p-ref{font-size:13px;color:var(--ink-2);min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.p-x{margin-left:auto;border:1px solid var(--rule);background:transparent;border-radius:99px;padding:2px 12px 3px;font-size:13.5px}
+.ladder{list-style:none;margin:0;padding:2px 14px 6px 34px;position:relative;display:flex;flex-direction:column;gap:6px}
+.ladder::before{content:"";position:absolute;left:19px;top:18px;bottom:22px;width:1px;background:var(--rule)}
+.rung{position:relative}
+.rung::before{content:"";position:absolute;left:-19px;top:15px;width:9px;height:9px;border-radius:50%;
+  background:var(--panel);border:1.5px solid var(--ink-2)}
+.rung.is-on::before{background:var(--indigo);border-color:var(--indigo)}
+.rb{display:block;width:100%;text-align:left;border:1px solid var(--rule);background:transparent;border-radius:8px;padding:8px 12px 9px}
+.rung.is-on .rb{background:var(--wash);border-color:var(--indigo)}
+.lvl{display:block;font-size:11px;font-weight:700;letter-spacing:.1em;text-transform:uppercase;color:var(--indigo)}
+.rtop{display:flex;flex-wrap:wrap;align-items:baseline;column-gap:10px}
+.rz{font-family:var(--han);font-weight:500;font-size:23px;line-height:1.35}
+.rpy{font-size:14.5px;color:var(--ink-2)}
+.rg{display:block;font-size:16px}
+.rn{display:none;font-size:14.5px;color:var(--ink-2);margin-top:5px}
+.rung.is-on .rn{display:block}
+.rung.is-on .rpy,.rung.is-on .rn{color:var(--ink)}
+.bare{font-style:italic;color:var(--ink-2)}
+.p-hint{margin:0;padding:4px 14px 16px 34px;font-size:13px;color:var(--ink-2)}
+.parts{padding:6px 14px 16px 34px}
+.parts h3{font-size:11px;letter-spacing:.1em;text-transform:uppercase;color:var(--indigo);margin:6px 0 6px}
+.part{display:flex;align-items:baseline;gap:10px;width:100%;text-align:left;border:0;border-top:1px solid var(--rule);
+  background:none;padding:7px 2px}
+.part b{font-family:var(--han);font-weight:500;font-size:19px;white-space:nowrap}
+.part span{font-size:15px}
+.p-empty{padding:26px 22px;display:none}
+.p-empty h2{font-family:var(--han);font-weight:900;font-size:26px;margin:0 0 8px;letter-spacing:.06em}
+.p-empty p{margin:0 0 10px;max-width:34ch}
+@media (min-width:880px){
+  .panel,.has-sel .panel{display:block;border-top:0;border-left:1px solid var(--ink);animation:none}
+  body:not(.has-sel) .p-empty{display:block}
+}
+</style>
+<aside class="panel" id="panel" aria-label="Explanation" aria-live="polite">
+  <div class="p-empty">
+    <h2>句讀</h2>
+    <p>Tap any character to see what it means.</p>
+    <p>Tap the same character again to widen: character, word, phrase, whole line.</p>
+    <p>Tap a line number to start from the whole line and work down.</p>
+  </div>
+  <div id="p-body"></div>
+</aside>
+
+<style>
+.pager{grid-area:pager;display:grid;grid-template-columns:1fr auto 1fr;align-items:center;gap:8px;padding:8px 16px 10px;
+  border-top:1px solid var(--rule);background:var(--paper)}
+.pg{border:1px solid var(--rule);background:transparent;border-radius:6px;padding:6px 12px 7px;font-size:14.5px;min-width:0;
+  white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.pg:disabled{opacity:.35;cursor:default}
+#next{justify-self:end}#prev{justify-self:start}
+.pos{font-size:13px;color:var(--ink-2);font-variant-numeric:tabular-nums;white-space:nowrap}
+@media (max-width:879px){.has-sel .pager{display:none}}
+</style>
+<nav class="pager" aria-label="Chapters">
+  <button class="pg" id="prev" type="button">&#8249; Previous</button>
+  <span class="pos" id="pos"></span>
+  <button class="pg" id="next" type="button">Next &#8250;</button>
+</nav>
+
+<style>
+.modal{position:fixed;inset:0;z-index:40;background:color-mix(in srgb,var(--ink) 45%,transparent);display:flex;
+  align-items:flex-end;justify-content:center}
+.card{background:var(--panel);width:min(560px,100%);max-height:88%;overflow-y:auto;border-radius:12px 12px 0 0;
+  padding:16px 18px 22px;border-top:4px solid var(--cover)}
+@media (min-width:600px){.modal{align-items:center}.card{border-radius:6px}}
+.card-top{display:flex;align-items:baseline;gap:10px;margin-bottom:8px}
+.card-top h2{font-size:19px;margin:0}
+.card-top .p-x{margin-left:auto}
+.bk{border-top:1px solid var(--rule);padding:10px 0}
+.bk-t{display:flex;align-items:baseline;gap:10px;flex-wrap:wrap}
+.bk-t b{font-family:var(--han);font-weight:900;font-size:21px;letter-spacing:.06em}
+.bk-t span{color:var(--ink-2);font-size:14.5px}
+.chs{display:flex;flex-wrap:wrap;gap:6px;margin-top:7px}
+.chb{border:1px solid var(--rule);background:transparent;border-radius:6px;padding:5px 11px 6px;font-size:14.5px}
+.chb[aria-current="true"]{border-color:var(--indigo);background:var(--wash)}
+.chb i{font-family:var(--han);font-style:normal;margin-right:6px}
+.lib-act{border-top:1px solid var(--rule);padding-top:12px;display:flex;flex-direction:column;gap:9px;align-items:flex-start}
+.lib-act label,.act{border:1px solid var(--indigo);color:var(--indigo);background:transparent;border-radius:6px;padding:6px 12px 7px;
+  font-size:14.5px;cursor:pointer}
+.lib-act input{position:absolute;opacity:0;width:1px;height:1px}
+.lib-act label:focus-within{outline:2px solid var(--indigo);outline-offset:2px}
+.note-s{font-size:13px;color:var(--ink-2);margin:0}
+.errs{font-size:13.5px;color:var(--cinnabar);margin:0;padding-left:18px}
+pre.json{margin:0;font:12.5px/1.5 ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;background:var(--paper);border:1px solid var(--rule);
+  padding:12px;overflow:auto;max-height:60vh;white-space:pre}
+</style>
+<div class="modal" id="lib" hidden>
+  <div class="card" role="dialog" aria-modal="true" aria-labelledby="lib-h">
+    <div class="card-top"><h2 id="lib-h">Library</h2><button class="p-x" type="button" data-close>Close</button></div>
+    <div id="lib-list"></div>
+    <div class="lib-act">
+      <button class="act" type="button" id="show-json">Show this chapter's file format</button>
+      <label for="file-in">Open a book file (.json)<input type="file" id="file-in" accept=".json,application/json"></label>
+      <ul class="errs" id="file-errs" hidden></ul>
+      <p class="note-s">Sample edition with three short excerpts. Translations and notes were drafted by Claude for this demo; check them against a scholarly edition. A file you open stays in this browser tab only.</p>
+    </div>
+  </div>
+</div>
+<div class="modal" id="jsonv" hidden>
+  <div class="card" role="dialog" aria-modal="true" aria-labelledby="json-h">
+    <div class="card-top"><h2 id="json-h">This chapter as data</h2><button class="act" type="button" id="copy-json">Copy</button><button class="p-x" type="button" data-close>Close</button></div>
+    <p class="note-s" style="margin-bottom:8px">One book is one JSON file. Notes point at text with <code>at</code> (the characters themselves), so nobody counts positions by hand.</p>
+    <pre class="json" id="json-pre" tabindex="0"></pre>
+  </div>
+</div>
+
+<script type="application/json" data-book="daodejing">
+{"format":"judou/1","id":"daodejing","title":{"zh":"道德經","simp":"道德经","pinyin":"Dào Dé Jīng","en":"Tao Te Ching"},"attribution":"老子 Laozi","glossary":{"之":"linking particle: A 之 B means B of A. Also the pronoun it, them","其":"its, their, his, her","而":"and, and yet, but (joins verbs or clauses)","以":"in order to; by means of","故":"therefore, so","者":"the one that, those who; turns what comes before into a noun","不":"not","無":"without, not having; non-being","有":"to have, there is; being","非":"is not","可":"can, may","於":"at, in, to; compared with","常":"constant, enduring; always","名":"name; to name","道":"way, path; the Way","善":"good, goodness; to be good at","欲":"desire; to want","妙":"subtle, wondrous; the hidden subtlety of things","天地":"heaven and earth; the cosmos","萬物":{"gloss":"the ten thousand things","note":"Ten thousand stands for 'countless'. The phrase means everything that exists."},"天":"heaven, sky","地":"earth, ground","萬":"ten thousand; countless","物":"thing, creature"},"chapters":[{"id":"1","title":{"zh":"第一章","en":"Chapter 1"},"summary":"The Way cannot be captured in words, and names divide what is at root one.","lines":[{"text":"道可道，非常道。","simp":"道可道，非常道。","pinyin":"dào kě dào fēi cháng dào","gloss":"A way that can be told is not the constant Way.","note":"The opening turns on a pun: 道 is both 'way' and 'to speak'. Whatever can be put into words is already less than the whole.","notes":[{"at":"道","n":1,"gloss":"way, path; the Way","note":"A noun here: a road, a method, and in this book the underlying course of everything."},{"at":"道","n":2,"gloss":"to speak of, to tell","note":"The same character used as a verb. Literally: 'a way that can be way-ed'."},{"at":"可道","gloss":"can be spoken of"},{"at":"道可道","gloss":"a way that can be told"},{"at":"常","gloss":"constant, enduring","note":"The Mawangdui silk manuscripts write 恆 (héng). Later copies changed it to 常 to avoid the personal name of Emperor Wen of Han, Liu Heng."},{"at":"道","n":3,"gloss":"the Way"},{"at":"常道","gloss":"the constant Way"},{"at":"非常道","gloss":"is not the constant Way","note":"In modern Chinese 非常 is one word, 'very'. Here it splits as 非 + 常道."}]},{"text":"名可名，非常名。","simp":"名可名，非常名。","pinyin":"míng kě míng fēi cháng míng","gloss":"A name that can be named is not the constant name.","note":"Built to mirror line 1 exactly, with 名 doing double duty as noun and verb.","notes":[{"at":"名","n":1,"gloss":"a name"},{"at":"名","n":2,"gloss":"to name, to give a name to"},{"at":"可名","gloss":"can be named"},{"at":"名可名","gloss":"a name that can be named"},{"at":"常名","gloss":"the constant name"},{"at":"非常名","gloss":"is not the constant name"}]},{"text":"無名，天地之始；","simp":"无名，天地之始；","pinyin":"wú míng tiān dì zhī shǐ","gloss":"Nameless: the beginning of heaven and earth.","note":"Punctuation decides the meaning. Break after 無名 and the nameless is the beginning. Break after 無 and it reads 'Non-being names the beginning of heaven and earth'. Turn punctuation off to see why both readings exist.","notes":[{"at":"無名","gloss":"nameless, without a name"},{"at":"始","gloss":"beginning, origin"},{"at":"天地之始","gloss":"the beginning of heaven and earth"}]},{"text":"有名，萬物之母。","simp":"有名，万物之母。","pinyin":"yǒu míng wàn wù zhī mǔ","gloss":"Named: the mother of the ten thousand things.","notes":[{"at":"有名","gloss":"named, having a name"},{"at":"母","gloss":"mother"},{"at":"萬物之母","gloss":"the mother of the ten thousand things","note":"Once things have names they can be told apart, and so the many things are 'born'."}]},{"text":"故常無欲，以觀其妙；","simp":"故常无欲，以观其妙；","pinyin":"gù cháng wú yù yǐ guān qí miào","gloss":"So, always without desire, one observes its subtlety;","note":"Also parsed 常無，欲以觀其妙: 'In constant non-being, we wish to observe its subtlety.' The original had no punctuation, so both readings are old.","notes":[{"at":"無欲","gloss":"without desire"},{"at":"常無欲","gloss":"always without desire"},{"at":"觀","gloss":"to observe, to contemplate"},{"at":"其妙","gloss":"its subtlety"},{"at":"以觀其妙","gloss":"in order to observe its subtlety"}]},{"text":"常有欲，以觀其徼。","simp":"常有欲，以观其徼。","pinyin":"cháng yǒu yù yǐ guān qí jiào","gloss":"always with desire, one observes its edges.","notes":[{"at":"有欲","gloss":"with desire, having desire"},{"at":"常有欲","gloss":"always with desire"},{"at":"觀","gloss":"to observe, to contemplate"},{"at":"徼","gloss":"boundary, outer edge","note":"A rare character, read jiào. Commentators take it as the outer limit where things take visible form. Some read it as 'outcome'."},{"at":"其徼","gloss":"its edges, its outer forms"},{"at":"以觀其徼","gloss":"in order to observe its edges"}]},{"text":"此兩者，同出而異名，","simp":"此两者，同出而异名，","pinyin":"cǐ liǎng zhě tóng chū ér yì míng","gloss":"These two emerge together but differ in name;","notes":[{"at":"此","gloss":"this, these"},{"at":"兩","gloss":"two, both"},{"at":"此兩者","gloss":"these two","note":"Which two? The nameless and the named, or being without desire and with it. Commentators disagree."},{"at":"同","gloss":"same; together"},{"at":"出","gloss":"to come out, to emerge"},{"at":"同出","gloss":"emerge together, from one source"},{"at":"異","gloss":"different; to differ"},{"at":"異名","gloss":"differ in name"},{"at":"同出而異名","gloss":"one in origin, different in name"}]},{"text":"同謂之玄。","simp":"同谓之玄。","pinyin":"tóng wèi zhī xuán","gloss":"together they are called the dark mystery.","notes":[{"at":"同","gloss":"together, alike"},{"at":"謂","gloss":"to call, to say of"},{"at":"謂之","gloss":"call it, call them","note":"X 謂之 Y means 'X is called Y'. Here 之 points back to the two."},{"at":"玄","gloss":"dark, deep, mysterious","note":"Originally a colour: black with a tinge of red. By extension, whatever is too deep to see into."}]},{"text":"玄之又玄，眾妙之門。","simp":"玄之又玄，众妙之门。","pinyin":"xuán zhī yòu xuán zhòng miào zhī mén","gloss":"Mystery upon mystery: the gate of all subtleties.","notes":[{"at":"玄","n":1,"gloss":"dark, deep, mysterious"},{"at":"又","gloss":"again, and further"},{"at":"玄","n":2,"gloss":"dark, deep, mysterious"},{"at":"玄之又玄","gloss":"mystery upon mystery","note":"Literally 'dark, and then darker still'."},{"at":"眾","gloss":"many, all, the multitude"},{"at":"眾妙","gloss":"all subtleties"},{"at":"門","gloss":"gate, doorway"},{"at":"眾妙之門","gloss":"the gate of all subtleties"}]}]},{"id":"8","title":{"zh":"第八章","en":"Chapter 8"},"summary":"Water as the model of goodness: it helps everything and competes with nothing.","lines":[{"text":"上善若水。","simp":"上善若水。","pinyin":"shàng shàn ruò shuǐ","gloss":"The highest good is like water.","notes":[{"at":"上","gloss":"upper, highest"},{"at":"上善","gloss":"the highest good"},{"at":"若","gloss":"to be like, to resemble"},{"at":"水","gloss":"water"},{"at":"若水","gloss":"is like water"}]},{"text":"水善利萬物而不爭，","simp":"水善利万物而不争，","pinyin":"shuǐ shàn lì wàn wù ér bù zhēng","gloss":"Water is good at benefiting the ten thousand things and does not contend;","notes":[{"at":"水","gloss":"water"},{"at":"善","gloss":"is good at","note":"A verb here: to be skilled at doing something."},{"at":"利","gloss":"to benefit"},{"at":"善利萬物","gloss":"is good at benefiting all things"},{"at":"爭","gloss":"to contend, to compete, to fight over"},{"at":"不爭","gloss":"does not contend","note":"A key idea of the book. Not competing is presented as a strength, not a weakness."}]},{"text":"處眾人之所惡，","simp":"处众人之所恶，","pinyin":"chǔ zhòng rén zhī suǒ wù","gloss":"it settles in the places everyone disdains,","note":"Water runs downhill to low ground, where people do not want to be.","notes":[{"at":"處","gloss":"to dwell in, to occupy","note":"Read chǔ as a verb. The reading chù is the noun 'place'."},{"at":"眾","gloss":"many, the multitude"},{"at":"人","gloss":"person, people"},{"at":"眾人","gloss":"the crowd, ordinary people"},{"at":"所","gloss":"that which (is verb-ed)"},{"at":"惡","gloss":"to dislike, to detest","note":"Read wù, 'to detest'. The reading è means 'evil, bad'."},{"at":"所惡","gloss":"what is disliked","note":"所 + verb makes a noun phrase: 'that which one verbs'."},{"at":"眾人之所惡","gloss":"what the crowd detests"}]},{"text":"故幾於道。","simp":"故几于道。","pinyin":"gù jī yú dào","gloss":"and so it comes close to the Way.","notes":[{"at":"幾","gloss":"nearly; to be close to","note":"Read jī, 'almost'. The reading jǐ means 'how many, a few'."},{"at":"幾於道","gloss":"close to the Way"}]},{"text":"居善地，心善淵，","simp":"居善地，心善渊，","pinyin":"jū shàn dì xīn shàn yuān","gloss":"In dwelling, the good thing is the ground; in the heart, depth;","note":"This line starts a run of seven clauses with one pattern: topic + 善 + quality. 'In X, what is good is Y.'","notes":[{"at":"居","gloss":"dwelling; to dwell"},{"at":"地","gloss":"ground, earth; a low place"},{"at":"居善地","gloss":"in dwelling, the good is the ground"},{"at":"心","gloss":"heart, mind"},{"at":"淵","gloss":"deep pool; depth"},{"at":"心善淵","gloss":"in the heart, the good is depth"}]},{"text":"與善仁，言善信，","simp":"与善仁，言善信，","pinyin":"yǔ shàn rén yán shàn xìn","gloss":"in giving, kindness; in speech, good faith;","notes":[{"at":"與","gloss":"giving; dealing with others","note":"Usually just 'and, with'. Here it is the verb 'to give' or 'to associate with'."},{"at":"仁","gloss":"kindness, humaneness"},{"at":"與善仁","gloss":"in giving, the good is kindness"},{"at":"言","gloss":"speech; to speak"},{"at":"信","gloss":"good faith, trustworthiness"},{"at":"言善信","gloss":"in speech, the good is good faith"}]},{"text":"正善治，事善能，動善時。","simp":"正善治，事善能，动善时。","pinyin":"zhèng shàn zhì shì shàn néng dòng shàn shí","gloss":"in governing, order; in work, ability; in action, timing.","notes":[{"at":"正","gloss":"governing; to set right","note":"Stands for 政 (zhèng), 'government'. Some editions print 政."},{"at":"治","gloss":"order; to put in order"},{"at":"正善治","gloss":"in governing, the good is order"},{"at":"事","gloss":"affairs, work"},{"at":"能","gloss":"ability, competence"},{"at":"事善能","gloss":"in work, the good is ability"},{"at":"動","gloss":"movement, action"},{"at":"時","gloss":"timing, the right moment"},{"at":"動善時","gloss":"in action, the good is timing"}]},{"text":"夫唯不爭，故無尤。","simp":"夫唯不争，故无尤。","pinyin":"fú wéi bù zhēng gù wú yóu","gloss":"It is precisely because it does not contend that it is without fault.","notes":[{"at":"夫","gloss":"now, as for (opens a statement)","note":"Read fú at the start of a sentence. The reading fū means 'man, husband'."},{"at":"唯","gloss":"only; precisely because"},{"at":"夫唯","gloss":"it is precisely because"},{"at":"爭","gloss":"to contend, to compete"},{"at":"不爭","gloss":"does not contend"},{"at":"夫唯不爭","gloss":"precisely because it does not contend"},{"at":"尤","gloss":"fault, blame"},{"at":"無尤","gloss":"without fault"},{"at":"故無尤","gloss":"therefore it is without fault"}]}]}]}
+</script>
+<script type="application/json" data-book="lunyu">
+{"format":"judou/1","id":"lunyu","title":{"zh":"論語","simp":"论语","pinyin":"Lún Yǔ","en":"Analects of Confucius"},"attribution":"孔子 Confucius and his students","glossary":{"曰":"said, says","而":"and, and yet, but (joins verbs or clauses)","之":"it, them; also the linking particle: A 之 B means B of A","不":"not","亦":"also, too","乎":"question particle, like a spoken question mark","也":"particle marking a statement, or a pause after the topic","矣":"particle marking a completed state or a firm conclusion","者":"the one who, those who; turns what comes before into a noun","其":"his, her, its, their; also a mood word, 'surely'","人":"person, people; other people","仁":{"gloss":"humaneness, goodness toward others","note":"The central virtue of the Analects. Confucius never gives it one fixed definition."},"本":"root; foundation","好":{"gloss":"to be fond of","note":"Read hào as a verb. The everyday reading hǎo means 'good'."},"鮮":{"gloss":"rare, few","note":"Read xiǎn. The reading xiān means 'fresh'."},"為":{"gloss":"to be, to act as, to do","note":"Read wéi as a verb. The reading wèi means 'for, on behalf of'."},"不亦":{"gloss":"is it not … ?","note":"不亦 X 乎 is a set frame for a rhetorical question: 'Is that not X?' It expects the answer yes."},"君子":{"gloss":"noble person, person of cultivated character","note":"Literally 'lord's son'. Confucius shifts it from a rank you are born with to a character you earn."},"孝弟":{"gloss":"filial and fraternal","note":"Good to one's parents (孝) and respectful to elder brothers (弟). 弟 is read tì here and stands for 悌."},"犯上":"to defy one's superiors","遠":"far, distant","方":"place, region; direction","君":"lord, ruler","子":"son; also Master, a title of respect"},"chapters":[{"id":"1","title":{"zh":"學而第一","simp":"学而第一","en":"Book 1: Xué Ér"},"summary":"Sample: passages 1.1 to 1.3 of the 16 in this book.","lines":[{"label":"1.1","text":"子曰：","simp":"子曰：","pinyin":"zǐ yuē","gloss":"The Master said:","notes":[{"at":"子","gloss":"the Master","note":"On its own in the Analects, 子 means Confucius."}]},{"text":"「學而時習之，不亦說乎？","simp":"「学而时习之，不亦说乎？","pinyin":"xué ér shí xí zhī bù yì yuè hū","gloss":"To learn, and at the right times to practise it: is that not a pleasure?","notes":[{"at":"學","gloss":"to learn, to study","note":"Learning in the Analects is mostly moral and practical: the rites, the Odes, and how to conduct oneself."},{"at":"時","gloss":"at the right times; regularly","note":"Early readers take it as 'at the proper season'. Zhu Xi reads it as 'constantly'."},{"at":"習","gloss":"to practise, to rehearse","note":"The top of the character is 羽, wings: a young bird trying its wings again and again."},{"at":"時習","gloss":"to practise at the proper times"},{"at":"學而時習之","gloss":"to learn and regularly practise it"},{"at":"說","gloss":"pleased, glad","note":"Read yuè here. It is the old way of writing 悅. The everyday reading shuō means 'to speak'."},{"at":"不亦說乎","gloss":"is that not a pleasure?"}]},{"text":"有朋自遠方來，不亦樂乎？","simp":"有朋自远方来，不亦乐乎？","pinyin":"yǒu péng zì yuǎn fāng lái bù yì lè hū","gloss":"To have friends come from far away: is that not a joy?","notes":[{"at":"有","gloss":"there is, to have"},{"at":"朋","gloss":"friend, companion","note":"An old commentary says those who study under the same teacher are 朋."},{"at":"有朋","gloss":"to have friends"},{"at":"自","gloss":"from"},{"at":"遠方","gloss":"a distant place"},{"at":"來","gloss":"to come"},{"at":"自遠方來","gloss":"come from far away"},{"at":"有朋自遠方來","gloss":"to have friends come from far away"},{"at":"樂","gloss":"joy, delight","note":"Read lè, 'joy'. The other reading, yuè, means 'music'. Commentators contrast the inward pleasure of 說 with the shared joy of 樂."},{"at":"不亦樂乎","gloss":"is that not a joy?"}]},{"text":"人不知而不慍，不亦君子乎？」","simp":"人不知而不愠，不亦君子乎？」","pinyin":"rén bù zhī ér bù yùn bù yì jūn zǐ hū","gloss":"To go unrecognised and feel no resentment: is that not the mark of a noble person?","notes":[{"at":"知","gloss":"to know; here, to recognise one's worth"},{"at":"人不知","gloss":"others do not recognise you"},{"at":"慍","gloss":"to feel resentment, to sulk"},{"at":"不慍","gloss":"without resentment"},{"at":"人不知而不慍","gloss":"unrecognised by others, yet not resentful"},{"at":"不亦君子乎","gloss":"is that not being a noble person?"}]},{"label":"1.2","text":"有子曰：","simp":"有子曰：","pinyin":"yǒu zǐ yuē","gloss":"Master You said:","notes":[{"at":"有","gloss":"You (a surname here)"},{"at":"子","gloss":"Master (a title of respect)"},{"at":"有子","gloss":"Master You (You Ruo), a disciple of Confucius","note":"Only a few disciples get the title 子 in the Analects, which suggests his own students helped compile it."}]},{"text":"「其為人也孝弟，而好犯上者，鮮矣；","simp":"「其为人也孝弟，而好犯上者，鲜矣；","pinyin":"qí wéi rén yě xiào tì ér hào fàn shàng zhě xiǎn yǐ","gloss":"Those who are filial and fraternal by character, yet fond of defying their superiors, are rare;","notes":[{"at":"為人","gloss":"to conduct oneself as a person; one's character"},{"at":"其為人也","gloss":"as for his character","note":"也 marks the topic and pauses before the comment."},{"at":"孝","gloss":"devotion to one's parents"},{"at":"弟","gloss":"respect for elder brothers","note":"Read tì, standing for 悌. Its everyday reading is dì, 'younger brother'."},{"at":"其為人也孝弟","gloss":"one whose character is filial and fraternal"},{"at":"犯","gloss":"to offend against, to defy"},{"at":"上","gloss":"superiors, those above"},{"at":"好犯上","gloss":"fond of defying superiors"},{"at":"而好犯上者","gloss":"yet who is fond of defying superiors"},{"at":"鮮矣","gloss":"is rare indeed"}]},{"text":"不好犯上，而好作亂者，未之有也。","simp":"不好犯上，而好作乱者，未之有也。","pinyin":"bù hào fàn shàng ér hào zuò luàn zhě wèi zhī yǒu yě","gloss":"there has never been one who dislikes defying superiors yet is fond of stirring up disorder.","notes":[{"at":"犯","gloss":"to offend against, to defy"},{"at":"上","gloss":"superiors, those above"},{"at":"不好犯上","gloss":"not fond of defying superiors"},{"at":"作","gloss":"to make, to start"},{"at":"亂","gloss":"disorder, chaos"},{"at":"作亂","gloss":"to stir up disorder, to rebel"},{"at":"而好作亂者","gloss":"yet who is fond of stirring up disorder"},{"at":"未","gloss":"not yet, never"},{"at":"有","gloss":"there is, to exist"},{"at":"未之有也","gloss":"there has never been such a one","note":"In a negative sentence a pronoun object moves in front of the verb: 未之有 for 未有之. Here 之 means that kind of person."}]},{"text":"君子務本，本立而道生。","simp":"君子务本，本立而道生。","pinyin":"jūn zǐ wù běn běn lì ér dào shēng","gloss":"The noble person attends to the root; once the root is set, the Way grows.","notes":[{"at":"務","gloss":"to devote effort to, to attend to"},{"at":"務本","gloss":"to attend to the root"},{"at":"君子務本","gloss":"the noble person attends to the root"},{"at":"立","gloss":"to stand, to be established"},{"at":"本立","gloss":"the root is established"},{"at":"道","gloss":"the Way, the right course"},{"at":"生","gloss":"to be born, to grow"},{"at":"道生","gloss":"the Way comes to life"},{"at":"本立而道生","gloss":"once the root is established, the Way grows"}]},{"text":"孝弟也者，其為仁之本與！」","simp":"孝弟也者，其为仁之本与！」","pinyin":"xiào tì yě zhě qí wéi rén zhī běn yú","gloss":"Filial and fraternal conduct: surely that is the root of humaneness!","notes":[{"at":"孝","gloss":"devotion to one's parents"},{"at":"弟","gloss":"respect for elder brothers","note":"Read tì, standing for 悌."},{"at":"也者","gloss":"as for … (sets up the topic)","note":"也者 after a term marks it as the thing about to be defined."},{"at":"孝弟也者","gloss":"as for filial and fraternal conduct"},{"at":"仁之本","gloss":"the root of humaneness"},{"at":"與","gloss":"surely … ! (closing particle)","note":"Read yú at the end of a sentence, later written 歟. It softens a claim into 'surely it is'. The everyday reading yǔ means 'and, with'."},{"at":"其為仁之本與","gloss":"surely this is the root of humaneness!","note":"Zhu Xi groups 為仁 together: 'the root of practising humaneness'. For him humaneness itself is the deeper root."}]},{"label":"1.3","text":"子曰：「巧言令色，鮮矣仁！」","simp":"子曰：「巧言令色，鲜矣仁！」","pinyin":"zǐ yuē qiǎo yán lìng sè xiǎn yǐ rén","gloss":"The Master said: Smooth talk and an ingratiating face: rarely is there humaneness in these!","notes":[{"at":"子","gloss":"the Master"},{"at":"子曰","gloss":"the Master said"},{"at":"巧","gloss":"clever, artful"},{"at":"言","gloss":"words, speech"},{"at":"巧言","gloss":"clever words, smooth talk"},{"at":"令","gloss":"fine, pleasing","note":"An adjective here. More often 令 is the verb 'to order'."},{"at":"色","gloss":"facial expression, countenance"},{"at":"令色","gloss":"an ingratiating expression"},{"at":"巧言令色","gloss":"smooth talk and an ingratiating face"},{"at":"鮮矣仁","gloss":"rare indeed is humaneness","note":"Inverted for emphasis. The plain order would be 仁鮮矣."}]}]}]}
+</script>
+<script type="application/json" data-book="yijing">
+{"format":"judou/1","id":"yijing","title":{"zh":"易經","simp":"易经","pinyin":"Yì Jīng","en":"I Ching"},"attribution":"周易 Zhouyi, the Changes of Zhou","glossary":{"九":{"gloss":"nine: a solid (yang) line","note":"Each line statement opens with its position and type. 九 marks a yang line, 六 a yin line."},"初九":{"gloss":"nine at the beginning: the bottom line","note":"Lines are counted from the bottom up. 初 is the first, 上 is the top."},"九二":"nine in the second place","九三":"nine in the third place","九四":"nine in the fourth place","九五":{"gloss":"nine in the fifth place","note":"The fifth line is the ruler's seat. This is why 九五之尊 came to mean the emperor."},"上九":"nine at the top: the sixth line","龍":{"gloss":"dragon","note":"The dragon stands for yang energy and for the person of ability, whose situation changes from line to line."},"在":"at, in, on","利":"favourable, beneficial","無":"without, no","有":"to have; there is","吉":"auspicious, good fortune","大人":"the great person: someone of high standing or great virtue","君子":"the noble person","無咎":{"gloss":"no blame","note":"A standard verdict: no harm or fault results. The received text writes 无 for 無."},"利見大人":{"gloss":"it is favourable to see the great person","kind":"phrase"},"大":"great, big","人":"person","君":"lord, ruler","子":"son; a respected person","終":"end; all the way through","日":"day; sun","乾":"Qián; strong, tirelessly active","咎":"blame, fault"},"chapters":[{"id":"1","title":{"zh":"乾","en":"Hexagram 1: Qián, the Creative"},"hexagram":"111111","summary":"Six solid lines. A dragon rises from hidden depths to the sky, then overreaches.","lines":[{"text":"乾：元亨利貞。","simp":"乾：元亨利贞。","pinyin":"qián yuán hēng lì zhēn","gloss":"Qián: primal, prevailing, beneficial, steadfast.","note":"This is the judgment on the hexagram as a whole. The six line statements follow, from the bottom line up.","notes":[{"at":"乾","gloss":"Qián, the hexagram's name","note":"Heaven, the creative, strength that does not tire."},{"at":"元","gloss":"primal, originating; great"},{"at":"亨","gloss":"to go through smoothly; success","note":"In the earliest layer it may mean a ritual offering (享)."},{"at":"貞","gloss":"steadfast, correct","note":"Its oldest sense is 'to divine, to put a question to the oracle'."},{"at":"元亨","gloss":"great success"},{"at":"利貞","gloss":"favourable to stay steadfast"},{"at":"元亨利貞","gloss":"primal, prevailing, beneficial, steadfast","note":"Two readings. As four virtues, the later Confucian reading. Or as two phrases, 'great success; favourable to hold firm', which is closer to the early divination text."}]},{"text":"初九：潛龍，勿用。","simp":"初九：潜龙，勿用。","pinyin":"chū jiǔ qián lóng wù yòng","gloss":"Nine at the beginning: a submerged dragon. Do not act.","notes":[{"at":"初","gloss":"first, beginning"},{"at":"潛","gloss":"submerged, hidden"},{"at":"潛龍","gloss":"a hidden dragon","note":"Ability that is real but not yet ready to show itself."},{"at":"勿","gloss":"do not"},{"at":"用","gloss":"to use, to act"},{"at":"勿用","gloss":"do not act"}]},{"text":"九二：見龍在田，利見大人。","simp":"九二：见龙在田，利见大人。","pinyin":"jiǔ èr xiàn lóng zài tián lì jiàn dà rén","gloss":"Nine in the second place: the dragon appears in the field. It is favourable to see the great person.","notes":[{"at":"二","gloss":"two, second"},{"at":"見","n":1,"gloss":"to appear","note":"Read xiàn, an early way of writing 現. The second 見 in this line is jiàn, 'to see'."},{"at":"見龍","gloss":"the dragon appears"},{"at":"田","gloss":"field"},{"at":"在田","gloss":"in the field"},{"at":"見龍在田","gloss":"the dragon appears in the field"},{"at":"見","n":2,"gloss":"to see, to meet","note":"Read jiàn."}]},{"text":"九三：君子終日乾乾，夕惕若，厲，無咎。","simp":"九三：君子终日乾乾，夕惕若，厉，无咎。","pinyin":"jiǔ sān jūn zǐ zhōng rì qián qián xī tì ruò lì wú jiù","gloss":"Nine in the third place: the noble one is active all day long and still wary at nightfall. Danger, but no blame.","notes":[{"at":"三","gloss":"three, third"},{"at":"終日","gloss":"all day long"},{"at":"乾乾","gloss":"striving without rest","note":"Doubling a word makes it descriptive: 'ever so active'."},{"at":"君子終日乾乾","gloss":"the noble one strives all day long"},{"at":"夕","gloss":"evening, nightfall"},{"at":"惕","gloss":"wary, alert"},{"at":"若","gloss":"in such a manner (suffix)","note":"Attached to a descriptive word, like English '-ly'."},{"at":"夕惕若","gloss":"at nightfall, still wary"},{"at":"厲","gloss":"danger, a harsh situation"}]},{"text":"九四：或躍在淵，無咎。","simp":"九四：或跃在渊，无咎。","pinyin":"jiǔ sì huò yuè zài yuān wú jiù","gloss":"Nine in the fourth place: it may leap up, or stay in the deep. No blame.","notes":[{"at":"四","gloss":"four, fourth"},{"at":"或","gloss":"perhaps, sometimes"},{"at":"躍","gloss":"to leap"},{"at":"淵","gloss":"the deep, an abyss of water"},{"at":"在淵","gloss":"in the deep"},{"at":"或躍在淵","gloss":"it may leap, or remain in the deep","note":"A moment of testing. The dragon tries a leap but can still drop back to the depths, and either choice is without blame."}]},{"text":"九五：飛龍在天，利見大人。","simp":"九五：飞龙在天，利见大人。","pinyin":"jiǔ wǔ fēi lóng zài tiān lì jiàn dà rén","gloss":"Nine in the fifth place: a flying dragon in the sky. It is favourable to see the great person.","notes":[{"at":"五","gloss":"five, fifth"},{"at":"飛","gloss":"to fly"},{"at":"飛龍","gloss":"a flying dragon"},{"at":"天","gloss":"sky, heaven"},{"at":"在天","gloss":"in the sky"},{"at":"飛龍在天","gloss":"a flying dragon in the sky","note":"The high point of the hexagram: ability in its proper place and in full use."},{"at":"見","gloss":"to see, to meet","note":"Read jiàn."}]},{"text":"上九：亢龍有悔。","simp":"上九：亢龙有悔。","pinyin":"shàng jiǔ kàng lóng yǒu huǐ","gloss":"Nine at the top: an overreaching dragon will have regrets.","notes":[{"at":"上","gloss":"top, upper"},{"at":"亢","gloss":"overreaching, too high"},{"at":"亢龍","gloss":"a dragon that has flown too high"},{"at":"悔","gloss":"regret"},{"at":"有悔","gloss":"there will be regret"}]},{"text":"用九：見群龍無首，吉。","simp":"用九：见群龙无首，吉。","pinyin":"yòng jiǔ xiàn qún lóng wú shǒu jí","gloss":"All nines: a host of dragons appears with no leader. Auspicious.","notes":[{"at":"用","gloss":"to use"},{"at":"用九","gloss":"the use of the nines","note":"An extra statement found only here and, as 用六, in the second hexagram. It applies when all six lines are changing lines."},{"at":"見","gloss":"to appear","note":"Read xiàn, as in line 3."},{"at":"群","gloss":"group, flock"},{"at":"群龍","gloss":"a host of dragons"},{"at":"首","gloss":"head; leader"},{"at":"無首","gloss":"without a leader"},{"at":"見群龍無首","gloss":"a host of dragons appears, none leading"}]}]}]}
+</script>
+
+
+<script>
+(function(){
+'use strict';
+var HAN=/\p{Script=Han}/u, OPENQ='「『（《〈“‘', CLOSEQ='」』）》〉”’';
+var LVL={char:'Character',word:'Word',phrase:'Phrase',line:'Whole line'};
+var $=function(id){return document.getElementById(id)};
+function esc(s){return String(s==null?'':s).replace(/[&<>"]/g,function(c){return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]})}
+
+/* ---------- format: compile + validate one book ---------- */
+function findAll(hay,pat){var out=[];if(!pat.length)return out;
+  for(var i=0;i+pat.length<=hay.length;i++){var ok=true;for(var j=0;j<pat.length;j++){if(hay[i+j]!==pat[j]){ok=false;break}}if(ok)out.push(i)}return out}
+function compileBook(raw){
+  var errs=[];
+  if(!raw||typeof raw!=='object'||!Array.isArray(raw.chapters)){return {errs:['This is not a Judou book: it needs a "chapters" list.']}}
+  if(!/^[a-z0-9]+$/i.test(raw.id||''))errs.push('Book "id" must be letters and digits only.');
+  var gl=raw.glossary||{}, glKeys=Object.keys(gl).map(function(k){return {key:k,arr:Array.from(k),v:typeof gl[k]==='string'?{gloss:gl[k]}:gl[k]}});
+  var book={raw:raw,id:raw.id,title:raw.title||{},attribution:raw.attribution||'',chapters:[]};
+  raw.chapters.forEach(function(ch,ci){
+    var C={raw:ch,id:String(ch.id==null?ci+1:ch.id),title:ch.title||{},summary:ch.summary||'',hexagram:ch.hexagram||'',lines:[]};
+    if(!/^[a-z0-9]+$/i.test(C.id))errs.push('Chapter '+(ci+1)+': "id" must be letters and digits only.');
+    (ch.lines||[]).forEach(function(L,li){
+      var where='Chapter '+C.id+', line '+(li+1)+': ';
+      var toks=Array.from(L.text||''), hz=toks.filter(function(c){return HAN.test(c)});
+      var st=L.simp?Array.from(L.simp):null;
+      if(st&&st.length!==toks.length){errs.push(where+'"simp" must be the same length as "text".');st=null}
+      var py=(L.pinyin||'').trim().split(/\s+/).filter(Boolean);
+      if(py.length&&py.length!==hz.length){errs.push(where+'pinyin has '+py.length+' syllables for '+hz.length+' characters.');py=[]}
+      var spans=[], seen={};
+      (L.notes||[]).forEach(function(n){
+        var pat=Array.from(n.at||''), hits=findAll(hz,pat), k=(n.n||1)-1;
+        if(!hits.length||k>=hits.length){errs.push(where+'note "'+n.at+'"'+(n.n?' (n='+n.n+')':'')+' is not in the text.');return}
+        var s=hits[k], e=s+pat.length, key=s+'-'+e;
+        if(seen[key]){errs.push(where+'two notes cover "'+n.at+'" at the same place.');return}
+        if(pat.length===hz.length&&hz.length>1){errs.push(where+'note "'+n.at+'" covers the whole line; use the line\'s own "gloss" and "note".');return}
+        seen[key]=1;spans.push({s:s,e:e,gloss:n.gloss||'',note:n.note||'',kind:n.kind||'',src:'note'});
+      });
+      glKeys.forEach(function(g){
+        if(g.arr.length>=hz.length&&hz.length>1)return;
+        findAll(hz,g.arr).forEach(function(s){var e=s+g.arr.length,key=s+'-'+e;if(seen[key])return;seen[key]=1;
+          spans.push({s:s,e:e,gloss:g.v.gloss||'',note:g.v.note||'',kind:g.v.kind||'',src:'glossary'})});
+      });
+      C.lines.push({toks:toks,stoks:st,hz:hz,shz:st?st.filter(function(c){return HAN.test(c)}):null,py:py,spans:spans,
+        gloss:L.gloss||'',note:L.note||'',label:L.label||''});
+    });
+    book.chapters.push(C);
+  });
+  return {book:book,errs:errs};
+}
+function kindOf(sp){var n=sp.e-sp.s;return sp.kind||(n===1?'char':n===2?'word':'phrase')}
+function ladder(line,i){
+  var n=line.hz.length,out=[],own=line.spans.filter(function(x){return x.s<=i&&i<x.e});
+  if(n>1){
+    var ch=own.filter(function(x){return x.e-x.s===1})[0];
+    out.push(ch||{s:i,e:i+1,gloss:'',note:'',kind:'char',bare:true});
+    own.filter(function(x){var l=x.e-x.s;return l>1&&l<n}).sort(function(a,b){return (a.e-a.s)-(b.e-b.s)||a.s-b.s}).forEach(function(x){out.push(x)});
+  }
+  out.push({s:0,e:n,gloss:line.gloss,note:line.note,kind:'line'});
+  return out;
+}
+
+/* ---------- state ---------- */
+var books=[], errsBoot=[];
+Array.prototype.forEach.call(document.querySelectorAll('script[data-book]'),function(el){
+  try{var r=compileBook(JSON.parse(el.textContent));if(r.book)books.push(r.book);errsBoot=errsBoot.concat(r.errs)}catch(e){errsBoot.push(String(e))}
+});
+var PKEY='judou:prefs:v1';
+var prefs={py:true,punct:true,tr:false,simp:false,tipSeen:false};
+try{var saved=JSON.parse(localStorage.getItem(PKEY)||'null');if(saved)for(var k in prefs)if(k in saved)prefs[k]=!!saved[k]}catch(e){}
+function savePrefs(){try{localStorage.setItem(PKEY,JSON.stringify(prefs))}catch(e){}}
+var pos={b:0,c:0}, sel=null; /* sel = {li, anchor (hanzi index or null), rung} */
+var wide=window.matchMedia('(min-width:880px)');
+function flat(){var out=[];books.forEach(function(B,b){B.chapters.forEach(function(C,c){out.push({b:b,c:c})})});return out}
+function cur(){return {B:books[pos.b],C:books[pos.b].chapters[pos.c]}}
+function zh(t){return (prefs.simp&&t.simp)||t.zh||''}
+function hzOf(line){return (prefs.simp&&line.shz)||line.hz}
+
+/* ---------- page ---------- */
+function lineHTML(line,li){
+  var toks=(prefs.simp&&line.stoks)||line.toks, h='', hi=0, lead='', open=false;
+  function punct(ch,at){var cls=OPENQ.indexOf(ch)>=0?' qo':CLOSEQ.indexOf(ch)>=0?' qc':'';return '<span class="p'+cls+'" data-at="'+at+'">'+esc(ch)+'</span>'}
+  toks.forEach(function(ch,k){
+    if(HAN.test(line.toks[k])){
+      if(open)h+='</span>';
+      h+='<span class="g">'+lead+'<button type="button" class="c" data-i="'+hi+'"><span class="py">'+esc(line.py[hi]||'')+'</span><span class="hz">'+esc(ch)+'</span></button>';
+      lead='';open=true;hi++;
+    }else if(/\s/.test(ch)){
+    }else if(OPENQ.indexOf(ch)>=0||!open){
+      if(open){h+='</span>';open=false}
+      lead+=punct(ch,hi);
+    }else{h+=punct(ch,hi)}
+  });
+  if(open)h+='</span>';else h+=lead;
+  return '<li class="ln" data-l="'+li+'">'+(line.label?'<div class="lab">'+esc(line.label)+'</div>':'')+
+    '<button type="button" class="gut" aria-label="Explain all of line '+(li+1)+'"><span>'+(li+1)+'</span></button>'+
+    '<div class="body"><div class="txt" lang="zh">'+h+'</div>'+(line.gloss?'<p class="tr">'+esc(line.gloss)+'</p>':'')+'</div></li>';
+}
+function renderPage(){
+  var x=cur(),B=x.B,C=x.C,h='<header class="ch-head">';
+  if(/^[01]{6}$/.test(C.hexagram)){h+='<div class="hexa" role="img" aria-label="Hexagram figure">'+C.hexagram.split('').map(function(b){return '<div class="yao'+(b==='0'?' yin':'')+'"></div>'}).join('')+'</div>'}
+  h+='<div><h1 class="ch-zh" lang="zh">'+esc(zh(C.title))+'</h1><p class="ch-en">'+esc(C.title.en||'')+'</p>'+(C.summary?'<p class="ch-sum">'+esc(C.summary)+'</p>':'')+'</div></header>';
+  if(!prefs.tipSeen)h+='<p class="tip">Tap a character for its meaning. Tap it again to widen to the word, the phrase, then the whole line.</p>';
+  h+='<ol class="lines">'+C.lines.map(lineHTML).join('')+'</ol>';
+  h+='<p class="foot">Sample edition. Translations and notes were drafted by Claude for this demo.</p>';
+  $('col').innerHTML=h;
+  $('slip-zh').textContent=zh(B.title);
+  $('slip-meta').textContent=(B.title.en||'')+' · '+(C.title.en||C.id);
+  var f=flat(),idx=f.findIndex(function(p){return p.b===pos.b&&p.c===pos.c});
+  $('prev').disabled=idx<=0;$('next').disabled=idx>=f.length-1;
+  $('pos').textContent=(pos.c+1)+' of '+B.chapters.length+' in '+(B.title.en||B.id);
+  document.title='Judou classics reader';
+}
+function applyPrefs(){
+  var b=document.body.classList;
+  b.toggle('no-py',!prefs.py);b.toggle('no-punct',!prefs.punct);b.toggle('no-tr',!prefs.tr);b.toggle('simp',prefs.simp);
+  $('tg-py').setAttribute('aria-pressed',prefs.py);$('tg-punct').setAttribute('aria-pressed',prefs.punct);
+  $('tg-tr').setAttribute('aria-pressed',prefs.tr);$('tg-simp').setAttribute('aria-pressed',prefs.simp);
+}
+function paint(){
+  Array.prototype.forEach.call($('col').querySelectorAll('.on,.anchor,.cur'),function(el){el.classList.remove('on','on-s','on-e','anchor','cur')});
+  document.body.classList.toggle('has-sel',!!sel);
+  if(!sel)return;
+  var li=$('col').querySelector('.ln[data-l="'+sel.li+'"]');if(!li)return;
+  li.classList.add('cur');
+  var line=cur().C.lines[sel.li],r=range(line);
+  Array.prototype.forEach.call(li.querySelectorAll('.c'),function(el){var i=+el.dataset.i;
+    if(i>=r.s&&i<r.e){el.classList.add('on');if(i===r.s)el.classList.add('on-s');if(i===r.e-1)el.classList.add('on-e')}
+    if(sel.anchor===i)el.classList.add('anchor')});
+  Array.prototype.forEach.call(li.querySelectorAll('.p'),function(el){var a=+el.dataset.at;if(a>r.s&&a<r.e)el.classList.add('on')});
+  requestAnimationFrame(function(){li.scrollIntoView({block:'nearest'})});
+}
+function range(line){
+  if(sel.anchor==null)return {s:0,e:line.hz.length};
+  var L=ladder(line,sel.anchor);return L[Math.min(sel.rung,L.length-1)];
+}
+
+/* ---------- panel ---------- */
+function rungHTML(line,sp,r,on){
+  var hz=hzOf(line).slice(sp.s,sp.e).join(''),py=line.py.slice(sp.s,sp.e).join(' '),k=sp.kind==='line'?'line':kindOf(sp);
+  var g=sp.gloss?esc(sp.gloss):(sp.bare?'<span class="bare">No note for this character alone. See the wider levels below.</span>':'<span class="bare">No note yet.</span>');
+  return '<li class="rung'+(on?' is-on':'')+'"><button type="button" class="rb" data-r="'+r+'" aria-pressed="'+on+'">'+
+    '<span class="lvl">'+LVL[k]+'</span><span class="rtop"><span class="rz" lang="zh">'+esc(hz)+'</span><span class="rpy">'+esc(py)+'</span></span>'+
+    '<span class="rg">'+g+'</span>'+(sp.note?'<span class="rn">'+esc(sp.note)+'</span>':'')+'</button></li>';
+}
+function renderPanel(){
+  var body=$('p-body');
+  if(!sel){body.innerHTML='';return}
+  var x=cur(),line=x.C.lines[sel.li],h='<div class="p-head"><span class="p-ref">'+esc(zh(x.B.title))+' · '+esc(zh(x.C.title))+' · line '+(sel.li+1)+
+    '</span><button type="button" class="p-x" id="p-close">Close</button></div>';
+  if(sel.anchor==null){
+    var n=line.hz.length;
+    h+='<ol class="ladder">'+rungHTML(line,{s:0,e:n,gloss:line.gloss,note:line.note,kind:'line'},-1,true)+'</ol>';
+    var parts=line.spans.filter(function(sp){return sp.e-sp.s>1}).sort(function(a,b){return a.s-b.s||(b.e-b.s)-(a.e-a.s)});
+    if(parts.length){h+='<div class="parts"><h3>Parts of this line</h3>'+parts.map(function(sp){
+      return '<button type="button" class="part" data-s="'+sp.s+'" data-e="'+sp.e+'"><b lang="zh">'+esc(hzOf(line).slice(sp.s,sp.e).join(''))+'</b><span>'+esc(sp.gloss)+'</span></button>'}).join('')+'</div>'}
+    else h+='<p class="p-hint">Tap a character in the line for its own note.</p>';
+  }else{
+    var L=ladder(line,sel.anchor);
+    h+='<ol class="ladder">'+L.map(function(sp,r){return rungHTML(line,sp,r,r===sel.rung)}).join('')+'</ol>';
+    h+='<p class="p-hint">'+(L.length>1?'Tap the same character again to step wider.':'')+'</p>';
+  }
+  body.innerHTML=h;
+}
+function select(s){
+  sel=s;
+  if(s&&!prefs.tipSeen){prefs.tipSeen=true;savePrefs();var t=document.querySelector('.tip');if(t)t.remove()}
+  paint();renderPanel();
+  if(sel){var on=$('p-body').querySelector('.rung.is-on');if(on&&sel.anchor!=null&&sel.rung>0)on.scrollIntoView({block:'nearest'});else $('panel').scrollTop=0}
+}
+function go(b,c,keepSel){
+  if(!books[b]||!books[b].chapters[c])return;
+  pos={b:b,c:c};if(!keepSel)sel=null;
+  renderPage();paint();renderPanel();$('page').scrollTop=0;
+  var name=books[b].id+'-'+books[b].chapters[c].id;
+  try{if(location.hash.slice(1)!==name)location.hash=name}catch(e){}
+}
+function step(d){var f=flat(),i=f.findIndex(function(p){return p.b===pos.b&&p.c===pos.c})+d;if(f[i])go(f[i].b,f[i].c)}
+function fromHash(){
+  var h=location.hash.slice(1);if(!h)return false;
+  for(var b=0;b<books.length;b++)for(var c=0;c<books[b].chapters.length;c++)
+    if(books[b].id+'-'+books[b].chapters[c].id===h){if(b!==pos.b||c!==pos.c||!$('col').firstChild)go(b,c);return true}
+  return false;
+}
+
+/* ---------- events ---------- */
+$('col').addEventListener('click',function(ev){
+  var c=ev.target.closest('.c'),g=ev.target.closest('.gut');
+  if(c){var li=+c.closest('.ln').dataset.l,i=+c.dataset.i;
+    if(sel&&sel.li===li&&sel.anchor===i){var n=ladder(cur().C.lines[li],i).length;select({li:li,anchor:i,rung:(sel.rung+1)%n})}
+    else select({li:li,anchor:i,rung:0});
+  }else if(g){var l=+g.closest('.ln').dataset.l;
+    if(sel&&sel.li===l&&sel.anchor==null)select(null);else select({li:l,anchor:null,rung:0});
+  }
+});
+$('p-body').addEventListener('click',function(ev){
+  var rb=ev.target.closest('.rb'),pt=ev.target.closest('.part');
+  if(ev.target.closest('#p-close')){select(null);return}
+  if(rb&&sel&&sel.anchor!=null){select({li:sel.li,anchor:sel.anchor,rung:+rb.dataset.r})}
+  else if(pt&&sel){var s=+pt.dataset.s,e=+pt.dataset.e,L=ladder(cur().C.lines[sel.li],s),r=L.findIndex(function(x){return x.s===s&&x.e===e});
+    select({li:sel.li,anchor:s,rung:Math.max(r,0)})}
+});
+[['tg-py','py'],['tg-punct','punct'],['tg-tr','tr'],['tg-simp','simp']].forEach(function(p){
+  $(p[0]).addEventListener('click',function(){prefs[p[1]]=!prefs[p[1]];savePrefs();applyPrefs();
+    if(p[1]==='simp'){renderPage();paint();renderPanel()}else if(sel)paint()});
+});
+$('prev').addEventListener('click',function(){step(-1)});
+$('next').addEventListener('click',function(){step(1)});
+window.addEventListener('hashchange',fromHash);
+document.addEventListener('keydown',function(ev){
+  if(ev.target.closest&&ev.target.closest('input,textarea'))return;
+  var modal=document.querySelector('.modal:not([hidden])');
+  if(ev.key==='Escape'){if(modal)modal.hidden=true;else if(sel)select(null);return}
+  if(modal||ev.metaKey||ev.ctrlKey||ev.altKey)return;
+  if(ev.key==='ArrowLeft'||ev.key==='ArrowRight'){
+    var d=ev.key==='ArrowLeft'?-1:1;
+    if(sel&&sel.anchor!=null){var n=cur().C.lines[sel.li].hz.length,i=Math.max(0,Math.min(n-1,sel.anchor+d));select({li:sel.li,anchor:i,rung:0})}
+    else if(!sel)step(d);
+    ev.preventDefault();
+  }else if((ev.key==='ArrowUp'||ev.key==='ArrowDown')&&sel&&sel.anchor!=null){
+    var m=ladder(cur().C.lines[sel.li],sel.anchor).length,r=Math.max(0,Math.min(m-1,sel.rung+(ev.key==='ArrowUp'?1:-1)));
+    select({li:sel.li,anchor:sel.anchor,rung:r});ev.preventDefault();
+  }
+});
+/* swipe between chapters */
+var sw=null;
+$('page').addEventListener('touchstart',function(ev){var t=ev.touches[0];sw=ev.touches.length===1?{x:t.clientX,y:t.clientY,t:Date.now()}:null},{passive:true});
+$('page').addEventListener('touchend',function(ev){if(!sw)return;var t=ev.changedTouches[0],dx=t.clientX-sw.x,dy=t.clientY-sw.y;
+  if(Math.abs(dx)>80&&Math.abs(dy)<36&&Date.now()-sw.t<600)step(dx<0?1:-1);sw=null},{passive:true});
+/* hover preview where there is a pointer */
+if(window.matchMedia('(hover:hover) and (pointer:fine)').matches){
+  var tf=$('tip-float');
+  $('col').addEventListener('mouseover',function(ev){var c=ev.target.closest('.c');if(!c){tf.hidden=true;return}
+    var line=cur().C.lines[+c.closest('.ln').dataset.l],i=+c.dataset.i,L=ladder(line,i),g=L[0].gloss||(L[1]&&L[1].kind!=='line'?L[1].gloss:'');
+    tf.textContent=(line.py[i]||'')+(g?'  ·  '+g:'');var r=c.getBoundingClientRect();
+    tf.style.left=Math.max(140,Math.min(window.innerWidth-140,r.left+r.width/2))+'px';tf.style.top=(r.top-4)+'px';tf.hidden=false});
+  $('col').addEventListener('mouseleave',function(){tf.hidden=true});
+  $('page').addEventListener('scroll',function(){tf.hidden=true},{passive:true});
+}
+
+/* ---------- library, file loading, format view ---------- */
+function renderLib(){
+  $('lib-list').innerHTML=books.map(function(B,b){
+    return '<div class="bk"><div class="bk-t"><b lang="zh">'+esc(zh(B.title))+'</b><span>'+esc([B.title.pinyin,B.title.en].filter(Boolean).join(' · '))+'</span></div>'+
+      '<div class="chs">'+B.chapters.map(function(C,c){return '<button type="button" class="chb" data-b="'+b+'" data-c="'+c+'" aria-current="'+(b===pos.b&&c===pos.c)+'"><i lang="zh">'+esc(zh(C.title))+'</i>'+esc(C.title.en||'')+'</button>'}).join('')+'</div></div>'}).join('');
+}
+$('open-lib').addEventListener('click',function(){renderLib();$('file-errs').hidden=true;$('lib').hidden=false});
+$('lib-list').addEventListener('click',function(ev){var b=ev.target.closest('.chb');if(b){$('lib').hidden=true;go(+b.dataset.b,+b.dataset.c)}});
+Array.prototype.forEach.call(document.querySelectorAll('.modal'),function(m){m.addEventListener('click',function(ev){if(ev.target===m||ev.target.closest('[data-close]'))m.hidden=true})});
+$('show-json').addEventListener('click',function(){
+  var x=cur(),R=x.B.raw,doc={format:R.format,id:R.id,title:R.title,attribution:R.attribution,glossary:R.glossary,chapters:[x.C.raw]};
+  $('json-pre').textContent=JSON.stringify(doc,null,2);$('lib').hidden=true;$('jsonv').hidden=false;
+});
+$('copy-json').addEventListener('click',function(){var b=this;
+  try{navigator.clipboard.writeText($('json-pre').textContent).then(function(){b.textContent='Copied'},function(){b.textContent='Select the text to copy'})}catch(e){b.textContent='Select the text to copy'}
+  setTimeout(function(){b.textContent='Copy'},1800);
+});
+$('file-in').addEventListener('change',function(){
+  var f=this.files&&this.files[0],box=$('file-errs'),inp=this;if(!f)return;
+  var rd=new FileReader();
+  rd.onload=function(){var r;try{r=compileBook(JSON.parse(rd.result))}catch(e){r={errs:['This file is not valid JSON: '+e.message]}}
+    if(r.errs.length){box.innerHTML=r.errs.slice(0,8).map(function(e){return '<li>'+esc(e)+'</li>'}).join('');box.hidden=false}else box.hidden=true;
+    if(r.book&&r.book.chapters.length){var i=books.findIndex(function(B){return B.id===r.book.id});if(i<0){books.push(r.book);i=books.length-1}else books[i]=r.book;
+      renderLib();if(!r.errs.length)$('lib').hidden=true;go(i,0)}
+    inp.value='';
+  };
+  rd.readAsText(f);
+});
+
+/* ---------- boot ---------- */
+function start(data){
+  applyPrefs();
+  if(data&&data.pos&&books[data.pos.b]&&books[data.pos.b].chapters[data.pos.c]){pos=data.pos;sel=data.sel||null;renderPage();paint();renderPanel()}
+  else if(!fromHash()){
+    pos={b:0,c:0};renderPage();
+    if(wide.matches&&!prefs.tipSeen)sel={li:0,anchor:0,rung:0};
+    paint();renderPanel();
+  }
+  if(errsBoot.length)console.warn('Judou data problems:',errsBoot);
+}
+var hot=window.claude&&window.claude.hot;
+if(hot&&hot.snapshot)hot.snapshot(function(){return {pos:pos,sel:sel}});
+if(hot&&hot.ready)hot.ready(start);else start((hot&&hot.data)||{});
+})();
+</script>
+</body>
+</html>

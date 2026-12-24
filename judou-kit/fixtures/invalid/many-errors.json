@@ -1,0 +1,13 @@
+{ "format": "judou/1", "id": "x", "title": { "zh": "道", "en": "ten problems, the reader shows the first eight" },
+  "chapters": [ { "id": "1", "title": { "zh": "一", "en": "One" }, "lines": [
+    { "text": "道可道", "pinyin": "dào kě", "gloss": "1" },
+    { "text": "名可名", "pinyin": "míng", "gloss": "2" },
+    { "text": "無名", "simp": "无", "gloss": "3" },
+    { "text": "有名", "simp": "有名名", "gloss": "4" },
+    { "text": "上善若水", "gloss": "5", "notes": [ { "at": "火", "gloss": "a" } ] },
+    { "text": "上善若水", "gloss": "6", "notes": [ { "at": "土", "gloss": "b" } ] },
+    { "text": "上善若水", "gloss": "7", "notes": [ { "at": "金", "gloss": "c" } ] },
+    { "text": "上善若水", "gloss": "8", "notes": [ { "at": "木", "gloss": "d" } ] },
+    { "text": "上善若水", "gloss": "9", "notes": [ { "at": "水", "n": 2, "gloss": "e" } ] },
+    { "text": "上善若水", "gloss": "10", "notes": [ { "at": "上善", "gloss": "f" }, { "at": "上善", "gloss": "g" } ] }
+  ] } ] }

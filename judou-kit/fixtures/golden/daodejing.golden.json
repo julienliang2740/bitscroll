@@ -1,0 +1,4029 @@
+{
+ "source": "books/daodejing.json",
+ "chapters": [
+  {
+   "id": "1",
+   "lines": [
+    {
+     "characters": "道可道非常道",
+     "pinyin": [
+      "dào",
+      "kě",
+      "dào",
+      "fēi",
+      "cháng",
+      "dào"
+     ],
+     "spans": [
+      {
+       "s": 0,
+       "e": 1,
+       "text": "道",
+       "level": "char",
+       "from": "note",
+       "gloss": "way, path; the Way",
+       "note": "A noun here: a road, a method, and in this book the underlying course of everything."
+      },
+      {
+       "s": 0,
+       "e": 3,
+       "text": "道可道",
+       "level": "phrase",
+       "from": "note",
+       "gloss": "a way that can be told"
+      },
+      {
+       "s": 1,
+       "e": 2,
+       "text": "可",
+       "level": "char",
+       "from": "glossary",
+       "gloss": "can, may"
+      },
+      {
+       "s": 1,
+       "e": 3,
+       "text": "可道",
+       "level": "word",
+       "from": "note",
+       "gloss": "can be spoken of"
+      },
+      {
+       "s": 2,
+       "e": 3,
+       "text": "道",
+       "level": "char",
+       "from": "note",
+       "gloss": "to speak of, to tell",
+       "note": "The same character used as a verb. Literally: 'a way that can be way-ed'."
+      },
+      {
+       "s": 3,
+       "e": 4,
+       "text": "非",
+       "level": "char",
+       "from": "glossary",
+       "gloss": "is not"
+      },
+      {
+       "s": 3,
+       "e": 6,
+       "text": "非常道",
+       "level": "phrase",
+       "from": "note",
+       "gloss": "is not the constant Way",
+       "note": "In modern Chinese 非常 is one word, 'very'. Here it splits as 非 + 常道."
+      },
+      {
+       "s": 4,
+       "e": 5,
+       "text": "常",
+       "level": "char",
+       "from": "note",
+       "gloss": "constant, enduring",
+       "note": "The Mawangdui silk manuscripts write 恆 (héng). Later copies changed it to 常 to avoid the personal name of Emperor Wen of Han, Liu Heng."
+      },
+      {
+       "s": 4,
+       "e": 6,
+       "text": "常道",
+       "level": "word",
+       "from": "note",
+       "gloss": "the constant Way"
+      },
+      {
+       "s": 5,
+       "e": 6,
+       "text": "道",
+       "level": "char",
+       "from": "note",
+       "gloss": "the Way"
+      }
+     ],
+     "ladders": [
+      [
+       {
+        "level": "char",
+        "s": 0,
+        "e": 1,
+        "text": "道"
+       },
+       {
+        "level": "phrase",
+        "s": 0,
+        "e": 3,
+        "text": "道可道"
+       },
+       {
+        "level": "line",
+        "s": 0,
+        "e": 6,
+        "text": "道可道非常道"
+       }
+      ],
+      [
+       {
+        "level": "char",
+        "s": 1,
+        "e": 2,
+        "text": "可"
+       },
+       {
+        "level": "word",
+        "s": 1,
+        "e": 3,
+        "text": "可道"
+       },
+       {
+        "level": "phrase",
+        "s": 0,
+        "e": 3,
+        "text": "道可道"
+       },
+       {
+        "level": "line",
+        "s": 0,
+        "e": 6,
+        "text": "道可道非常道"
+       }
+      ],
+      [
+       {
+        "level": "char",
+        "s": 2,
+        "e": 3,
+        "text": "道"
+       },
+       {
+        "level": "word",
+        "s": 1,
+        "e": 3,
+        "text": "可道"
+       },
+       {
+        "level": "phrase",
+        "s": 0,
+        "e": 3,
+        "text": "道可道"
+       },
+       {
+        "level": "line",
+        "s": 0,
+        "e": 6,
+        "text": "道可道非常道"
+       }
+      ],
+      [
+       {
+        "level": "char",
+        "s": 3,
+        "e": 4,
+        "text": "非"
+       },
+       {
+        "level": "phrase",
+        "s": 3,
+        "e": 6,
+        "text": "非常道"
+       },
+       {
+        "level": "line",
+        "s": 0,
+        "e": 6,
+        "text": "道可道非常道"
+       }
+      ],
+      [
+       {
+        "level": "char",
+        "s": 4,
+        "e": 5,
+        "text": "常"
+       },
+       {
+        "level": "word",
+        "s": 4,
+        "e": 6,
+        "text": "常道"
+       },
+       {
+        "level": "phrase",
+        "s": 3,
+        "e": 6,
+        "text": "非常道"
+       },
+       {
+        "level": "line",
+        "s": 0,
+        "e": 6,
+        "text": "道可道非常道"
+       }
+      ],
+      [
+       {
+        "level": "char",
+        "s": 5,
+        "e": 6,
+        "text": "道"
+       },
+       {
+        "level": "word",
+        "s": 4,
+        "e": 6,
+        "text": "常道"
+       },
+       {
+        "level": "phrase",
+        "s": 3,
+        "e": 6,
+        "text": "非常道"
+       },
+       {
+        "level": "line",
+        "s": 0,
+        "e": 6,
+        "text": "道可道非常道"
+       }
+      ]
+     ],
+     "parts": [
+      "道可道@0",
+      "可道@1",
+      "非常道@3",
+      "常道@4"
+     ]
+    },
+    {
+     "characters": "名可名非常名",
+     "pinyin": [
+      "míng",
+      "kě",
+      "míng",
+      "fēi",
+      "cháng",
+      "míng"
+     ],
+     "spans": [
+      {
+       "s": 0,
+       "e": 1,
+       "text": "名",
+       "level": "char",
+       "from": "note",
+       "gloss": "a name"
+      },
+      {
+       "s": 0,
+       "e": 3,
+       "text": "名可名",
+       "level": "phrase",
+       "from": "note",
+       "gloss": "a name that can be named"
+      },
+      {
+       "s": 1,
+       "e": 2,
+       "text": "可",
+       "level": "char",
+       "from": "glossary",
+       "gloss": "can, may"
+      },
+      {
+       "s": 1,
+       "e": 3,
+       "text": "可名",
+       "level": "word",
+       "from": "note",
+       "gloss": "can be named"
+      },
+      {
+       "s": 2,
+       "e": 3,
+       "text": "名",
+       "level": "char",
+       "from": "note",
+       "gloss": "to name, to give a name to"
+      },
+      {
+       "s": 3,
+       "e": 4,
+       "text": "非",
+       "level": "char",
+       "from": "glossary",
+       "gloss": "is not"
+      },
+      {
+       "s": 3,
+       "e": 6,
+       "text": "非常名",
+       "level": "phrase",
+       "from": "note",
+       "gloss": "is not the constant name"
+      },
+      {
+       "s": 4,
+       "e": 5,
+       "text": "常",
+       "level": "char",
+       "from": "glossary",
+       "gloss": "constant, enduring; always"
+      },
+      {
+       "s": 4,
+       "e": 6,
+       "text": "常名",
+       "level": "word",
+       "from": "note",
+       "gloss": "the constant name"
+      },
+      {
+       "s": 5,
+       "e": 6,
+       "text": "名",
+       "level": "char",
+       "from": "glossary",
+       "gloss": "name; to name"
+      }
+     ],
+     "ladders": [
+      [
+       {
+        "level": "char",
+        "s": 0,
+        "e": 1,
+        "text": "名"
+       },
+       {
+        "level": "phrase",
+        "s": 0,
+        "e": 3,
+        "text": "名可名"
+       },
+       {
+        "level": "line",
+        "s": 0,
+        "e": 6,
+        "text": "名可名非常名"
+       }
+      ],
+      [
+       {
+        "level": "char",
+        "s": 1,
+        "e": 2,
+        "text": "可"
+       },
+       {
+        "level": "word",
+        "s": 1,
+        "e": 3,
+        "text": "可名"
+       },
+       {
+        "level": "phrase",
+        "s": 0,
+        "e": 3,
+        "text": "名可名"
+       },
+       {
+        "level": "line",
+        "s": 0,
+        "e": 6,
+        "text": "名可名非常名"
+       }
+      ],
+      [
+       {
+        "level": "char",
+        "s": 2,
+        "e": 3,
+        "text": "名"
+       },
+       {
+        "level": "word",
+        "s": 1,
+        "e": 3,
+        "text": "可名"
+       },
+       {
+        "level": "phrase",
+        "s": 0,
+        "e": 3,
+        "text": "名可名"
+       },
+       {
+        "level": "line",
+        "s": 0,
+        "e": 6,
+        "text": "名可名非常名"
+       }
+      ],
+      [
+       {
+        "level": "char",
+        "s": 3,
+        "e": 4,
+        "text": "非"
+       },
+       {
+        "level": "phrase",
+        "s": 3,
+        "e": 6,
+        "text": "非常名"
+       },
+       {
+        "level": "line",
+        "s": 0,
+        "e": 6,
+        "text": "名可名非常名"
+       }
+      ],
+      [
+       {
+        "level": "char",
+        "s": 4,
+        "e": 5,
+        "text": "常"
+       },
+       {
+        "level": "word",
+        "s": 4,
+        "e": 6,
+        "text": "常名"
+       },
+       {
+        "level": "phrase",
+        "s": 3,
+        "e": 6,
+        "text": "非常名"
+       },
+       {
+        "level": "line",
+        "s": 0,
+        "e": 6,
+        "text": "名可名非常名"
+       }
+      ],
+      [
+       {
+        "level": "char",
+        "s": 5,
+        "e": 6,
+        "text": "名"
+       },
+       {
+        "level": "word",
+        "s": 4,
+        "e": 6,
+        "text": "常名"
+       },
+       {
+        "level": "phrase",
+        "s": 3,
+        "e": 6,
+        "text": "非常名"
+       },
+       {
+        "level": "line",
+        "s": 0,
+        "e": 6,
+        "text": "名可名非常名"
+       }
+      ]
+     ],
+     "parts": [
+      "名可名@0",
+      "可名@1",
+      "非常名@3",
+      "常名@4"
+     ]
+    },
+    {
+     "characters": "無名天地之始",
+     "pinyin": [
+      "wú",
+      "míng",
+      "tiān",
+      "dì",
+      "zhī",
+      "shǐ"
+     ],
+     "spans": [
+      {
+       "s": 0,
+       "e": 1,
+       "text": "無",
+       "level": "char",
+       "from": "glossary",
+       "gloss": "without, not having; non-being"
+      },
+      {
+       "s": 0,
+       "e": 2,
+       "text": "無名",
+       "level": "word",
+       "from": "note",
+       "gloss": "nameless, without a name"
+      },
+      {
+       "s": 1,
+       "e": 2,
+       "text": "名",
+       "level": "char",
+       "from": "glossary",
+       "gloss": "name; to name"
+      },
+      {
+       "s": 2,
+       "e": 3,
+       "text": "天",
+       "level": "char",
+       "from": "glossary",
+       "gloss": "heaven, sky"
+      },
+      {
+       "s": 2,
+       "e": 4,
+       "text": "天地",
+       "level": "word",
+       "from": "glossary",
+       "gloss": "heaven and earth; the cosmos"
+      },
+      {
+       "s": 2,
+       "e": 6,
+       "text": "天地之始",
+       "level": "phrase",
+       "from": "note",
+       "gloss": "the beginning of heaven and earth"
+      },
+      {
+       "s": 3,
+       "e": 4,
+       "text": "地",
+       "level": "char",
+       "from": "glossary",
+       "gloss": "earth, ground"
+      },
+      {
+       "s": 4,
+       "e": 5,
+       "text": "之",
+       "level": "char",
+       "from": "glossary",
+       "gloss": "linking particle: A 之 B means B of A. Also the pronoun it, them"
+      },
+      {
+       "s": 5,
+       "e": 6,
+       "text": "始",
+       "level": "char",
+       "from": "note",
+       "gloss": "beginning, origin"
+      }
+     ],
+     "ladders": [
+      [
+       {
+        "level": "char",
+        "s": 0,
+        "e": 1,
+        "text": "無"
+       },
+       {
+        "level": "word",
+        "s": 0,
+        "e": 2,
+        "text": "無名"
+       },
+       {
+        "level": "line",
+        "s": 0,
+        "e": 6,
+        "text": "無名天地之始"
+       }
+      ],
+      [
+       {
+        "level": "char",
+        "s": 1,
+        "e": 2,
+        "text": "名"
+       },
+       {
+        "level": "word",
+        "s": 0,
+        "e": 2,
+        "text": "無名"
+       },
+       {
+        "level": "line",
+        "s": 0,
+        "e": 6,
+        "text": "無名天地之始"
+       }
+      ],
+      [
+       {
+        "level": "char",
+        "s": 2,
+        "e": 3,
+        "text": "天"
+       },
+       {
+        "level": "word",
+        "s": 2,
+        "e": 4,
+        "text": "天地"
+       },
+       {
+        "level": "phrase",
+        "s": 2,
+        "e": 6,
+        "text": "天地之始"
+       },
+       {
+        "level": "line",
+        "s": 0,
+        "e": 6,
+        "text": "無名天地之始"
+       }
+      ],
+      [
+       {
+        "level": "char",
+        "s": 3,
+        "e": 4,
+        "text": "地"
+       },
+       {
+        "level": "word",
+        "s": 2,
+        "e": 4,
+        "text": "天地"
+       },
+       {
+        "level": "phrase",
+        "s": 2,
+        "e": 6,
+        "text": "天地之始"
+       },
+       {
+        "level": "line",
+        "s": 0,
+        "e": 6,
+        "text": "無名天地之始"
+       }
+      ],
+      [
+       {
+        "level": "char",
+        "s": 4,
+        "e": 5,
+        "text": "之"
+       },
+       {
+        "level": "phrase",
+        "s": 2,
+        "e": 6,
+        "text": "天地之始"
+       },
+       {
+        "level": "line",
+        "s": 0,
+        "e": 6,
+        "text": "無名天地之始"
+       }
+      ],
+      [
+       {
+        "level": "char",
+        "s": 5,
+        "e": 6,
+        "text": "始"
+       },
+       {
+        "level": "phrase",
+        "s": 2,
+        "e": 6,
+        "text": "天地之始"
+       },
+       {
+        "level": "line",
+        "s": 0,
+        "e": 6,
+        "text": "無名天地之始"
+       }
+      ]
+     ],
+     "parts": [
+      "無名@0",
+      "天地之始@2",
+      "天地@2"
+     ]
+    },
+    {
+     "characters": "有名萬物之母",
+     "pinyin": [
+      "yǒu",
+      "míng",
+      "wàn",
+      "wù",
+      "zhī",
+      "mǔ"
+     ],
+     "spans": [
+      {
+       "s": 0,
+       "e": 1,
+       "text": "有",
+       "level": "char",
+       "from": "glossary",
+       "gloss": "to have, there is; being"
+      },
+      {
+       "s": 0,
+       "e": 2,
+       "text": "有名",
+       "level": "word",
+       "from": "note",
+       "gloss": "named, having a name"
+      },
+      {
+       "s": 1,
+       "e": 2,
+       "text": "名",
+       "level": "char",
+       "from": "glossary",
+       "gloss": "name; to name"
+      },
+      {
+       "s": 2,
+       "e": 3,
+       "text": "萬",
+       "level": "char",
+       "from": "glossary",
+       "gloss": "ten thousand; countless"
+      },
+      {
+       "s": 2,
+       "e": 4,
+       "text": "萬物",
+       "level": "word",
+       "from": "glossary",
+       "gloss": "the ten thousand things",
+       "note": "Ten thousand stands for 'countless'. The phrase means everything that exists."
+      },
+      {
+       "s": 2,
+       "e": 6,
+       "text": "萬物之母",
+       "level": "phrase",
+       "from": "note",
+       "gloss": "the mother of the ten thousand things",
+       "note": "Once things have names they can be told apart, and so the many things are 'born'."
+      },
+      {
+       "s": 3,
+       "e": 4,
+       "text": "物",
+       "level": "char",
+       "from": "glossary",
+       "gloss": "thing, creature"
+      },
+      {
+       "s": 4,
+       "e": 5,
+       "text": "之",
+       "level": "char",
+       "from": "glossary",
+       "gloss": "linking particle: A 之 B means B of A. Also the pronoun it, them"
+      },
+      {
+       "s": 5,
+       "e": 6,
+       "text": "母",
+       "level": "char",
+       "from": "note",
+       "gloss": "mother"
+      }
+     ],
+     "ladders": [
+      [
+       {
+        "level": "char",
+        "s": 0,
+        "e": 1,
+        "text": "有"
+       },
+       {
+        "level": "word",
+        "s": 0,
+        "e": 2,
+        "text": "有名"
+       },
+       {
+        "level": "line",
+        "s": 0,
+        "e": 6,
+        "text": "有名萬物之母"
+       }
+      ],
+      [
+       {
+        "level": "char",
+        "s": 1,
+        "e": 2,
+        "text": "名"
+       },
+       {
+        "level": "word",
+        "s": 0,
+        "e": 2,
+        "text": "有名"
+       },
+       {
+        "level": "line",
+        "s": 0,
+        "e": 6,
+        "text": "有名萬物之母"
+       }
+      ],
+      [
+       {
+        "level": "char",
+        "s": 2,
+        "e": 3,
+        "text": "萬"
+       },
+       {
+        "level": "word",
+        "s": 2,
+        "e": 4,
+        "text": "萬物"
+       },
+       {
+        "level": "phrase",
+        "s": 2,
+        "e": 6,
+        "text": "萬物之母"
+       },
+       {
+        "level": "line",
+        "s": 0,
+        "e": 6,
+        "text": "有名萬物之母"
+       }
+      ],
+      [
+       {
+        "level": "char",
+        "s": 3,
+        "e": 4,
+        "text": "物"
+       },
+       {
+        "level": "word",
+        "s": 2,
+        "e": 4,
+        "text": "萬物"
+       },
+       {
+        "level": "phrase",
+        "s": 2,
+        "e": 6,
+        "text": "萬物之母"
+       },
+       {
+        "level": "line",
+        "s": 0,
+        "e": 6,
+        "text": "有名萬物之母"
+       }
+      ],
+      [
+       {
+        "level": "char",
+        "s": 4,
+        "e": 5,
+        "text": "之"
+       },
+       {
+        "level": "phrase",
+        "s": 2,
+        "e": 6,
+        "text": "萬物之母"
+       },
+       {
+        "level": "line",
+        "s": 0,
+        "e": 6,
+        "text": "有名萬物之母"
+       }
+      ],
+      [
+       {
+        "level": "char",
+        "s": 5,
+        "e": 6,
+        "text": "母"
+       },
+       {
+        "level": "phrase",
+        "s": 2,
+        "e": 6,
+        "text": "萬物之母"
+       },
+       {
+        "level": "line",
+        "s": 0,
+        "e": 6,
+        "text": "有名萬物之母"
+       }
+      ]
+     ],
+     "parts": [
+      "有名@0",
+      "萬物之母@2",
+      "萬物@2"
+     ]
+    },
+    {
+     "characters": "故常無欲以觀其妙",
+     "pinyin": [
+      "gù",
+      "cháng",
+      "wú",
+      "yù",
+      "yǐ",
+      "guān",
+      "qí",
+      "miào"
+     ],
+     "spans": [
+      {
+       "s": 0,
+       "e": 1,
+       "text": "故",
+       "level": "char",
+       "from": "glossary",
+       "gloss": "therefore, so"
+      },
+      {
+       "s": 1,
+       "e": 2,
+       "text": "常",
+       "level": "char",
+       "from": "glossary",
+       "gloss": "constant, enduring; always"
+      },
+      {
+       "s": 1,
+       "e": 4,
+       "text": "常無欲",
+       "level": "phrase",
+       "from": "note",
+       "gloss": "always without desire"
+      },
+      {
+       "s": 2,
+       "e": 3,
+       "text": "無",
+       "level": "char",
+       "from": "glossary",
+       "gloss": "without, not having; non-being"
+      },
+      {
+       "s": 2,
+       "e": 4,
+       "text": "無欲",
+       "level": "word",
+       "from": "note",
+       "gloss": "without desire"
+      },
+      {
+       "s": 3,
+       "e": 4,
+       "text": "欲",
+       "level": "char",
+       "from": "glossary",
+       "gloss": "desire; to want"
+      },
+      {
+       "s": 4,
+       "e": 5,
+       "text": "以",
+       "level": "char",
+       "from": "glossary",
+       "gloss": "in order to; by means of"
+      },
+      {
+       "s": 4,
+       "e": 8,
+       "text": "以觀其妙",
+       "level": "phrase",
+       "from": "note",
+       "gloss": "in order to observe its subtlety"
+      },
+      {
+       "s": 5,
+       "e": 6,
+       "text": "觀",
+       "level": "char",
+       "from": "note",
+       "gloss": "to observe, to contemplate"
+      },
+      {
+       "s": 6,
+       "e": 7,
+       "text": "其",
+       "level": "char",
+       "from": "glossary",
+       "gloss": "its, their, his, her"
+      },
+      {
+       "s": 6,
+       "e": 8,
+       "text": "其妙",
+       "level": "word",
+       "from": "note",
+       "gloss": "its subtlety"
+      },
+      {
+       "s": 7,
+       "e": 8,
+       "text": "妙",
+       "level": "char",
+       "from": "glossary",
+       "gloss": "subtle, wondrous; the hidden subtlety of things"
+      }
+     ],
+     "ladders": [
+      [
+       {
+        "level": "char",
+        "s": 0,
+        "e": 1,
+        "text": "故"
+       },
+       {
+        "level": "line",
+        "s": 0,
+        "e": 8,
+        "text": "故常無欲以觀其妙"
+       }
+      ],
+      [
+       {
+        "level": "char",
+        "s": 1,
+        "e": 2,
+        "text": "常"
+       },
+       {
+        "level": "phrase",
+        "s": 1,
+        "e": 4,
+        "text": "常無欲"
+       },
+       {
+        "level": "line",
+        "s": 0,
+        "e": 8,
+        "text": "故常無欲以觀其妙"
+       }
+      ],
+      [
+       {
+        "level": "char",
+        "s": 2,
+        "e": 3,
+        "text": "無"
+       },
+       {
+        "level": "word",
+        "s": 2,
+        "e": 4,
+        "text": "無欲"
+       },
+       {
+        "level": "phrase",
+        "s": 1,
+        "e": 4,
+        "text": "常無欲"
+       },
+       {
+        "level": "line",
+        "s": 0,
+        "e": 8,
+        "text": "故常無欲以觀其妙"
+       }
+      ],
+      [
+       {
+        "level": "char",
+        "s": 3,
+        "e": 4,
+        "text": "欲"
+       },
+       {
+        "level": "word",
+        "s": 2,
+        "e": 4,
+        "text": "無欲"
+       },
+       {
+        "level": "phrase",
+        "s": 1,
+        "e": 4,
+        "text": "常無欲"
+       },
+       {
+        "level": "line",
+        "s": 0,
+        "e": 8,
+        "text": "故常無欲以觀其妙"
+       }
+      ],
+      [
+       {
+        "level": "char",
+        "s": 4,
+        "e": 5,
+        "text": "以"
+       },
+       {
+        "level": "phrase",
+        "s": 4,
+        "e": 8,
+        "text": "以觀其妙"
+       },
+       {
+        "level": "line",
+        "s": 0,
+        "e": 8,
+        "text": "故常無欲以觀其妙"
+       }
+      ],
+      [
+       {
+        "level": "char",
+        "s": 5,
+        "e": 6,
+        "text": "觀"
+       },
+       {
+        "level": "phrase",
+        "s": 4,
+        "e": 8,
+        "text": "以觀其妙"
+       },
+       {
+        "level": "line",
+        "s": 0,
+        "e": 8,
+        "text": "故常無欲以觀其妙"
+       }
+      ],
+      [
+       {
+        "level": "char",
+        "s": 6,
+        "e": 7,
+        "text": "其"
+       },
+       {
+        "level": "word",
+        "s": 6,
+        "e": 8,
+        "text": "其妙"
+       },
+       {
+        "level": "phrase",
+        "s": 4,
+        "e": 8,
+        "text": "以觀其妙"
+       },
+       {
+        "level": "line",
+        "s": 0,
+        "e": 8,
+        "text": "故常無欲以觀其妙"
+       }
+      ],
+      [
+       {
+        "level": "char",
+        "s": 7,
+        "e": 8,
+        "text": "妙"
+       },
+       {
+        "level": "word",
+        "s": 6,
+        "e": 8,
+        "text": "其妙"
+       },
+       {
+        "level": "phrase",
+        "s": 4,
+        "e": 8,
+        "text": "以觀其妙"
+       },
+       {
+        "level": "line",
+        "s": 0,
+        "e": 8,
+        "text": "故常無欲以觀其妙"
+       }
+      ]
+     ],
+     "parts": [
+      "常無欲@1",
+      "無欲@2",
+      "以觀其妙@4",
+      "其妙@6"
+     ]
+    },
+    {
+     "characters": "常有欲以觀其徼",
+     "pinyin": [
+      "cháng",
+      "yǒu",
+      "yù",
+      "yǐ",
+      "guān",
+      "qí",
+      "jiào"
+     ],
+     "spans": [
+      {
+       "s": 0,
+       "e": 1,
+       "text": "常",
+       "level": "char",
+       "from": "glossary",
+       "gloss": "constant, enduring; always"
+      },
+      {
+       "s": 0,
+       "e": 3,
+       "text": "常有欲",
+       "level": "phrase",
+       "from": "note",
+       "gloss": "always with desire"
+      },
+      {
+       "s": 1,
+       "e": 2,
+       "text": "有",
+       "level": "char",
+       "from": "glossary",
+       "gloss": "to have, there is; being"
+      },
+      {
+       "s": 1,
+       "e": 3,
+       "text": "有欲",
+       "level": "word",
+       "from": "note",
+       "gloss": "with desire, having desire"
+      },
+      {
+       "s": 2,
+       "e": 3,
+       "text": "欲",
+       "level": "char",
+       "from": "glossary",
+       "gloss": "desire; to want"
+      },
+      {
+       "s": 3,
+       "e": 4,
+       "text": "以",
+       "level": "char",
+       "from": "glossary",
+       "gloss": "in order to; by means of"
+      },
+      {
+       "s": 3,
+       "e": 7,
+       "text": "以觀其徼",
+       "level": "phrase",
+       "from": "note",
+       "gloss": "in order to observe its edges"
+      },
+      {
+       "s": 4,
+       "e": 5,
+       "text": "觀",
+       "level": "char",
+       "from": "note",
+       "gloss": "to observe, to contemplate"
+      },
+      {
+       "s": 5,
+       "e": 6,
+       "text": "其",
+       "level": "char",
+       "from": "glossary",
+       "gloss": "its, their, his, her"
+      },
+      {
+       "s": 5,
+       "e": 7,
+       "text": "其徼",
+       "level": "word",
+       "from": "note",
+       "gloss": "its edges, its outer forms"
+      },
+      {
+       "s": 6,
+       "e": 7,
+       "text": "徼",
+       "level": "char",
+       "from": "note",
+       "gloss": "boundary, outer edge",
+       "note": "A rare character, read jiào. Commentators take it as the outer limit where things take visible form. Some read it as 'outcome'."
+      }
+     ],
+     "ladders": [
+      [
+       {
+        "level": "char",
+        "s": 0,
+        "e": 1,
+        "text": "常"
+       },
+       {
+        "level": "phrase",
+        "s": 0,
+        "e": 3,
+        "text": "常有欲"
+       },
+       {
+        "level": "line",
+        "s": 0,
+        "e": 7,
+        "text": "常有欲以觀其徼"
+       }
+      ],
+      [
+       {
+        "level": "char",
+        "s": 1,
+        "e": 2,
+        "text": "有"
+       },
+       {
+        "level": "word",
+        "s": 1,
+        "e": 3,
+        "text": "有欲"
+       },
+       {
+        "level": "phrase",
+        "s": 0,
+        "e": 3,
+        "text": "常有欲"
+       },
+       {
+        "level": "line",
+        "s": 0,
+        "e": 7,
+        "text": "常有欲以觀其徼"
+       }
+      ],
+      [
+       {
+        "level": "char",
+        "s": 2,
+        "e": 3,
+        "text": "欲"
+       },
+       {
+        "level": "word",
+        "s": 1,
+        "e": 3,
+        "text": "有欲"
+       },
+       {
+        "level": "phrase",
+        "s": 0,
+        "e": 3,
+        "text": "常有欲"
+       },
+       {
+        "level": "line",
+        "s": 0,
+        "e": 7,
+        "text": "常有欲以觀其徼"
+       }
+      ],
+      [
+       {
+        "level": "char",
+        "s": 3,
+        "e": 4,
+        "text": "以"
+       },
+       {
+        "level": "phrase",
+        "s": 3,
+        "e": 7,
+        "text": "以觀其徼"
+       },
+       {
+        "level": "line",
+        "s": 0,
+        "e": 7,
+        "text": "常有欲以觀其徼"
+       }
+      ],
+      [
+       {
+        "level": "char",
+        "s": 4,
+        "e": 5,
+        "text": "觀"
+       },
+       {
+        "level": "phrase",
+        "s": 3,
+        "e": 7,
+        "text": "以觀其徼"
+       },
+       {
+        "level": "line",
+        "s": 0,
+        "e": 7,
+        "text": "常有欲以觀其徼"
+       }
+      ],
+      [
+       {
+        "level": "char",
+        "s": 5,
+        "e": 6,
+        "text": "其"
+       },
+       {
+        "level": "word",
+        "s": 5,
+        "e": 7,
+        "text": "其徼"
+       },
+       {
+        "level": "phrase",
+        "s": 3,
+        "e": 7,
+        "text": "以觀其徼"
+       },
+       {
+        "level": "line",
+        "s": 0,
+        "e": 7,
+        "text": "常有欲以觀其徼"
+       }
+      ],
+      [
+       {
+        "level": "char",
+        "s": 6,
+        "e": 7,
+        "text": "徼"
+       },
+       {
+        "level": "word",
+        "s": 5,
+        "e": 7,
+        "text": "其徼"
+       },
+       {
+        "level": "phrase",
+        "s": 3,
+        "e": 7,
+        "text": "以觀其徼"
+       },
+       {
+        "level": "line",
+        "s": 0,
+        "e": 7,
+        "text": "常有欲以觀其徼"
+       }
+      ]
+     ],
+     "parts": [
+      "常有欲@0",
+      "有欲@1",
+      "以觀其徼@3",
+      "其徼@5"
+     ]
+    },
+    {
+     "characters": "此兩者同出而異名",
+     "pinyin": [
+      "cǐ",
+      "liǎng",
+      "zhě",
+      "tóng",
+      "chū",
+      "ér",
+      "yì",
+      "míng"
+     ],
+     "spans": [
+      {
+       "s": 0,
+       "e": 1,
+       "text": "此",
+       "level": "char",
+       "from": "note",
+       "gloss": "this, these"
+      },
+      {
+       "s": 0,
+       "e": 3,
+       "text": "此兩者",
+       "level": "phrase",
+       "from": "note",
+       "gloss": "these two",
+       "note": "Which two? The nameless and the named, or being without desire and with it. Commentators disagree."
+      },
+      {
+       "s": 1,
+       "e": 2,
+       "text": "兩",
+       "level": "char",
+       "from": "note",
+       "gloss": "two, both"
+      },
+      {
+       "s": 2,
+       "e": 3,
+       "text": "者",
+       "level": "char",
+       "from": "glossary",
+       "gloss": "the one that, those who; turns what comes before into a noun"
+      },
+      {
+       "s": 3,
+       "e": 4,
+       "text": "同",
+       "level": "char",
+       "from": "note",
+       "gloss": "same; together"
+      },
+      {
+       "s": 3,
+       "e": 5,
+       "text": "同出",
+       "level": "word",
+       "from": "note",
+       "gloss": "emerge together, from one source"
+      },
+      {
+       "s": 3,
+       "e": 8,
+       "text": "同出而異名",
+       "level": "phrase",
+       "from": "note",
+       "gloss": "one in origin, different in name"
+      },
+      {
+       "s": 4,
+       "e": 5,
+       "text": "出",
+       "level": "char",
+       "from": "note",
+       "gloss": "to come out, to emerge"
+      },
+      {
+       "s": 5,
+       "e": 6,
+       "text": "而",
+       "level": "char",
+       "from": "glossary",
+       "gloss": "and, and yet, but (joins verbs or clauses)"
+      },
+      {
+       "s": 6,
+       "e": 7,
+       "text": "異",
+       "level": "char",
+       "from": "note",
+       "gloss": "different; to differ"
+      },
+      {
+       "s": 6,
+       "e": 8,
+       "text": "異名",
+       "level": "word",
+       "from": "note",
+       "gloss": "differ in name"
+      },
+      {
+       "s": 7,
+       "e": 8,
+       "text": "名",
+       "level": "char",
+       "from": "glossary",
+       "gloss": "name; to name"
+      }
+     ],
+     "ladders": [
+      [
+       {
+        "level": "char",
+        "s": 0,
+        "e": 1,
+        "text": "此"
+       },
+       {
+        "level": "phrase",
+        "s": 0,
+        "e": 3,
+        "text": "此兩者"
+       },
+       {
+        "level": "line",
+        "s": 0,
+        "e": 8,
+        "text": "此兩者同出而異名"
+       }
+      ],
+      [
+       {
+        "level": "char",
+        "s": 1,
+        "e": 2,
+        "text": "兩"
+       },
+       {
+        "level": "phrase",
+        "s": 0,
+        "e": 3,
+        "text": "此兩者"
+       },
+       {
+        "level": "line",
+        "s": 0,
+        "e": 8,
+        "text": "此兩者同出而異名"
+       }
+      ],
+      [
+       {
+        "level": "char",
+        "s": 2,
+        "e": 3,
+        "text": "者"
+       },
+       {
+        "level": "phrase",
+        "s": 0,
+        "e": 3,
+        "text": "此兩者"
+       },
+       {
+        "level": "line",
+        "s": 0,
+        "e": 8,
+        "text": "此兩者同出而異名"
+       }
+      ],
+      [
+       {
+        "level": "char",
+        "s": 3,
+        "e": 4,
+        "text": "同"
+       },
+       {
+        "level": "word",
+        "s": 3,
+        "e": 5,
+        "text": "同出"
+       },
+       {
+        "level": "phrase",
+        "s": 3,
+        "e": 8,
+        "text": "同出而異名"
+       },
+       {
+        "level": "line",
+        "s": 0,
+        "e": 8,
+        "text": "此兩者同出而異名"
+       }
+      ],
+      [
+       {
+        "level": "char",
+        "s": 4,
+        "e": 5,
+        "text": "出"
+       },
+       {
+        "level": "word",
+        "s": 3,
+        "e": 5,
+        "text": "同出"
+       },
+       {
+        "level": "phrase",
+        "s": 3,
+        "e": 8,
+        "text": "同出而異名"
+       },
+       {
+        "level": "line",
+        "s": 0,
+        "e": 8,
+        "text": "此兩者同出而異名"
+       }
+      ],
+      [
+       {
+        "level": "char",
+        "s": 5,
+        "e": 6,
+        "text": "而"
+       },
+       {
+        "level": "phrase",
+        "s": 3,
+        "e": 8,
+        "text": "同出而異名"
+       },
+       {
+        "level": "line",
+        "s": 0,
+        "e": 8,
+        "text": "此兩者同出而異名"
+       }
+      ],
+      [
+       {
+        "level": "char",
+        "s": 6,
+        "e": 7,
+        "text": "異"
+       },
+       {
+        "level": "word",
+        "s": 6,
+        "e": 8,
+        "text": "異名"
+       },
+       {
+        "level": "phrase",
+        "s": 3,
+        "e": 8,
+        "text": "同出而異名"
+       },
+       {
+        "level": "line",
+        "s": 0,
+        "e": 8,
+        "text": "此兩者同出而異名"
+       }
+      ],
+      [
+       {
+        "level": "char",
+        "s": 7,
+        "e": 8,
+        "text": "名"
+       },
+       {
+        "level": "word",
+        "s": 6,
+        "e": 8,
+        "text": "異名"
+       },
+       {
+        "level": "phrase",
+        "s": 3,
+        "e": 8,
+        "text": "同出而異名"
+       },
+       {
+        "level": "line",
+        "s": 0,
+        "e": 8,
+        "text": "此兩者同出而異名"
+       }
+      ]
+     ],
+     "parts": [
+      "此兩者@0",
+      "同出而異名@3",
+      "同出@3",
+      "異名@6"
+     ]
+    },
+    {
+     "characters": "同謂之玄",
+     "pinyin": [
+      "tóng",
+      "wèi",
+      "zhī",
+      "xuán"
+     ],
+     "spans": [
+      {
+       "s": 0,
+       "e": 1,
+       "text": "同",
+       "level": "char",
+       "from": "note",
+       "gloss": "together, alike"
+      },
+      {
+       "s": 1,
+       "e": 2,
+       "text": "謂",
+       "level": "char",
+       "from": "note",
+       "gloss": "to call, to say of"
+      },
+      {
+       "s": 1,
+       "e": 3,
+       "text": "謂之",
+       "level": "word",
+       "from": "note",
+       "gloss": "call it, call them",
+       "note": "X 謂之 Y means 'X is called Y'. Here 之 points back to the two."
+      },
+      {
+       "s": 2,
+       "e": 3,
+       "text": "之",
+       "level": "char",
+       "from": "glossary",
+       "gloss": "linking particle: A 之 B means B of A. Also the pronoun it, them"
+      },
+      {
+       "s": 3,
+       "e": 4,
+       "text": "玄",
+       "level": "char",
+       "from": "note",
+       "gloss": "dark, deep, mysterious",
+       "note": "Originally a colour: black with a tinge of red. By extension, whatever is too deep to see into."
+      }
+     ],
+     "ladders": [
+      [
+       {
+        "level": "char",
+        "s": 0,
+        "e": 1,
+        "text": "同"
+       },
+       {
+        "level": "line",
+        "s": 0,
+        "e": 4,
+        "text": "同謂之玄"
+       }
+      ],
+      [
+       {
+        "level": "char",
+        "s": 1,
+        "e": 2,
+        "text": "謂"
+       },
+       {
+        "level": "word",
+        "s": 1,
+        "e": 3,
+        "text": "謂之"
+       },
+       {
+        "level": "line",
+        "s": 0,
+        "e": 4,
+        "text": "同謂之玄"
+       }
+      ],
+      [
+       {
+        "level": "char",
+        "s": 2,
+        "e": 3,
+        "text": "之"
+       },
+       {
+        "level": "word",
+        "s": 1,
+        "e": 3,
+        "text": "謂之"
+       },
+       {
+        "level": "line",
+        "s": 0,
+        "e": 4,
+        "text": "同謂之玄"
+       }
+      ],
+      [
+       {
+        "level": "char",
+        "s": 3,
+        "e": 4,
+        "text": "玄"
+       },
+       {
+        "level": "line",
+        "s": 0,
+        "e": 4,
+        "text": "同謂之玄"
+       }
+      ]
+     ],
+     "parts": [
+      "謂之@1"
+     ]
+    },
+    {
+     "characters": "玄之又玄眾妙之門",
+     "pinyin": [
+      "xuán",
+      "zhī",
+      "yòu",
+      "xuán",
+      "zhòng",
+      "miào",
+      "zhī",
+      "mén"
+     ],
+     "spans": [
+      {
+       "s": 0,
+       "e": 1,
+       "text": "玄",
+       "level": "char",
+       "from": "note",
+       "gloss": "dark, deep, mysterious"
+      },
+      {
+       "s": 0,
+       "e": 4,
+       "text": "玄之又玄",
+       "level": "phrase",
+       "from": "note",
+       "gloss": "mystery upon mystery",
+       "note": "Literally 'dark, and then darker still'."
+      },
+      {
+       "s": 1,
+       "e": 2,
+       "text": "之",
+       "level": "char",
+       "from": "glossary",
+       "gloss": "linking particle: A 之 B means B of A. Also the pronoun it, them"
+      },
+      {
+       "s": 2,
+       "e": 3,
+       "text": "又",
+       "level": "char",
+       "from": "note",
+       "gloss": "again, and further"
+      },
+      {
+       "s": 3,
+       "e": 4,
+       "text": "玄",
+       "level": "char",
+       "from": "note",
+       "gloss": "dark, deep, mysterious"
+      },
+      {
+       "s": 4,
+       "e": 5,
+       "text": "眾",
+       "level": "char",
+       "from": "note",
+       "gloss": "many, all, the multitude"
+      },
+      {
+       "s": 4,
+       "e": 6,
+       "text": "眾妙",
+       "level": "word",
+       "from": "note",
+       "gloss": "all subtleties"
+      },
+      {
+       "s": 4,
+       "e": 8,
+       "text": "眾妙之門",
+       "level": "phrase",
+       "from": "note",
+       "gloss": "the gate of all subtleties"
+      },
+      {
+       "s": 5,
+       "e": 6,
+       "text": "妙",
+       "level": "char",
+       "from": "glossary",
+       "gloss": "subtle, wondrous; the hidden subtlety of things"
+      },
+      {
+       "s": 6,
+       "e": 7,
+       "text": "之",
+       "level": "char",
+       "from": "glossary",
+       "gloss": "linking particle: A 之 B means B of A. Also the pronoun it, them"
+      },
+      {
+       "s": 7,
+       "e": 8,
+       "text": "門",
+       "level": "char",
+       "from": "note",
+       "gloss": "gate, doorway"
+      }
+     ],
+     "ladders": [
+      [
+       {
+        "level": "char",
+        "s": 0,
+        "e": 1,
+        "text": "玄"
+       },
+       {
+        "level": "phrase",
+        "s": 0,
+        "e": 4,
+        "text": "玄之又玄"
+       },
+       {
+        "level": "line",
+        "s": 0,
+        "e": 8,
+        "text": "玄之又玄眾妙之門"
+       }
+      ],
+      [
+       {
+        "level": "char",
+        "s": 1,
+        "e": 2,
+        "text": "之"
+       },
+       {
+        "level": "phrase",
+        "s": 0,
+        "e": 4,
+        "text": "玄之又玄"
+       },
+       {
+        "level": "line",
+        "s": 0,
+        "e": 8,
+        "text": "玄之又玄眾妙之門"
+       }
+      ],
+      [
+       {
+        "level": "char",
+        "s": 2,
+        "e": 3,
+        "text": "又"
+       },
+       {
+        "level": "phrase",
+        "s": 0,
+        "e": 4,
+        "text": "玄之又玄"
+       },
+       {
+        "level": "line",
+        "s": 0,
+        "e": 8,
+        "text": "玄之又玄眾妙之門"
+       }
+      ],
+      [
+       {
+        "level": "char",
+        "s": 3,
+        "e": 4,
+        "text": "玄"
+       },
+       {
+        "level": "phrase",
+        "s": 0,
+        "e": 4,
+        "text": "玄之又玄"
+       },
+       {
+        "level": "line",
+        "s": 0,
+        "e": 8,
+        "text": "玄之又玄眾妙之門"
+       }
+      ],
+      [
+       {
+        "level": "char",
+        "s": 4,
+        "e": 5,
+        "text": "眾"
+       },
+       {
+        "level": "word",
+        "s": 4,
+        "e": 6,
+        "text": "眾妙"
+       },
+       {
+        "level": "phrase",
+        "s": 4,
+        "e": 8,
+        "text": "眾妙之門"
+       },
+       {
+        "level": "line",
+        "s": 0,
+        "e": 8,
+        "text": "玄之又玄眾妙之門"
+       }
+      ],
+      [
+       {
+        "level": "char",
+        "s": 5,
+        "e": 6,
+        "text": "妙"
+       },
+       {
+        "level": "word",
+        "s": 4,
+        "e": 6,
+        "text": "眾妙"
+       },
+       {
+        "level": "phrase",
+        "s": 4,
+        "e": 8,
+        "text": "眾妙之門"
+       },
+       {
+        "level": "line",
+        "s": 0,
+        "e": 8,
+        "text": "玄之又玄眾妙之門"
+       }
+      ],
+      [
+       {
+        "level": "char",
+        "s": 6,
+        "e": 7,
+        "text": "之"
+       },
+       {
+        "level": "phrase",
+        "s": 4,
+        "e": 8,
+        "text": "眾妙之門"
+       },
+       {
+        "level": "line",
+        "s": 0,
+        "e": 8,
+        "text": "玄之又玄眾妙之門"
+       }
+      ],
+      [
+       {
+        "level": "char",
+        "s": 7,
+        "e": 8,
+        "text": "門"
+       },
+       {
+        "level": "phrase",
+        "s": 4,
+        "e": 8,
+        "text": "眾妙之門"
+       },
+       {
+        "level": "line",
+        "s": 0,
+        "e": 8,
+        "text": "玄之又玄眾妙之門"
+       }
+      ]
+     ],
+     "parts": [
+      "玄之又玄@0",
+      "眾妙之門@4",
+      "眾妙@4"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "8",
+   "lines": [
+    {
+     "characters": "上善若水",
+     "pinyin": [
+      "shàng",
+      "shàn",
+      "ruò",
+      "shuǐ"
+     ],
+     "spans": [
+      {
+       "s": 0,
+       "e": 1,
+       "text": "上",
+       "level": "char",
+       "from": "note",
+       "gloss": "upper, highest"
+      },
+      {
+       "s": 0,
+       "e": 2,
+       "text": "上善",
+       "level": "word",
+       "from": "note",
+       "gloss": "the highest good"
+      },
+      {
+       "s": 1,
+       "e": 2,
+       "text": "善",
+       "level": "char",
+       "from": "glossary",
+       "gloss": "good, goodness; to be good at"
+      },
+      {
+       "s": 2,
+       "e": 3,
+       "text": "若",
+       "level": "char",
+       "from": "note",
+       "gloss": "to be like, to resemble"
+      },
+      {
+       "s": 2,
+       "e": 4,
+       "text": "若水",
+       "level": "word",
+       "from": "note",
+       "gloss": "is like water"
+      },
+      {
+       "s": 3,
+       "e": 4,
+       "text": "水",
+       "level": "char",
+       "from": "note",
+       "gloss": "water"
+      }
+     ],
+     "ladders": [
+      [
+       {
+        "level": "char",
+        "s": 0,
+        "e": 1,
+        "text": "上"
+       },
+       {
+        "level": "word",
+        "s": 0,
+        "e": 2,
+        "text": "上善"
+       },
+       {
+        "level": "line",
+        "s": 0,
+        "e": 4,
+        "text": "上善若水"
+       }
+      ],
+      [
+       {
+        "level": "char",
+        "s": 1,
+        "e": 2,
+        "text": "善"
+       },
+       {
+        "level": "word",
+        "s": 0,
+        "e": 2,
+        "text": "上善"
+       },
+       {
+        "level": "line",
+        "s": 0,
+        "e": 4,
+        "text": "上善若水"
+       }
+      ],
+      [
+       {
+        "level": "char",
+        "s": 2,
+        "e": 3,
+        "text": "若"
+       },
+       {
+        "level": "word",
+        "s": 2,
+        "e": 4,
+        "text": "若水"
+       },
+       {
+        "level": "line",
+        "s": 0,
+        "e": 4,
+        "text": "上善若水"
+       }
+      ],
+      [
+       {
+        "level": "char",
+        "s": 3,
+        "e": 4,
+        "text": "水"
+       },
+       {
+        "level": "word",
+        "s": 2,
+        "e": 4,
+        "text": "若水"
+       },
+       {
+        "level": "line",
+        "s": 0,
+        "e": 4,
+        "text": "上善若水"
+       }
+      ]
+     ],
+     "parts": [
+      "上善@0",
+      "若水@2"
+     ]
+    },
+    {
+     "characters": "水善利萬物而不爭",
+     "pinyin": [
+      "shuǐ",
+      "shàn",
+      "lì",
+      "wàn",
+      "wù",
+      "ér",
+      "bù",
+      "zhēng"
+     ],
+     "spans": [
+      {
+       "s": 0,
+       "e": 1,
+       "text": "水",
+       "level": "char",
+       "from": "note",
+       "gloss": "water"
+      },
+      {
+       "s": 1,
+       "e": 2,
+       "text": "善",
+       "level": "char",
+       "from": "note",
+       "gloss": "is good at",
+       "note": "A verb here: to be skilled at doing something."
+      },
+      {
+       "s": 1,
+       "e": 5,
+       "text": "善利萬物",
+       "level": "phrase",
+       "from": "note",
+       "gloss": "is good at benefiting all things"
+      },
+      {
+       "s": 2,
+       "e": 3,
+       "text": "利",
+       "level": "char",
+       "from": "note",
+       "gloss": "to benefit"
+      },
+      {
+       "s": 3,
+       "e": 4,
+       "text": "萬",
+       "level": "char",
+       "from": "glossary",
+       "gloss": "ten thousand; countless"
+      },
+      {
+       "s": 3,
+       "e": 5,
+       "text": "萬物",
+       "level": "word",
+       "from": "glossary",
+       "gloss": "the ten thousand things",
+       "note": "Ten thousand stands for 'countless'. The phrase means everything that exists."
+      },
+      {
+       "s": 4,
+       "e": 5,
+       "text": "物",
+       "level": "char",
+       "from": "glossary",
+       "gloss": "thing, creature"
+      },
+      {
+       "s": 5,
+       "e": 6,
+       "text": "而",
+       "level": "char",
+       "from": "glossary",
+       "gloss": "and, and yet, but (joins verbs or clauses)"
+      },
+      {
+       "s": 6,
+       "e": 7,
+       "text": "不",
+       "level": "char",
+       "from": "glossary",
+       "gloss": "not"
+      },
+      {
+       "s": 6,
+       "e": 8,
+       "text": "不爭",
+       "level": "word",
+       "from": "note",
+       "gloss": "does not contend",
+       "note": "A key idea of the book. Not competing is presented as a strength, not a weakness."
+      },
+      {
+       "s": 7,
+       "e": 8,
+       "text": "爭",
+       "level": "char",
+       "from": "note",
+       "gloss": "to contend, to compete, to fight over"
+      }
+     ],
+     "ladders": [
+      [
+       {
+        "level": "char",
+        "s": 0,
+        "e": 1,
+        "text": "水"
+       },
+       {
+        "level": "line",
+        "s": 0,
+        "e": 8,
+        "text": "水善利萬物而不爭"
+       }
+      ],
+      [
+       {
+        "level": "char",
+        "s": 1,
+        "e": 2,
+        "text": "善"
+       },
+       {
+        "level": "phrase",
+        "s": 1,
+        "e": 5,
+        "text": "善利萬物"
+       },
+       {
+        "level": "line",
+        "s": 0,
+        "e": 8,
+        "text": "水善利萬物而不爭"
+       }
+      ],
+      [
+       {
+        "level": "char",
+        "s": 2,
+        "e": 3,
+        "text": "利"
+       },
+       {
+        "level": "phrase",
+        "s": 1,
+        "e": 5,
+        "text": "善利萬物"
+       },
+       {
+        "level": "line",
+        "s": 0,
+        "e": 8,
+        "text": "水善利萬物而不爭"
+       }
+      ],
+      [
+       {
+        "level": "char",
+        "s": 3,
+        "e": 4,
+        "text": "萬"
+       },
+       {
+        "level": "word",
+        "s": 3,
+        "e": 5,
+        "text": "萬物"
+       },
+       {
+        "level": "phrase",
+        "s": 1,
+        "e": 5,
+        "text": "善利萬物"
+       },
+       {
+        "level": "line",
+        "s": 0,
+        "e": 8,
+        "text": "水善利萬物而不爭"
+       }
+      ],
+      [
+       {
+        "level": "char",
+        "s": 4,
+        "e": 5,
+        "text": "物"
+       },
+       {
+        "level": "word",
+        "s": 3,
+        "e": 5,
+        "text": "萬物"
+       },
+       {
+        "level": "phrase",
+        "s": 1,
+        "e": 5,
+        "text": "善利萬物"
+       },
+       {
+        "level": "line",
+        "s": 0,
+        "e": 8,
+        "text": "水善利萬物而不爭"
+       }
+      ],
+      [
+       {
+        "level": "char",
+        "s": 5,
+        "e": 6,
+        "text": "而"
+       },
+       {
+        "level": "line",
+        "s": 0,
+        "e": 8,
+        "text": "水善利萬物而不爭"
+       }
+      ],
+      [
+       {
+        "level": "char",
+        "s": 6,
+        "e": 7,
+        "text": "不"
+       },
+       {
+        "level": "word",
+        "s": 6,
+        "e": 8,
+        "text": "不爭"
+       },
+       {
+        "level": "line",
+        "s": 0,
+        "e": 8,
+        "text": "水善利萬物而不爭"
+       }
+      ],
+      [
+       {
+        "level": "char",
+        "s": 7,
+        "e": 8,
+        "text": "爭"
+       },
+       {
+        "level": "word",
+        "s": 6,
+        "e": 8,
+        "text": "不爭"
+       },
+       {
+        "level": "line",
+        "s": 0,
+        "e": 8,
+        "text": "水善利萬物而不爭"
+       }
+      ]
+     ],
+     "parts": [
+      "善利萬物@1",
+      "萬物@3",
+      "不爭@6"
+     ]
+    },
+    {
+     "characters": "處眾人之所惡",
+     "pinyin": [
+      "chǔ",
+      "zhòng",
+      "rén",
+      "zhī",
+      "suǒ",
+      "wù"
+     ],
+     "spans": [
+      {
+       "s": 0,
+       "e": 1,
+       "text": "處",
+       "level": "char",
+       "from": "note",
+       "gloss": "to dwell in, to occupy",
+       "note": "Read chǔ as a verb. The reading chù is the noun 'place'."
+      },
+      {
+       "s": 1,
+       "e": 2,
+       "text": "眾",
+       "level": "char",
+       "from": "note",
+       "gloss": "many, the multitude"
+      },
+      {
+       "s": 1,
+       "e": 3,
+       "text": "眾人",
+       "level": "word",
+       "from": "note",
+       "gloss": "the crowd, ordinary people"
+      },
+      {
+       "s": 1,
+       "e": 6,
+       "text": "眾人之所惡",
+       "level": "phrase",
+       "from": "note",
+       "gloss": "what the crowd detests"
+      },
+      {
+       "s": 2,
+       "e": 3,
+       "text": "人",
+       "level": "char",
+       "from": "note",
+       "gloss": "person, people"
+      },
+      {
+       "s": 3,
+       "e": 4,
+       "text": "之",
+       "level": "char",
+       "from": "glossary",
+       "gloss": "linking particle: A 之 B means B of A. Also the pronoun it, them"
+      },
+      {
+       "s": 4,
+       "e": 5,
+       "text": "所",
+       "level": "char",
+       "from": "note",
+       "gloss": "that which (is verb-ed)"
+      },
+      {
+       "s": 4,
+       "e": 6,
+       "text": "所惡",
+       "level": "word",
+       "from": "note",
+       "gloss": "what is disliked",
+       "note": "所 + verb makes a noun phrase: 'that which one verbs'."
+      },
+      {
+       "s": 5,
+       "e": 6,
+       "text": "惡",
+       "level": "char",
+       "from": "note",
+       "gloss": "to dislike, to detest",
+       "note": "Read wù, 'to detest'. The reading è means 'evil, bad'."
+      }
+     ],
+     "ladders": [
+      [
+       {
+        "level": "char",
+        "s": 0,
+        "e": 1,
+        "text": "處"
+       },
+       {
+        "level": "line",
+        "s": 0,
+        "e": 6,
+        "text": "處眾人之所惡"
+       }
+      ],
+      [
+       {
+        "level": "char",
+        "s": 1,
+        "e": 2,
+        "text": "眾"
+       },
+       {
+        "level": "word",
+        "s": 1,
+        "e": 3,
+        "text": "眾人"
+       },
+       {
+        "level": "phrase",
+        "s": 1,
+        "e": 6,
+        "text": "眾人之所惡"
+       },
+       {
+        "level": "line",
+        "s": 0,
+        "e": 6,
+        "text": "處眾人之所惡"
+       }
+      ],
+      [
+       {
+        "level": "char",
+        "s": 2,
+        "e": 3,
+        "text": "人"
+       },
+       {
+        "level": "word",
+        "s": 1,
+        "e": 3,
+        "text": "眾人"
+       },
+       {
+        "level": "phrase",
+        "s": 1,
+        "e": 6,
+        "text": "眾人之所惡"
+       },
+       {
+        "level": "line",
+        "s": 0,
+        "e": 6,
+        "text": "處眾人之所惡"
+       }
+      ],
+      [
+       {
+        "level": "char",
+        "s": 3,
+        "e": 4,
+        "text": "之"
+       },
+       {
+        "level": "phrase",
+        "s": 1,
+        "e": 6,
+        "text": "眾人之所惡"
+       },
+       {
+        "level": "line",
+        "s": 0,
+        "e": 6,
+        "text": "處眾人之所惡"
+       }
+      ],
+      [
+       {
+        "level": "char",
+        "s": 4,
+        "e": 5,
+        "text": "所"
+       },
+       {
+        "level": "word",
+        "s": 4,
+        "e": 6,
+        "text": "所惡"
+       },
+       {
+        "level": "phrase",
+        "s": 1,
+        "e": 6,
+        "text": "眾人之所惡"
+       },
+       {
+        "level": "line",
+        "s": 0,
+        "e": 6,
+        "text": "處眾人之所惡"
+       }
+      ],
+      [
+       {
+        "level": "char",
+        "s": 5,
+        "e": 6,
+        "text": "惡"
+       },
+       {
+        "level": "word",
+        "s": 4,
+        "e": 6,
+        "text": "所惡"
+       },
+       {
+        "level": "phrase",
+        "s": 1,
+        "e": 6,
+        "text": "眾人之所惡"
+       },
+       {
+        "level": "line",
+        "s": 0,
+        "e": 6,
+        "text": "處眾人之所惡"
+       }
+      ]
+     ],
+     "parts": [
+      "眾人之所惡@1",
+      "眾人@1",
+      "所惡@4"
+     ]
+    },
+    {
+     "characters": "故幾於道",
+     "pinyin": [
+      "gù",
+      "jī",
+      "yú",
+      "dào"
+     ],
+     "spans": [
+      {
+       "s": 0,
+       "e": 1,
+       "text": "故",
+       "level": "char",
+       "from": "glossary",
+       "gloss": "therefore, so"
+      },
+      {
+       "s": 1,
+       "e": 2,
+       "text": "幾",
+       "level": "char",
+       "from": "note",
+       "gloss": "nearly; to be close to",
+       "note": "Read jī, 'almost'. The reading jǐ means 'how many, a few'."
+      },
+      {
+       "s": 1,
+       "e": 4,
+       "text": "幾於道",
+       "level": "phrase",
+       "from": "note",
+       "gloss": "close to the Way"
+      },
+      {
+       "s": 2,
+       "e": 3,
+       "text": "於",
+       "level": "char",
+       "from": "glossary",
+       "gloss": "at, in, to; compared with"
+      },
+      {
+       "s": 3,
+       "e": 4,
+       "text": "道",
+       "level": "char",
+       "from": "glossary",
+       "gloss": "way, path; the Way"
+      }
+     ],
+     "ladders": [
+      [
+       {
+        "level": "char",
+        "s": 0,
+        "e": 1,
+        "text": "故"
+       },
+       {
+        "level": "line",
+        "s": 0,
+        "e": 4,
+        "text": "故幾於道"
+       }
+      ],
+      [
+       {
+        "level": "char",
+        "s": 1,
+        "e": 2,
+        "text": "幾"
+       },
+       {
+        "level": "phrase",
+        "s": 1,
+        "e": 4,
+        "text": "幾於道"
+       },
+       {
+        "level": "line",
+        "s": 0,
+        "e": 4,
+        "text": "故幾於道"
+       }
+      ],
+      [
+       {
+        "level": "char",
+        "s": 2,
+        "e": 3,
+        "text": "於"
+       },
+       {
+        "level": "phrase",
+        "s": 1,
+        "e": 4,
+        "text": "幾於道"
+       },
+       {
+        "level": "line",
+        "s": 0,
+        "e": 4,
+        "text": "故幾於道"
+       }
+      ],
+      [
+       {
+        "level": "char",
+        "s": 3,
+        "e": 4,
+        "text": "道"
+       },
+       {
+        "level": "phrase",
+        "s": 1,
+        "e": 4,
+        "text": "幾於道"
+       },
+       {
+        "level": "line",
+        "s": 0,
+        "e": 4,
+        "text": "故幾於道"
+       }
+      ]
+     ],
+     "parts": [
+      "幾於道@1"
+     ]
+    },
+    {
+     "characters": "居善地心善淵",
+     "pinyin": [
+      "jū",
+      "shàn",
+      "dì",
+      "xīn",
+      "shàn",
+      "yuān"
+     ],
+     "spans": [
+      {
+       "s": 0,
+       "e": 1,
+       "text": "居",
+       "level": "char",
+       "from": "note",
+       "gloss": "dwelling; to dwell"
+      },
+      {
+       "s": 0,
+       "e": 3,
+       "text": "居善地",
+       "level": "phrase",
+       "from": "note",
+       "gloss": "in dwelling, the good is the ground"
+      },
+      {
+       "s": 1,
+       "e": 2,
+       "text": "善",
+       "level": "char",
+       "from": "glossary",
+       "gloss": "good, goodness; to be good at"
+      },
+      {
+       "s": 2,
+       "e": 3,
+       "text": "地",
+       "level": "char",
+       "from": "note",
+       "gloss": "ground, earth; a low place"
+      },
+      {
+       "s": 3,
+       "e": 4,
+       "text": "心",
+       "level": "char",
+       "from": "note",
+       "gloss": "heart, mind"
+      },
+      {
+       "s": 3,
+       "e": 6,
+       "text": "心善淵",
+       "level": "phrase",
+       "from": "note",
+       "gloss": "in the heart, the good is depth"
+      },
+      {
+       "s": 4,
+       "e": 5,
+       "text": "善",
+       "level": "char",
+       "from": "glossary",
+       "gloss": "good, goodness; to be good at"
+      },
+      {
+       "s": 5,
+       "e": 6,
+       "text": "淵",
+       "level": "char",
+       "from": "note",
+       "gloss": "deep pool; depth"
+      }
+     ],
+     "ladders": [
+      [
+       {
+        "level": "char",
+        "s": 0,
+        "e": 1,
+        "text": "居"
+       },
+       {
+        "level": "phrase",
+        "s": 0,
+        "e": 3,
+        "text": "居善地"
+       },
+       {
+        "level": "line",
+        "s": 0,
+        "e": 6,
+        "text": "居善地心善淵"
+       }
+      ],
+      [
+       {
+        "level": "char",
+        "s": 1,
+        "e": 2,
+        "text": "善"
+       },
+       {
+        "level": "phrase",
+        "s": 0,
+        "e": 3,
+        "text": "居善地"
+       },
+       {
+        "level": "line",
+        "s": 0,
+        "e": 6,
+        "text": "居善地心善淵"
+       }
+      ],
+      [
+       {
+        "level": "char",
+        "s": 2,
+        "e": 3,
+        "text": "地"
+       },
+       {
+        "level": "phrase",
+        "s": 0,
+        "e": 3,
+        "text": "居善地"
+       },
+       {
+        "level": "line",
+        "s": 0,
+        "e": 6,
+        "text": "居善地心善淵"
+       }
+      ],
+      [
+       {
+        "level": "char",
+        "s": 3,
+        "e": 4,
+        "text": "心"
+       },
+       {
+        "level": "phrase",
+        "s": 3,
+        "e": 6,
+        "text": "心善淵"
+       },
+       {
+        "level": "line",
+        "s": 0,
+        "e": 6,
+        "text": "居善地心善淵"
+       }
+      ],
+      [
+       {
+        "level": "char",
+        "s": 4,
+        "e": 5,
+        "text": "善"
+       },
+       {
+        "level": "phrase",
+        "s": 3,
+        "e": 6,
+        "text": "心善淵"
+       },
+       {
+        "level": "line",
+        "s": 0,
+        "e": 6,
+        "text": "居善地心善淵"
+       }
+      ],
+      [
+       {
+        "level": "char",
+        "s": 5,
+        "e": 6,
+        "text": "淵"
+       },
+       {
+        "level": "phrase",
+        "s": 3,
+        "e": 6,
+        "text": "心善淵"
+       },
+       {
+        "level": "line",
+        "s": 0,
+        "e": 6,
+        "text": "居善地心善淵"
+       }
+      ]
+     ],
+     "parts": [
+      "居善地@0",
+      "心善淵@3"
+     ]
+    },
+    {
+     "characters": "與善仁言善信",
+     "pinyin": [
+      "yǔ",
+      "shàn",
+      "rén",
+      "yán",
+      "shàn",
+      "xìn"
+     ],
+     "spans": [
+      {
+       "s": 0,
+       "e": 1,
+       "text": "與",
+       "level": "char",
+       "from": "note",
+       "gloss": "giving; dealing with others",
+       "note": "Usually just 'and, with'. Here it is the verb 'to give' or 'to associate with'."
+      },
+      {
+       "s": 0,
+       "e": 3,
+       "text": "與善仁",
+       "level": "phrase",
+       "from": "note",
+       "gloss": "in giving, the good is kindness"
+      },
+      {
+       "s": 1,
+       "e": 2,
+       "text": "善",
+       "level": "char",
+       "from": "glossary",
+       "gloss": "good, goodness; to be good at"
+      },
+      {
+       "s": 2,
+       "e": 3,
+       "text": "仁",
+       "level": "char",
+       "from": "note",
+       "gloss": "kindness, humaneness"
+      },
+      {
+       "s": 3,
+       "e": 4,
+       "text": "言",
+       "level": "char",
+       "from": "note",
+       "gloss": "speech; to speak"
+      },
+      {
+       "s": 3,
+       "e": 6,
+       "text": "言善信",
+       "level": "phrase",
+       "from": "note",
+       "gloss": "in speech, the good is good faith"
+      },
+      {
+       "s": 4,
+       "e": 5,
+       "text": "善",
+       "level": "char",
+       "from": "glossary",
+       "gloss": "good, goodness; to be good at"
+      },
+      {
+       "s": 5,
+       "e": 6,
+       "text": "信",
+       "level": "char",
+       "from": "note",
+       "gloss": "good faith, trustworthiness"
+      }
+     ],
+     "ladders": [
+      [
+       {
+        "level": "char",
+        "s": 0,
+        "e": 1,
+        "text": "與"
+       },
+       {
+        "level": "phrase",
+        "s": 0,
+        "e": 3,
+        "text": "與善仁"
+       },
+       {
+        "level": "line",
+        "s": 0,
+        "e": 6,
+        "text": "與善仁言善信"
+       }
+      ],
+      [
+       {
+        "level": "char",
+        "s": 1,
+        "e": 2,
+        "text": "善"
+       },
+       {
+        "level": "phrase",
+        "s": 0,
+        "e": 3,
+        "text": "與善仁"
+       },
+       {
+        "level": "line",
+        "s": 0,
+        "e": 6,
+        "text": "與善仁言善信"
+       }
+      ],
+      [
+       {
+        "level": "char",
+        "s": 2,
+        "e": 3,
+        "text": "仁"
+       },
+       {
+        "level": "phrase",
+        "s": 0,
+        "e": 3,
+        "text": "與善仁"
+       },
+       {
+        "level": "line",
+        "s": 0,
+        "e": 6,
+        "text": "與善仁言善信"
+       }
+      ],
+      [
+       {
+        "level": "char",
+        "s": 3,
+        "e": 4,
+        "text": "言"
+       },
+       {
+        "level": "phrase",
+        "s": 3,
+        "e": 6,
+        "text": "言善信"
+       },
+       {
+        "level": "line",
+        "s": 0,
+        "e": 6,
+        "text": "與善仁言善信"
+       }
+      ],
+      [
+       {
+        "level": "char",
+        "s": 4,
+        "e": 5,
+        "text": "善"
+       },
+       {
+        "level": "phrase",
+        "s": 3,
+        "e": 6,
+        "text": "言善信"
+       },
+       {
+        "level": "line",
+        "s": 0,
+        "e": 6,
+        "text": "與善仁言善信"
+       }
+      ],
+      [
+       {
+        "level": "char",
+        "s": 5,
+        "e": 6,
+        "text": "信"
+       },
+       {
+        "level": "phrase",
+        "s": 3,
+        "e": 6,
+        "text": "言善信"
+       },
+       {
+        "level": "line",
+        "s": 0,
+        "e": 6,
+        "text": "與善仁言善信"
+       }
+      ]
+     ],
+     "parts": [
+      "與善仁@0",
+      "言善信@3"
+     ]
+    },
+    {
+     "characters": "正善治事善能動善時",
+     "pinyin": [
+      "zhèng",
+      "shàn",
+      "zhì",
+      "shì",
+      "shàn",
+      "néng",
+      "dòng",
+      "shàn",
+      "shí"
+     ],
+     "spans": [
+      {
+       "s": 0,
+       "e": 1,
+       "text": "正",
+       "level": "char",
+       "from": "note",
+       "gloss": "governing; to set right",
+       "note": "Stands for 政 (zhèng), 'government'. Some editions print 政."
+      },
+      {
+       "s": 0,
+       "e": 3,
+       "text": "正善治",
+       "level": "phrase",
+       "from": "note",
+       "gloss": "in governing, the good is order"
+      },
+      {
+       "s": 1,
+       "e": 2,
+       "text": "善",
+       "level": "char",
+       "from": "glossary",
+       "gloss": "good, goodness; to be good at"
+      },
+      {
+       "s": 2,
+       "e": 3,
+       "text": "治",
+       "level": "char",
+       "from": "note",
+       "gloss": "order; to put in order"
+      },
+      {
+       "s": 3,
+       "e": 4,
+       "text": "事",
+       "level": "char",
+       "from": "note",
+       "gloss": "affairs, work"
+      },
+      {
+       "s": 3,
+       "e": 6,
+       "text": "事善能",
+       "level": "phrase",
+       "from": "note",
+       "gloss": "in work, the good is ability"
+      },
+      {
+       "s": 4,
+       "e": 5,
+       "text": "善",
+       "level": "char",
+       "from": "glossary",
+       "gloss": "good, goodness; to be good at"
+      },
+      {
+       "s": 5,
+       "e": 6,
+       "text": "能",
+       "level": "char",
+       "from": "note",
+       "gloss": "ability, competence"
+      },
+      {
+       "s": 6,
+       "e": 7,
+       "text": "動",
+       "level": "char",
+       "from": "note",
+       "gloss": "movement, action"
+      },
+      {
+       "s": 6,
+       "e": 9,
+       "text": "動善時",
+       "level": "phrase",
+       "from": "note",
+       "gloss": "in action, the good is timing"
+      },
+      {
+       "s": 7,
+       "e": 8,
+       "text": "善",
+       "level": "char",
+       "from": "glossary",
+       "gloss": "good, goodness; to be good at"
+      },
+      {
+       "s": 8,
+       "e": 9,
+       "text": "時",
+       "level": "char",
+       "from": "note",
+       "gloss": "timing, the right moment"
+      }
+     ],
+     "ladders": [
+      [
+       {
+        "level": "char",
+        "s": 0,
+        "e": 1,
+        "text": "正"
+       },
+       {
+        "level": "phrase",
+        "s": 0,
+        "e": 3,
+        "text": "正善治"
+       },
+       {
+        "level": "line",
+        "s": 0,
+        "e": 9,
+        "text": "正善治事善能動善時"
+       }
+      ],
+      [
+       {
+        "level": "char",
+        "s": 1,
+        "e": 2,
+        "text": "善"
+       },
+       {
+        "level": "phrase",
+        "s": 0,
+        "e": 3,
+        "text": "正善治"
+       },
+       {
+        "level": "line",
+        "s": 0,
+        "e": 9,
+        "text": "正善治事善能動善時"
+       }
+      ],
+      [
+       {
+        "level": "char",
+        "s": 2,
+        "e": 3,
+        "text": "治"
+       },
+       {
+        "level": "phrase",
+        "s": 0,
+        "e": 3,
+        "text": "正善治"
+       },
+       {
+        "level": "line",
+        "s": 0,
+        "e": 9,
+        "text": "正善治事善能動善時"
+       }
+      ],
+      [
+       {
+        "level": "char",
+        "s": 3,
+        "e": 4,
+        "text": "事"
+       },
+       {
+        "level": "phrase",
+        "s": 3,
+        "e": 6,
+        "text": "事善能"
+       },
+       {
+        "level": "line",
+        "s": 0,
+        "e": 9,
+        "text": "正善治事善能動善時"
+       }
+      ],
+      [
+       {
+        "level": "char",
+        "s": 4,
+        "e": 5,
+        "text": "善"
+       },
+       {
+        "level": "phrase",
+        "s": 3,
+        "e": 6,
+        "text": "事善能"
+       },
+       {
+        "level": "line",
+        "s": 0,
+        "e": 9,
+        "text": "正善治事善能動善時"
+       }
+      ],
+      [
+       {
+        "level": "char",
+        "s": 5,
+        "e": 6,
+        "text": "能"
+       },
+       {
+        "level": "phrase",
+        "s": 3,
+        "e": 6,
+        "text": "事善能"
+       },
+       {
+        "level": "line",
+        "s": 0,
+        "e": 9,
+        "text": "正善治事善能動善時"
+       }
+      ],
+      [
+       {
+        "level": "char",
+        "s": 6,
+        "e": 7,
+        "text": "動"
+       },
+       {
+        "level": "phrase",
+        "s": 6,
+        "e": 9,
+        "text": "動善時"
+       },
+       {
+        "level": "line",
+        "s": 0,
+        "e": 9,
+        "text": "正善治事善能動善時"
+       }
+      ],
+      [
+       {
+        "level": "char",
+        "s": 7,
+        "e": 8,
+        "text": "善"
+       },
+       {
+        "level": "phrase",
+        "s": 6,
+        "e": 9,
+        "text": "動善時"
+       },
+       {
+        "level": "line",
+        "s": 0,
+        "e": 9,
+        "text": "正善治事善能動善時"
+       }
+      ],
+      [
+       {
+        "level": "char",
+        "s": 8,
+        "e": 9,
+        "text": "時"
+       },
+       {
+        "level": "phrase",
+        "s": 6,
+        "e": 9,
+        "text": "動善時"
+       },
+       {
+        "level": "line",
+        "s": 0,
+        "e": 9,
+        "text": "正善治事善能動善時"
+       }
+      ]
+     ],
+     "parts": [
+      "正善治@0",
+      "事善能@3",
+      "動善時@6"
+     ]
+    },
+    {
+     "characters": "夫唯不爭故無尤",
+     "pinyin": [
+      "fú",
+      "wéi",
+      "bù",
+      "zhēng",
+      "gù",
+      "wú",
+      "yóu"
+     ],
+     "spans": [
+      {
+       "s": 0,
+       "e": 1,
+       "text": "夫",
+       "level": "char",
+       "from": "note",
+       "gloss": "now, as for (opens a statement)",
+       "note": "Read fú at the start of a sentence. The reading fū means 'man, husband'."
+      },
+      {
+       "s": 0,
+       "e": 2,
+       "text": "夫唯",
+       "level": "word",
+       "from": "note",
+       "gloss": "it is precisely because"
+      },
+      {
+       "s": 0,
+       "e": 4,
+       "text": "夫唯不爭",
+       "level": "phrase",
+       "from": "note",
+       "gloss": "precisely because it does not contend"
+      },
+      {
+       "s": 1,
+       "e": 2,
+       "text": "唯",
+       "level": "char",
+       "from": "note",
+       "gloss": "only; precisely because"
+      },
+      {
+       "s": 2,
+       "e": 3,
+       "text": "不",
+       "level": "char",
+       "from": "glossary",
+       "gloss": "not"
+      },
+      {
+       "s": 2,
+       "e": 4,
+       "text": "不爭",
+       "level": "word",
+       "from": "note",
+       "gloss": "does not contend"
+      },
+      {
+       "s": 3,
+       "e": 4,
+       "text": "爭",
+       "level": "char",
+       "from": "note",
+       "gloss": "to contend, to compete"
+      },
+      {
+       "s": 4,
+       "e": 5,
+       "text": "故",
+       "level": "char",
+       "from": "glossary",
+       "gloss": "therefore, so"
+      },
+      {
+       "s": 4,
+       "e": 7,
+       "text": "故無尤",
+       "level": "phrase",
+       "from": "note",
+       "gloss": "therefore it is without fault"
+      },
+      {
+       "s": 5,
+       "e": 6,
+       "text": "無",
+       "level": "char",
+       "from": "glossary",
+       "gloss": "without, not having; non-being"
+      },
+      {
+       "s": 5,
+       "e": 7,
+       "text": "無尤",
+       "level": "word",
+       "from": "note",
+       "gloss": "without fault"
+      },
+      {
+       "s": 6,
+       "e": 7,
+       "text": "尤",
+       "level": "char",
+       "from": "note",
+       "gloss": "fault, blame"
+      }
+     ],
+     "ladders": [
+      [
+       {
+        "level": "char",
+        "s": 0,
+        "e": 1,
+        "text": "夫"
+       },
+       {
+        "level": "word",
+        "s": 0,
+        "e": 2,
+        "text": "夫唯"
+       },
+       {
+        "level": "phrase",
+        "s": 0,
+        "e": 4,
+        "text": "夫唯不爭"
+       },
+       {
+        "level": "line",
+        "s": 0,
+        "e": 7,
+        "text": "夫唯不爭故無尤"
+       }
+      ],
+      [
+       {
+        "level": "char",
+        "s": 1,
+        "e": 2,
+        "text": "唯"
+       },
+       {
+        "level": "word",
+        "s": 0,
+        "e": 2,
+        "text": "夫唯"
+       },
+       {
+        "level": "phrase",
+        "s": 0,
+        "e": 4,
+        "text": "夫唯不爭"
+       },
+       {
+        "level": "line",
+        "s": 0,
+        "e": 7,
+        "text": "夫唯不爭故無尤"
+       }
+      ],
+      [
+       {
+        "level": "char",
+        "s": 2,
+        "e": 3,
+        "text": "不"
+       },
+       {
+        "level": "word",
+        "s": 2,
+        "e": 4,
+        "text": "不爭"
+       },
+       {
+        "level": "phrase",
+        "s": 0,
+        "e": 4,
+        "text": "夫唯不爭"
+       },
+       {
+        "level": "line",
+        "s": 0,
+        "e": 7,
+        "text": "夫唯不爭故無尤"
+       }
+      ],
+      [
+       {
+        "level": "char",
+        "s": 3,
+        "e": 4,
+        "text": "爭"
+       },
+       {
+        "level": "word",
+        "s": 2,
+        "e": 4,
+        "text": "不爭"
+       },
+       {
+        "level": "phrase",
+        "s": 0,
+        "e": 4,
+        "text": "夫唯不爭"
+       },
+       {
+        "level": "line",
+        "s": 0,
+        "e": 7,
+        "text": "夫唯不爭故無尤"
+       }
+      ],
+      [
+       {
+        "level": "char",
+        "s": 4,
+        "e": 5,
+        "text": "故"
+       },
+       {
+        "level": "phrase",
+        "s": 4,
+        "e": 7,
+        "text": "故無尤"
+       },
+       {
+        "level": "line",
+        "s": 0,
+        "e": 7,
+        "text": "夫唯不爭故無尤"
+       }
+      ],
+      [
+       {
+        "level": "char",
+        "s": 5,
+        "e": 6,
+        "text": "無"
+       },
+       {
+        "level": "word",
+        "s": 5,
+        "e": 7,
+        "text": "無尤"
+       },
+       {
+        "level": "phrase",
+        "s": 4,
+        "e": 7,
+        "text": "故無尤"
+       },
+       {
+        "level": "line",
+        "s": 0,
+        "e": 7,
+        "text": "夫唯不爭故無尤"
+       }
+      ],
+      [
+       {
+        "level": "char",
+        "s": 6,
+        "e": 7,
+        "text": "尤"
+       },
+       {
+        "level": "word",
+        "s": 5,
+        "e": 7,
+        "text": "無尤"
+       },
+       {
+        "level": "phrase",
+        "s": 4,
+        "e": 7,
+        "text": "故無尤"
+       },
+       {
+        "level": "line",
+        "s": 0,
+        "e": 7,
+        "text": "夫唯不爭故無尤"
+       }
+      ]
+     ],
+     "parts": [
+      "夫唯不爭@0",
+      "夫唯@0",
+      "不爭@2",
+      "故無尤@4",
+      "無尤@5"
+     ]
+    }
+   ]
+  }
+ ]
+}

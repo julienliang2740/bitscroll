@@ -1,0 +1,113 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "judou-1.schema.json",
+  "title": "Judou book, format judou/1",
+  "description": "Shape of one book file. This covers structure only. The cross-field rules (pinyin count, notes found in the text, and so on) are in SPEC.md and need code. Unknown fields are allowed everywhere and ignored by the reader.",
+  "type": "object",
+  "required": ["format", "id", "title", "chapters"],
+  "properties": {
+    "format": { "const": "judou/1" },
+    "id": { "$ref": "#/$defs/id" },
+    "title": {
+      "type": "object",
+      "required": ["zh"],
+      "properties": {
+        "zh": { "type": "string", "minLength": 1 },
+        "simp": { "type": "string", "minLength": 1 },
+        "pinyin": { "type": "string" },
+        "en": { "type": "string" }
+      }
+    },
+    "attribution": { "type": "string" },
+    "glossary": {
+      "type": "object",
+      "propertyNames": { "$ref": "#/$defs/han" },
+      "additionalProperties": {
+        "oneOf": [
+          { "type": "string", "minLength": 1 },
+          {
+            "type": "object",
+            "required": ["gloss"],
+            "properties": {
+              "gloss": { "type": "string", "minLength": 1 },
+              "note": { "type": "string" },
+              "kind": { "$ref": "#/$defs/kind" }
+            }
+          }
+        ]
+      }
+    },
+    "chapters": {
+      "type": "array",
+      "minItems": 1,
+      "items": { "$ref": "#/$defs/chapter" }
+    }
+  },
+  "$defs": {
+    "id": {
+      "type": "string",
+      "pattern": "^[A-Za-z0-9]+$",
+      "description": "Letters and digits only. Book id and chapter id join into the page address, for example #daodejing-8."
+    },
+    "han": {
+      "type": "string",
+      "pattern": "^\\p{Script=Han}+$",
+      "description": "One or more Chinese characters, no punctuation or spaces."
+    },
+    "kind": { "enum": ["word", "phrase"] },
+    "chapter": {
+      "type": "object",
+      "required": ["id", "title", "lines"],
+      "properties": {
+        "id": { "$ref": "#/$defs/id" },
+        "title": {
+          "type": "object",
+          "required": ["zh"],
+          "properties": {
+            "zh": { "type": "string", "minLength": 1 },
+            "simp": { "type": "string", "minLength": 1 },
+            "en": { "type": "string" }
+          }
+        },
+        "summary": { "type": "string" },
+        "hexagram": {
+          "type": "string",
+          "pattern": "^[01]{6}$",
+          "description": "Six digits, bottom line first. 1 is a solid (yang) line, 0 a broken (yin) line."
+        },
+        "lines": {
+          "type": "array",
+          "minItems": 1,
+          "items": { "$ref": "#/$defs/line" }
+        }
+      }
+    },
+    "line": {
+      "type": "object",
+      "required": ["text"],
+      "properties": {
+        "text": { "type": "string", "pattern": "\\p{Script=Han}" },
+        "simp": { "type": "string", "pattern": "\\p{Script=Han}" },
+        "pinyin": { "type": "string" },
+        "gloss": { "type": "string" },
+        "note": { "type": "string" },
+        "label": { "type": "string" },
+        "notes": {
+          "type": "array",
+          "items": { "$ref": "#/$defs/note" }
+        }
+      }
+    },
+    "note": {
+      "type": "object",
+      "required": ["at", "gloss"],
+      "properties": {
+        "at": { "$ref": "#/$defs/han" },
+        "n": { "type": "integer", "minimum": 1 },
+        "gloss": { "type": "string", "minLength": 1 },
+        "note": { "type": "string" },
+        "kind": { "$ref": "#/$defs/kind" }
+      }
+    }
+  }
+}

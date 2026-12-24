@@ -1,0 +1,2 @@
+{ "format": "judou/1", "id": "x", "title": { "zh": "道", "en": "note covers line" },
+  "chapters": [ { "id": "1", "title": { "zh": "一", "en": "One" }, "lines": [ { "text": "上善若水。", "pinyin": "shàng shàn ruò shuǐ", "gloss": "x", "notes": [ { "at": "上善若水", "gloss": "belongs in the line's own gloss" } ] } ] } ] }

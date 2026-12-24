@@ -1,0 +1,2 @@
+{ "format": "judou/1", "id": "x", "title": { "zh": "道", "en": "Bad chapter id" },
+  "chapters": [ { "id": "1.a", "title": { "zh": "一", "en": "One" }, "lines": [ { "text": "道可道", "pinyin": "dào kě dào", "gloss": "x" } ] } ] }

@@ -1,0 +1,370 @@
+{
+  "format": "judou/1",
+  "id": "yijing",
+  "title": {
+    "zh": "易經",
+    "simp": "易经",
+    "pinyin": "Yì Jīng",
+    "en": "I Ching"
+  },
+  "attribution": "周易 Zhouyi, the Changes of Zhou",
+  "glossary": {
+    "九": {
+      "gloss": "nine: a solid (yang) line",
+      "note": "Each line statement opens with its position and type. 九 marks a yang line, 六 a yin line."
+    },
+    "初九": {
+      "gloss": "nine at the beginning: the bottom line",
+      "note": "Lines are counted from the bottom up. 初 is the first, 上 is the top."
+    },
+    "九二": "nine in the second place",
+    "九三": "nine in the third place",
+    "九四": "nine in the fourth place",
+    "九五": {
+      "gloss": "nine in the fifth place",
+      "note": "The fifth line is the ruler's seat. This is why 九五之尊 came to mean the emperor."
+    },
+    "上九": "nine at the top: the sixth line",
+    "龍": {
+      "gloss": "dragon",
+      "note": "The dragon stands for yang energy and for the person of ability, whose situation changes from line to line."
+    },
+    "在": "at, in, on",
+    "利": "favourable, beneficial",
+    "無": "without, no",
+    "有": "to have; there is",
+    "吉": "auspicious, good fortune",
+    "大人": "the great person: someone of high standing or great virtue",
+    "君子": "the noble person",
+    "無咎": {
+      "gloss": "no blame",
+      "note": "A standard verdict: no harm or fault results. The received text writes 无 for 無."
+    },
+    "利見大人": {
+      "gloss": "it is favourable to see the great person",
+      "kind": "phrase"
+    },
+    "大": "great, big",
+    "人": "person",
+    "君": "lord, ruler",
+    "子": "son; a respected person",
+    "終": "end; all the way through",
+    "日": "day; sun",
+    "乾": "Qián; strong, tirelessly active",
+    "咎": "blame, fault"
+  },
+  "chapters": [
+    {
+      "id": "1",
+      "title": {
+        "zh": "乾",
+        "en": "Hexagram 1: Qián, the Creative"
+      },
+      "hexagram": "111111",
+      "summary": "Six solid lines. A dragon rises from hidden depths to the sky, then overreaches.",
+      "lines": [
+        {
+          "text": "乾：元亨利貞。",
+          "simp": "乾：元亨利贞。",
+          "pinyin": "qián yuán hēng lì zhēn",
+          "gloss": "Qián: primal, prevailing, beneficial, steadfast.",
+          "note": "This is the judgment on the hexagram as a whole. The six line statements follow, from the bottom line up.",
+          "notes": [
+            {
+              "at": "乾",
+              "gloss": "Qián, the hexagram's name",
+              "note": "Heaven, the creative, strength that does not tire."
+            },
+            {
+              "at": "元",
+              "gloss": "primal, originating; great"
+            },
+            {
+              "at": "亨",
+              "gloss": "to go through smoothly; success",
+              "note": "In the earliest layer it may mean a ritual offering (享)."
+            },
+            {
+              "at": "貞",
+              "gloss": "steadfast, correct",
+              "note": "Its oldest sense is 'to divine, to put a question to the oracle'."
+            },
+            {
+              "at": "元亨",
+              "gloss": "great success"
+            },
+            {
+              "at": "利貞",
+              "gloss": "favourable to stay steadfast"
+            },
+            {
+              "at": "元亨利貞",
+              "gloss": "primal, prevailing, beneficial, steadfast",
+              "note": "Two readings. As four virtues, the later Confucian reading. Or as two phrases, 'great success; favourable to hold firm', which is closer to the early divination text."
+            }
+          ]
+        },
+        {
+          "text": "初九：潛龍，勿用。",
+          "simp": "初九：潜龙，勿用。",
+          "pinyin": "chū jiǔ qián lóng wù yòng",
+          "gloss": "Nine at the beginning: a submerged dragon. Do not act.",
+          "notes": [
+            {
+              "at": "初",
+              "gloss": "first, beginning"
+            },
+            {
+              "at": "潛",
+              "gloss": "submerged, hidden"
+            },
+            {
+              "at": "潛龍",
+              "gloss": "a hidden dragon",
+              "note": "Ability that is real but not yet ready to show itself."
+            },
+            {
+              "at": "勿",
+              "gloss": "do not"
+            },
+            {
+              "at": "用",
+              "gloss": "to use, to act"
+            },
+            {
+              "at": "勿用",
+              "gloss": "do not act"
+            }
+          ]
+        },
+        {
+          "text": "九二：見龍在田，利見大人。",
+          "simp": "九二：见龙在田，利见大人。",
+          "pinyin": "jiǔ èr xiàn lóng zài tián lì jiàn dà rén",
+          "gloss": "Nine in the second place: the dragon appears in the field. It is favourable to see the great person.",
+          "notes": [
+            {
+              "at": "二",
+              "gloss": "two, second"
+            },
+            {
+              "at": "見",
+              "n": 1,
+              "gloss": "to appear",
+              "note": "Read xiàn, an early way of writing 現. The second 見 in this line is jiàn, 'to see'."
+            },
+            {
+              "at": "見龍",
+              "gloss": "the dragon appears"
+            },
+            {
+              "at": "田",
+              "gloss": "field"
+            },
+            {
+              "at": "在田",
+              "gloss": "in the field"
+            },
+            {
+              "at": "見龍在田",
+              "gloss": "the dragon appears in the field"
+            },
+            {
+              "at": "見",
+              "n": 2,
+              "gloss": "to see, to meet",
+              "note": "Read jiàn."
+            }
+          ]
+        },
+        {
+          "text": "九三：君子終日乾乾，夕惕若，厲，無咎。",
+          "simp": "九三：君子终日乾乾，夕惕若，厉，无咎。",
+          "pinyin": "jiǔ sān jūn zǐ zhōng rì qián qián xī tì ruò lì wú jiù",
+          "gloss": "Nine in the third place: the noble one is active all day long and still wary at nightfall. Danger, but no blame.",
+          "notes": [
+            {
+              "at": "三",
+              "gloss": "three, third"
+            },
+            {
+              "at": "終日",
+              "gloss": "all day long"
+            },
+            {
+              "at": "乾乾",
+              "gloss": "striving without rest",
+              "note": "Doubling a word makes it descriptive: 'ever so active'."
+            },
+            {
+              "at": "君子終日乾乾",
+              "gloss": "the noble one strives all day long"
+            },
+            {
+              "at": "夕",
+              "gloss": "evening, nightfall"
+            },
+            {
+              "at": "惕",
+              "gloss": "wary, alert"
+            },
+            {
+              "at": "若",
+              "gloss": "in such a manner (suffix)",
+              "note": "Attached to a descriptive word, like English '-ly'."
+            },
+            {
+              "at": "夕惕若",
+              "gloss": "at nightfall, still wary"
+            },
+            {
+              "at": "厲",
+              "gloss": "danger, a harsh situation"
+            }
+          ]
+        },
+        {
+          "text": "九四：或躍在淵，無咎。",
+          "simp": "九四：或跃在渊，无咎。",
+          "pinyin": "jiǔ sì huò yuè zài yuān wú jiù",
+          "gloss": "Nine in the fourth place: it may leap up, or stay in the deep. No blame.",
+          "notes": [
+            {
+              "at": "四",
+              "gloss": "four, fourth"
+            },
+            {
+              "at": "或",
+              "gloss": "perhaps, sometimes"
+            },
+            {
+              "at": "躍",
+              "gloss": "to leap"
+            },
+            {
+              "at": "淵",
+              "gloss": "the deep, an abyss of water"
+            },
+            {
+              "at": "在淵",
+              "gloss": "in the deep"
+            },
+            {
+              "at": "或躍在淵",
+              "gloss": "it may leap, or remain in the deep",
+              "note": "A moment of testing. The dragon tries a leap but can still drop back to the depths, and either choice is without blame."
+            }
+          ]
+        },
+        {
+          "text": "九五：飛龍在天，利見大人。",
+          "simp": "九五：飞龙在天，利见大人。",
+          "pinyin": "jiǔ wǔ fēi lóng zài tiān lì jiàn dà rén",
+          "gloss": "Nine in the fifth place: a flying dragon in the sky. It is favourable to see the great person.",
+          "notes": [
+            {
+              "at": "五",
+              "gloss": "five, fifth"
+            },
+            {
+              "at": "飛",
+              "gloss": "to fly"
+            },
+            {
+              "at": "飛龍",
+              "gloss": "a flying dragon"
+            },
+            {
+              "at": "天",
+              "gloss": "sky, heaven"
+            },
+            {
+              "at": "在天",
+              "gloss": "in the sky"
+            },
+            {
+              "at": "飛龍在天",
+              "gloss": "a flying dragon in the sky",
+              "note": "The high point of the hexagram: ability in its proper place and in full use."
+            },
+            {
+              "at": "見",
+              "gloss": "to see, to meet",
+              "note": "Read jiàn."
+            }
+          ]
+        },
+        {
+          "text": "上九：亢龍有悔。",
+          "simp": "上九：亢龙有悔。",
+          "pinyin": "shàng jiǔ kàng lóng yǒu huǐ",
+          "gloss": "Nine at the top: an overreaching dragon will have regrets.",
+          "notes": [
+            {
+              "at": "上",
+              "gloss": "top, upper"
+            },
+            {
+              "at": "亢",
+              "gloss": "overreaching, too high"
+            },
+            {
+              "at": "亢龍",
+              "gloss": "a dragon that has flown too high"
+            },
+            {
+              "at": "悔",
+              "gloss": "regret"
+            },
+            {
+              "at": "有悔",
+              "gloss": "there will be regret"
+            }
+          ]
+        },
+        {
+          "text": "用九：見群龍無首，吉。",
+          "simp": "用九：见群龙无首，吉。",
+          "pinyin": "yòng jiǔ xiàn qún lóng wú shǒu jí",
+          "gloss": "All nines: a host of dragons appears with no leader. Auspicious.",
+          "notes": [
+            {
+              "at": "用",
+              "gloss": "to use"
+            },
+            {
+              "at": "用九",
+              "gloss": "the use of the nines",
+              "note": "An extra statement found only here and, as 用六, in the second hexagram. It applies when all six lines are changing lines."
+            },
+            {
+              "at": "見",
+              "gloss": "to appear",
+              "note": "Read xiàn, as in line 3."
+            },
+            {
+              "at": "群",
+              "gloss": "group, flock"
+            },
+            {
+              "at": "群龍",
+              "gloss": "a host of dragons"
+            },
+            {
+              "at": "首",
+              "gloss": "head; leader"
+            },
+            {
+              "at": "無首",
+              "gloss": "without a leader"
+            },
+            {
+              "at": "見群龍無首",
+              "gloss": "a host of dragons appears, none leading"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
