@@ -166,3 +166,17 @@ function fileOpened(reader: Reader, { book, problems }: Checked): Reader {
   const opened = goTo({ ...reader, shelf }, { book: index, chapter: 0 });
   return { ...opened, fileProblems: problems, card: problems.length > 0 ? reader.card : undefined };
 }
+
+export interface Here {
+  readonly book: Listing;
+  readonly chapter: Listing['chapters'][number];
+  readonly status: Shelf[number]['status'];
+}
+
+/** What the library knows about the chapter being read, open or not. */
+export function here({ shelf, place }: Reader): Here {
+  const entry = shelf[place.book];
+  const chapter = entry?.book.chapters[place.chapter];
+  if (entry === undefined || chapter === undefined) throw new Error('The reader is at a chapter that is not in the library.');
+  return { book: entry.book, chapter, status: entry.status };
+}

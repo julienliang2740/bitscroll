@@ -1,15 +1,13 @@
 import { defineConfig } from '@playwright/test';
-import { MOUNT, PORT } from './tools/serve-dist.ts';
-
-const address = `http://localhost:${PORT}${MOUNT}`;
+import { ADDRESS } from './tools/serve-dist.ts';
 
 export default defineConfig({
   testDir: 'e2e',
   fullyParallel: true,
   forbidOnly: true,
   reporter: 'list',
-  use: { baseURL: address, trace: 'retain-on-failure' },
-  webServer: { command: 'node tools/serve-dist.ts', url: address },
+  use: { baseURL: ADDRESS, trace: 'retain-on-failure' },
+  webServer: { command: 'node tools/serve-dist.ts', url: ADDRESS },
   projects: [
     {
       name: 'phone',

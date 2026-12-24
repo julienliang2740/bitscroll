@@ -4,6 +4,7 @@
     "lib": ["ES2024", "DOM", "DOM.Iterable"],
     "jsx": "react-jsx",
     "jsxImportSource": "preact",
+    "skipLibCheck": false,
     "types": ["vite/client"]
   },
   "include": ["."]

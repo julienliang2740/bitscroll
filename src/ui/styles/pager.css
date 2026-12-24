@@ -1,0 +1,46 @@
+.pager {
+  grid-area: pager;
+  display: grid;
+  grid-template-columns: 1fr auto 1fr;
+  align-items: center;
+  gap: 8px;
+  padding: 8px 16px 10px;
+  border-top: 1px solid var(--rule);
+  background: var(--paper);
+}
+
+.page-turn {
+  justify-self: start;
+  min-width: 0;
+  padding: 6px 12px 7px;
+  overflow: hidden;
+  border: 1px solid var(--rule);
+  border-radius: 6px;
+  background: transparent;
+  font-size: 14.5px;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.page-turn:last-child {
+  justify-self: end;
+}
+
+.page-turn:disabled {
+  opacity: 0.35;
+  cursor: default;
+}
+
+.position {
+  color: var(--ink-2);
+  font-size: 13px;
+  font-variant-numeric: tabular-nums;
+  white-space: nowrap;
+}
+
+/* On a phone the open panel takes the pager's place. */
+@media (max-width: 879px) {
+  .has-selection .pager {
+    display: none;
+  }
+}

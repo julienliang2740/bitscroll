@@ -1,0 +1,27 @@
+/* The app fills the screen. The page and the panel each scroll inside their own area. */
+.app {
+  display: grid;
+  height: 100%;
+  overflow: hidden;
+  grid-template-columns: minmax(0, 1fr);
+  grid-template-rows: auto auto minmax(0, 1fr) auto auto;
+  grid-template-areas: 'bar' 'toggles' 'page' 'panel' 'pager';
+}
+
+.app.has-selection {
+  grid-template-rows: auto auto minmax(0, 54fr) minmax(0, 46fr) auto;
+}
+
+@media (min-width: 880px) {
+  .app,
+  .app.has-selection {
+    grid-template-columns: minmax(0, 1fr) 400px;
+    grid-template-rows: auto auto minmax(0, 1fr) auto;
+    grid-template-areas: 'bar bar' 'toggles panel' 'page panel' 'pager panel';
+  }
+}
+
+/* When Simplified is on, the Chinese of the page and the panel changes font as well as text. */
+.is-simplified :is(.chapter-title, .glyph, .title-slip-book, .rung-characters, .part b) {
+  font-family: var(--han-s);
+}

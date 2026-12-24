@@ -1,6 +1,4 @@
 declare module 'virtual:book-index' {
-  import type { Listing } from '../core/shelf.ts';
-
-  const listings: readonly Listing[];
+  const listings: readonly import('../core/shelf.ts').Listing[];
   export default listings;
 }

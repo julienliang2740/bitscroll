@@ -1,0 +1,38 @@
+/* Every colour and font of the app. Other stylesheets use these names and no values of their own. */
+:root {
+  color-scheme: light dark;
+
+  --paper: light-dark(#eff1ec, #14161a);
+  --panel: light-dark(#f8f9f6, #1b1e23);
+  --ink: light-dark(#1a1d23, #e8e6df);
+  --ink-2: light-dark(#5a616d, #9ba1aa);
+  --rule: light-dark(#c8ccc6, #30343c);
+  --cover: light-dark(#23406c, #1b2a45);
+  --on-cover: light-dark(#f1f3ee, #e8e6df);
+  --on-slip: #1a1d23;
+  --indigo: light-dark(#23406c, #93b3e6);
+  --wash: light-dark(#d5deec, #27364f);
+  --cinnabar: light-dark(#c0361f, #f0694d);
+
+  --han: 'Noto Serif TC', 'Songti TC', 'Noto Serif CJK TC', 'Source Han Serif TC', 'PMingLiU', serif;
+  --han-s: 'Noto Serif SC', 'Songti SC', 'Noto Serif CJK SC', 'Source Han Serif SC', 'SimSun', serif;
+  --latin: 'Gentium Book Plus', 'Gentium Plus', 'Charis SIL', 'Iowan Old Style', 'Palatino Linotype', Georgia, serif;
+  --mono: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+
+  /* The size of a character of the text. */
+  --hz: clamp(27px, 7.6vw, 32px);
+}
+
+:root[data-theme='light'] {
+  color-scheme: light;
+}
+
+:root[data-theme='dark'] {
+  color-scheme: dark;
+}
+
+@media (min-width: 880px) {
+  :root {
+    --hz: 36px;
+  }
+}

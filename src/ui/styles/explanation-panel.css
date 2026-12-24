@@ -1,0 +1,220 @@
+/* On a phone the panel is a sheet that rises when something is selected. */
+.panel {
+  grid-area: panel;
+  display: none;
+  overflow-y: auto;
+  border-top: 1px solid var(--ink);
+  background: var(--panel);
+}
+
+.has-selection .panel {
+  display: block;
+  animation: rise 0.18s ease-out;
+}
+
+@keyframes rise {
+  from {
+    opacity: 0.6;
+    transform: translateY(10px);
+  }
+}
+
+@media (min-width: 880px) {
+  .panel,
+  .has-selection .panel {
+    display: block;
+    border-top: 0;
+    border-left: 1px solid var(--ink);
+    animation: none;
+  }
+}
+
+.how-to {
+  padding: 26px 22px;
+}
+
+.how-to h2 {
+  margin: 0 0 8px;
+  font-size: 26px;
+  letter-spacing: 0.06em;
+}
+
+.how-to p {
+  max-width: 34ch;
+  margin: 0 0 10px;
+}
+
+.panel-head {
+  position: sticky;
+  z-index: 1;
+  top: 0;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 9px 14px 7px;
+  background: var(--panel);
+}
+
+.panel-reference {
+  min-width: 0;
+  overflow: hidden;
+  color: var(--ink-2);
+  font-size: 13px;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.close {
+  margin-left: auto;
+  padding: 2px 12px 3px;
+  border: 1px solid var(--rule);
+  border-radius: 99px;
+  background: transparent;
+  font-size: 13.5px;
+}
+
+.ladder {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  margin: 0;
+  padding: 2px 14px 6px 34px;
+  list-style: none;
+}
+
+/* The rail, with a dot on it for each rung. */
+.ladder::before {
+  content: '';
+  position: absolute;
+  top: 18px;
+  bottom: 22px;
+  left: 19px;
+  width: 1px;
+  background: var(--rule);
+}
+
+.rung {
+  position: relative;
+}
+
+.rung::before {
+  content: '';
+  position: absolute;
+  top: 15px;
+  left: -19px;
+  width: 9px;
+  height: 9px;
+  border: 1.5px solid var(--ink-2);
+  border-radius: 50%;
+  background: var(--panel);
+}
+
+.rung.is-active::before {
+  border-color: var(--indigo);
+  background: var(--indigo);
+}
+
+.rung-card {
+  display: block;
+  width: 100%;
+  padding: 8px 12px 9px;
+  border: 1px solid var(--rule);
+  border-radius: 8px;
+  background: transparent;
+  text-align: left;
+}
+
+.rung.is-active .rung-card {
+  border-color: var(--indigo);
+  background: var(--wash);
+}
+
+.rung-level,
+.parts h2 {
+  color: var(--indigo);
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+}
+
+.rung-level {
+  display: block;
+}
+
+.rung-top {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  column-gap: 10px;
+}
+
+.rung-characters {
+  font-family: var(--han);
+  font-size: 23px;
+  font-weight: 500;
+  line-height: 1.35;
+}
+
+.rung-pinyin {
+  color: var(--ink-2);
+  font-size: 14.5px;
+}
+
+.rung.is-active .rung-pinyin {
+  color: var(--ink);
+}
+
+.rung-gloss {
+  display: block;
+}
+
+.rung-gloss .is-missing {
+  color: var(--ink-2);
+  font-style: italic;
+}
+
+.rung-note {
+  display: block;
+  margin-top: 5px;
+  font-size: 14.5px;
+}
+
+.hint {
+  margin: 0;
+  padding: 4px 14px 16px 34px;
+  color: var(--ink-2);
+  font-size: 13px;
+}
+
+.parts {
+  padding: 6px 14px 16px 34px;
+}
+
+.parts h2 {
+  margin: 6px 0;
+}
+
+.part {
+  display: flex;
+  align-items: baseline;
+  gap: 10px;
+  width: 100%;
+  padding: 7px 2px;
+  border: 0;
+  border-top: 1px solid var(--rule);
+  background: none;
+  text-align: left;
+}
+
+.part b {
+  font-family: var(--han);
+  font-size: 19px;
+  font-weight: 500;
+  white-space: nowrap;
+}
+
+.part span {
+  font-size: 15px;
+}

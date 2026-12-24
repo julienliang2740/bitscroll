@@ -1,0 +1,60 @@
+.cover-bar {
+  grid-area: bar;
+  position: relative;
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 10px 16px 11px;
+  background: var(--cover);
+  color: var(--on-cover);
+}
+
+/* The binding thread. */
+.cover-bar::after {
+  content: '';
+  position: absolute;
+  inset: auto 0 3px;
+  border-bottom: 1px dashed var(--on-cover);
+  opacity: 0.45;
+}
+
+.title-slip {
+  display: flex;
+  align-items: baseline;
+  gap: 9px;
+  min-width: 0;
+  padding: 5px 10px 6px;
+  border: 0;
+  border-radius: 2px;
+  background: var(--on-cover);
+  color: var(--on-slip);
+  text-align: left;
+}
+
+.title-slip-book {
+  font-family: var(--han);
+  font-size: 19px;
+  font-weight: 900;
+  letter-spacing: 0.08em;
+  white-space: nowrap;
+}
+
+.title-slip-place {
+  min-width: 0;
+  overflow: hidden;
+  font-size: 13.5px;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.title-slip-arrow {
+  font-size: 12px;
+  opacity: 0.7;
+}
+
+.brand {
+  margin-left: auto;
+  font-size: 15px;
+  white-space: nowrap;
+  opacity: 0.9;
+}

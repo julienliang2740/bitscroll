@@ -1,0 +1,24 @@
+.display-toggles {
+  grid-area: toggles;
+  display: flex;
+  gap: 5px;
+  padding: 9px 16px;
+  overflow-x: auto;
+  border-bottom: 1px solid var(--rule);
+}
+
+.toggle {
+  padding: 4px 10px 5px;
+  border: 1px solid var(--rule);
+  border-radius: 99px;
+  background: transparent;
+  color: var(--ink-2);
+  font-size: 13.5px;
+  white-space: nowrap;
+}
+
+.toggle[aria-pressed='true'] {
+  border-color: var(--indigo);
+  background: var(--wash);
+  color: var(--ink);
+}
