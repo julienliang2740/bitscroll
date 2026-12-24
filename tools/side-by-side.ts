@@ -2,7 +2,7 @@ import { mkdir, writeFile } from 'node:fs/promises';
 import { join } from 'node:path';
 import { pathToFileURL } from 'node:url';
 import { chromium, type Browser, type Page } from '@playwright/test';
-import { startServer } from './serve-dist.ts';
+import { startHost, WITH_KIT_BOOKS } from './plain-host.ts';
 
 /**
  * Takes the prototype and the build through the same steps and puts the screens next to each other:
@@ -25,7 +25,6 @@ interface Side {
   character(line: number, character: number): string;
   lineNumber(line: number): string;
   toggle(name: string): string;
-  readonly closePanel: string;
   readonly titleSlip: string;
 }
 
@@ -34,18 +33,16 @@ const prototype: Side = {
   character: (line, character) => `.ln[data-l="${line}"] .c[data-i="${character}"]`,
   lineNumber: (line) => `.ln[data-l="${line}"] .gut`,
   toggle: (name) => `.tg:text-is("${name}")`,
-  closePanel: '#p-close',
   titleSlip: '#open-lib',
 };
 
-const build = (url: string): Side => ({
-  url,
+const build: Side = {
+  url: WITH_KIT_BOOKS,
   character: (line, character) => `.line >> nth=${line} >> .character >> nth=${character}`,
   lineNumber: (line) => `.line >> nth=${line} >> .line-number`,
   toggle: (name) => `.toggle:text-is("${name}")`,
-  closePanel: '.panel .close',
   titleSlip: '.title-slip',
-});
+};
 
 type Step = (page: Page, side: Side) => Promise<void>;
 
@@ -144,7 +141,7 @@ async function compose(page: Page, caption: string, [left, right]: readonly [str
 }
 
 await mkdir(OUT, { recursive: true });
-const server = await startServer();
+const host = await startHost();
 const browser = await chromium.launch();
 const sheet = await browser.newPage();
 const only = process.argv[2] ?? '';
@@ -155,7 +152,7 @@ for (const size of ['phone', 'ipad'] as const) {
     for (const state of Object.keys(STATES)) {
       const name = `${size}-${theme}-${state}`;
       if (!name.includes(only)) continue;
-      const screens = await Promise.all([prototype, build(server.url)].map((side) => shoot(browser, side, size, theme, state)));
+      const screens = await Promise.all([prototype, build].map((side) => shoot(browser, side, size, theme, state)));
       const share = await compose(sheet, name, [screens[0] ?? '', screens[1] ?? '']);
       await sheet.locator('canvas').screenshot({ path: join(OUT, `${name}.png`) });
       files.push(`${name}.png`);
@@ -167,4 +164,4 @@ for (const size of ['phone', 'ipad'] as const) {
 const figures = files.map((file) => `<h2>${file}</h2><img src="${file}" alt="" style="max-width:100%">`);
 await writeFile(join(OUT, 'index.html'), `<!doctype html><meta charset="utf-8"><title>Side by side</title>${figures.join('\n')}`);
 await browser.close();
-server.close();
+host.close();

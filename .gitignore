@@ -1,5 +1,6 @@
 node_modules/
 dist/
+dist-kit/
 proof/
 test-results/
 playwright-report/

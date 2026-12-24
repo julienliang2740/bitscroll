@@ -14,9 +14,9 @@
     "typecheck": "tsc -p src/core && tsc -p src/ui && tsc -p tools && tsc -p tests && tsc -p e2e && tsc -p .",
     "test": "vitest run",
     "check-books": "node tools/check-books.ts",
-    "e2e": "playwright test",
-    "side-by-side": "npm run build && node tools/side-by-side.ts",
-    "check": "npm run lint && npm run typecheck && npm test && npm run check-books && npm run build && npm run e2e"
+    "e2e": "npm run build && vite build --mode kit --logLevel warn && playwright test",
+    "side-by-side": "vite build --mode kit --logLevel warn && node tools/side-by-side.ts",
+    "check": "npm run lint && npm run typecheck && npm test && npm run check-books && npm run e2e"
   },
   "dependencies": {
     "preact": "^11.3.0"

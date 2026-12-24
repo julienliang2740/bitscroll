@@ -68,7 +68,7 @@ const effectHooks = {
 };
 
 export default defineConfig(
-  globalIgnores(['dist/', 'proof/', 'judou-kit/', 'test-results/', 'playwright-report/']),
+  globalIgnores(['dist/', 'dist-kit/', 'proof/', 'judou-kit/', 'test-results/', 'playwright-report/']),
   {
     linterOptions: { noInlineConfig: true, reportUnusedDisableDirectives: 'error' },
   },

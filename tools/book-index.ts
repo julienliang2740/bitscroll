@@ -1,15 +1,15 @@
 import type { Plugin } from 'vite';
-import { BOOKS, readBookFolder } from './book-folder.ts';
+import { readBookFolder } from './book-folder.ts';
 
 const NAME = 'virtual:book-index';
 const RESOLVED = `\0${NAME}`;
 
 /**
- * Gives the app its library as `virtual:book-index`, made from the files in public/books each time
+ * Gives the app its library as `virtual:book-index`, made from the book files in a folder each time
  * the app is built. A build stops at the first folder that check-books would refuse. While
  * developing, problems are printed instead and the page reloads when a book changes.
  */
-export function bookIndex(): Plugin {
+export function bookIndex(folder: string): Plugin {
   let building = false;
   return {
     name: 'book-index',
@@ -21,9 +21,9 @@ export function bookIndex(): Plugin {
     },
     load(id) {
       if (id !== RESOLVED) return undefined;
-      const { listings, problems } = readBookFolder(BOOKS);
+      const { listings, problems } = readBookFolder(folder);
       if (problems.length > 0) {
-        const report = `Problems in public/books:\n${problems.join('\n')}`;
+        const report = `Problems in ${folder}:\n${problems.join('\n')}`;
         if (building) this.error(report);
         this.warn(report);
       }
@@ -31,7 +31,7 @@ export function bookIndex(): Plugin {
     },
     configureServer(server) {
       server.watcher.on('all', (_event, path) => {
-        if (!path.startsWith(BOOKS)) return;
+        if (!path.startsWith(folder)) return;
         const index = server.moduleGraph.getModuleById(RESOLVED);
         if (index !== undefined) server.moduleGraph.invalidateModule(index);
         server.ws.send({ type: 'full-reload' });
