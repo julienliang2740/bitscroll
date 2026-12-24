@@ -9,8 +9,8 @@ test('the library lists every book in public/books, and nothing else', async ({ 
   await expect(reader.library.locator('.library-title b')).toHaveText(listings.map(({ title }) => title.zh));
 });
 
-for (const { id, title, chapters } of listings) {
-  test(`every chapter of ${title.en ?? id} opens at its address, without errors or sideways scrolling`, async ({ reader, page }) => {
+for (const { id, chapters } of listings) {
+  test(`every chapter of ${id} opens at its address, without errors or sideways scrolling`, async ({ reader, page }) => {
     const errors: string[] = [];
     page.on('pageerror', (error) => errors.push(error.message));
     for (const chapter of chapters) {
