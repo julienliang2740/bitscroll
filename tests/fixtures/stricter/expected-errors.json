@@ -1,0 +1,171 @@
+{
+  "format-missing.json": {
+    "errors": [
+      "Book \"format\" must be \"judou/1\"."
+    ],
+    "stillLoads": true
+  },
+  "format-other.json": {
+    "errors": [
+      "Book \"format\" must be \"judou/1\"."
+    ],
+    "stillLoads": true
+  },
+  "book-id-missing.json": {
+    "errors": [
+      "Book \"id\" must be letters and digits only."
+    ],
+    "stillLoads": true
+  },
+  "book-title-missing.json": {
+    "errors": [
+      "Book \"title\" needs a \"zh\"."
+    ],
+    "stillLoads": true
+  },
+  "book-title-without-zh.json": {
+    "errors": [
+      "Book \"title\" needs a \"zh\"."
+    ],
+    "stillLoads": true
+  },
+  "chapters-empty.json": {
+    "errors": [
+      "Book \"chapters\" needs at least one chapter."
+    ],
+    "stillLoads": false
+  },
+  "chapter-title-without-zh.json": {
+    "errors": [
+      "Chapter 1: \"title\" needs a \"zh\"."
+    ],
+    "stillLoads": true
+  },
+  "chapter-without-lines.json": {
+    "errors": [
+      "Chapter 1: \"lines\" needs at least one line.",
+      "Chapter 2: \"lines\" needs at least one line."
+    ],
+    "stillLoads": true
+  },
+  "chapter-id-missing.json": {
+    "errors": [
+      "Chapter 2: \"id\" is missing."
+    ],
+    "stillLoads": true
+  },
+  "chapter-id-repeated.json": {
+    "errors": [
+      "Chapter 2: \"id\" is \"a\", and an earlier chapter has that id."
+    ],
+    "stillLoads": true
+  },
+  "line-without-text.json": {
+    "errors": [
+      "Chapter 1, line 2: \"text\" is missing.",
+      "Chapter 1, line 3: \"text\" is missing.",
+      "Chapter 1, line 4: pinyin has 2 syllables for 3 characters."
+    ],
+    "stillLoads": true
+  },
+  "line-without-characters.json": {
+    "errors": [
+      "Chapter 1, line 1: \"text\" has no Chinese characters in it."
+    ],
+    "stillLoads": true
+  },
+  "simp-punctuation-differs.json": {
+    "errors": [
+      "Chapter 1, line 1: \"simp\" has \",\" where \"text\" has \"，\"."
+    ],
+    "stillLoads": true
+  },
+  "simp-character-for-punctuation.json": {
+    "errors": [
+      "Chapter 1, line 1: \"simp\" has \"道\" where \"text\" has \"，\"."
+    ],
+    "stillLoads": true
+  },
+  "simp-punctuation-for-character.json": {
+    "errors": [
+      "Chapter 1, line 1: \"simp\" has \"，\" where \"text\" has \"道\"."
+    ],
+    "stillLoads": true
+  },
+  "hexagram.json": {
+    "errors": [
+      "Chapter 1: \"hexagram\" must be six digits, each 0 or 1.",
+      "Chapter 2: \"hexagram\" must be six digits, each 0 or 1.",
+      "Chapter 3: \"hexagram\" must be six digits, each 0 or 1."
+    ],
+    "stillLoads": true
+  },
+  "note-kind.json": {
+    "errors": [
+      "Chapter 1, line 1: note \"常道\": \"kind\" must be \"word\" or \"phrase\"."
+    ],
+    "stillLoads": true
+  },
+  "note-n.json": {
+    "errors": [
+      "Chapter 1, line 1: note \"道\": \"n\" must be a whole number, 1 or more.",
+      "Chapter 1, line 1: note \"道\": \"n\" must be a whole number, 1 or more.",
+      "Chapter 1, line 1: note \"道\": \"n\" must be a whole number, 1 or more.",
+      "Chapter 1, line 1: note \"道\": \"n\" must be a whole number, 1 or more."
+    ],
+    "stillLoads": true
+  },
+  "note-without-gloss.json": {
+    "errors": [
+      "Chapter 1, line 1: note \"常道\" has no \"gloss\".",
+      "Chapter 1, line 1: note \"可道\" has no \"gloss\"."
+    ],
+    "stillLoads": true
+  },
+  "note-without-at.json": {
+    "errors": [
+      "Chapter 1, line 1: note 1 has no \"at\"."
+    ],
+    "stillLoads": true
+  },
+  "glossary-key.json": {
+    "errors": [
+      "Glossary \"道，\" must be Chinese characters only.",
+      "Glossary \"dao\" must be Chinese characters only.",
+      "Glossary \"\" must be Chinese characters only."
+    ],
+    "stillLoads": true
+  },
+  "glossary-entry.json": {
+    "errors": [
+      "Glossary \"道\" has no \"gloss\".",
+      "Glossary \"可\" has no \"gloss\".",
+      "Glossary \"非\": \"kind\" must be \"word\" or \"phrase\"."
+    ],
+    "stillLoads": true
+  },
+  "wrong-shapes.json": {
+    "errors": [
+      "Book \"title\": \"simp\" is empty.",
+      "Book \"glossary\" must be written inside { }.",
+      "Chapter 1: \"title\" must be written inside { }.",
+      "Chapter 1: \"summary\" must be written as text, in quotes.",
+      "Chapter 1, line 1: \"pinyin\" must be written as text, in quotes.",
+      "Chapter 1, line 1: \"gloss\" must be written as text, in quotes.",
+      "Chapter 1, line 1: \"notes\" must be a list, inside [ ].",
+      "Chapter 1, line 2 must be written inside { }.",
+      "Chapter 1, line 3: note 1 must be written inside { }.",
+      "Chapter 1, line 3: note 2: \"at\" must be written as text, in quotes.",
+      "Chapter 2 must be written inside { }.",
+      "Chapter 3: \"id\" must be written as text, in quotes.",
+      "Chapter 3: \"lines\" must be a list, inside [ ]."
+    ],
+    "stillLoads": true
+  },
+  "only-broken-chapters.json": {
+    "errors": [
+      "Chapter 1 must be written inside { }."
+    ],
+    "stillLoads": false
+  }
+}

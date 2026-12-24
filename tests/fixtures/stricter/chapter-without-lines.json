@@ -1,0 +1,22 @@
+{
+  "format": "judou/1",
+  "id": "x",
+  "title": {
+    "zh": "道"
+  },
+  "chapters": [
+    {
+      "id": "1",
+      "title": {
+        "zh": "一"
+      }
+    },
+    {
+      "id": "2",
+      "title": {
+        "zh": "一"
+      },
+      "lines": []
+    }
+  ]
+}

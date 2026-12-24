@@ -1,0 +1,20 @@
+{
+  "format": "judou/1",
+  "id": "x",
+  "title": {
+    "en": "The Way"
+  },
+  "chapters": [
+    {
+      "id": "1",
+      "title": {
+        "zh": "一"
+      },
+      "lines": [
+        {
+          "text": "道可道，非常道。"
+        }
+      ]
+    }
+  ]
+}

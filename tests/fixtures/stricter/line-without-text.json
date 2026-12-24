@@ -1,0 +1,30 @@
+{
+  "format": "judou/1",
+  "id": "x",
+  "title": {
+    "zh": "道"
+  },
+  "chapters": [
+    {
+      "id": "1",
+      "title": {
+        "zh": "一"
+      },
+      "lines": [
+        {
+          "text": "道可道，非常道。"
+        },
+        {
+          "gloss": "no text"
+        },
+        {
+          "text": ""
+        },
+        {
+          "text": "名可名",
+          "pinyin": "míng kě"
+        }
+      ]
+    }
+  ]
+}

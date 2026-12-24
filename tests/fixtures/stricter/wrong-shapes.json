@@ -1,0 +1,49 @@
+{
+  "format": "judou/1",
+  "id": "x",
+  "title": {
+    "zh": "道",
+    "simp": ""
+  },
+  "chapters": [
+    {
+      "id": "1",
+      "title": "一",
+      "lines": [
+        {
+          "text": "道可道，非常道。",
+          "pinyin": [
+            "dào"
+          ],
+          "gloss": 1,
+          "notes": {
+            "at": "道"
+          }
+        },
+        "名可名",
+        {
+          "text": "道可道，非常道。",
+          "notes": [
+            "道",
+            {
+              "at": 7,
+              "gloss": "a"
+            }
+          ]
+        }
+      ],
+      "summary": 5
+    },
+    "二",
+    {
+      "id": 3,
+      "title": {
+        "zh": "一"
+      },
+      "lines": "道"
+    }
+  ],
+  "glossary": [
+    "道"
+  ]
+}
