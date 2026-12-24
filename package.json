@@ -13,8 +13,9 @@
     "lint": "eslint --max-warnings 0 .",
     "typecheck": "tsc -p src/core && tsc -p src/ui && tsc -p tools && tsc -p tests && tsc -p e2e && tsc -p .",
     "test": "vitest run",
+    "check-books": "node tools/check-books.ts",
     "e2e": "playwright test",
-    "check": "npm run lint && npm run typecheck && npm test && npm run build && npm run e2e"
+    "check": "npm run lint && npm run typecheck && npm test && npm run check-books && npm run build && npm run e2e"
   },
   "dependencies": {
     "preact": "^11.3.0"

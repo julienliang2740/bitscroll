@@ -1,0 +1,463 @@
+{
+  "format": "judou/1",
+  "id": "lunyu",
+  "title": {
+    "zh": "論語",
+    "simp": "论语",
+    "pinyin": "Lún Yǔ",
+    "en": "Analects of Confucius"
+  },
+  "attribution": "孔子 Confucius and his students",
+  "glossary": {
+    "曰": "said, says",
+    "而": "and, and yet, but (joins verbs or clauses)",
+    "之": "it, them; also the linking particle: A 之 B means B of A",
+    "不": "not",
+    "亦": "also, too",
+    "乎": "question particle, like a spoken question mark",
+    "也": "particle marking a statement, or a pause after the topic",
+    "矣": "particle marking a completed state or a firm conclusion",
+    "者": "the one who, those who; turns what comes before into a noun",
+    "其": "his, her, its, their; also a mood word, 'surely'",
+    "人": "person, people; other people",
+    "仁": {
+      "gloss": "humaneness, goodness toward others",
+      "note": "The central virtue of the Analects. Confucius never gives it one fixed definition."
+    },
+    "本": "root; foundation",
+    "好": {
+      "gloss": "to be fond of",
+      "note": "Read hào as a verb. The everyday reading hǎo means 'good'."
+    },
+    "鮮": {
+      "gloss": "rare, few",
+      "note": "Read xiǎn. The reading xiān means 'fresh'."
+    },
+    "為": {
+      "gloss": "to be, to act as, to do",
+      "note": "Read wéi as a verb. The reading wèi means 'for, on behalf of'."
+    },
+    "不亦": {
+      "gloss": "is it not … ?",
+      "note": "不亦 X 乎 is a set frame for a rhetorical question: 'Is that not X?' It expects the answer yes."
+    },
+    "君子": {
+      "gloss": "noble person, person of cultivated character",
+      "note": "Literally 'lord's son'. Confucius shifts it from a rank you are born with to a character you earn."
+    },
+    "孝弟": {
+      "gloss": "filial and fraternal",
+      "note": "Good to one's parents (孝) and respectful to elder brothers (弟). 弟 is read tì here and stands for 悌."
+    },
+    "犯上": "to defy one's superiors",
+    "遠": "far, distant",
+    "方": "place, region; direction",
+    "君": "lord, ruler",
+    "子": "son; also Master, a title of respect"
+  },
+  "chapters": [
+    {
+      "id": "1",
+      "title": {
+        "zh": "學而第一",
+        "simp": "学而第一",
+        "en": "Book 1: Xué Ér"
+      },
+      "summary": "Sample: passages 1.1 to 1.3 of the 16 in this book.",
+      "lines": [
+        {
+          "label": "1.1",
+          "text": "子曰：",
+          "simp": "子曰：",
+          "pinyin": "zǐ yuē",
+          "gloss": "The Master said:",
+          "notes": [
+            {
+              "at": "子",
+              "gloss": "the Master",
+              "note": "On its own in the Analects, 子 means Confucius."
+            }
+          ]
+        },
+        {
+          "text": "「學而時習之，不亦說乎？",
+          "simp": "「学而时习之，不亦说乎？",
+          "pinyin": "xué ér shí xí zhī bù yì yuè hū",
+          "gloss": "To learn, and at the right times to practise it: is that not a pleasure?",
+          "notes": [
+            {
+              "at": "學",
+              "gloss": "to learn, to study",
+              "note": "Learning in the Analects is mostly moral and practical: the rites, the Odes, and how to conduct oneself."
+            },
+            {
+              "at": "時",
+              "gloss": "at the right times; regularly",
+              "note": "Early readers take it as 'at the proper season'. Zhu Xi reads it as 'constantly'."
+            },
+            {
+              "at": "習",
+              "gloss": "to practise, to rehearse",
+              "note": "The top of the character is 羽, wings: a young bird trying its wings again and again."
+            },
+            {
+              "at": "時習",
+              "gloss": "to practise at the proper times"
+            },
+            {
+              "at": "學而時習之",
+              "gloss": "to learn and regularly practise it"
+            },
+            {
+              "at": "說",
+              "gloss": "pleased, glad",
+              "note": "Read yuè here. It is the old way of writing 悅. The everyday reading shuō means 'to speak'."
+            },
+            {
+              "at": "不亦說乎",
+              "gloss": "is that not a pleasure?"
+            }
+          ]
+        },
+        {
+          "text": "有朋自遠方來，不亦樂乎？",
+          "simp": "有朋自远方来，不亦乐乎？",
+          "pinyin": "yǒu péng zì yuǎn fāng lái bù yì lè hū",
+          "gloss": "To have friends come from far away: is that not a joy?",
+          "notes": [
+            {
+              "at": "有",
+              "gloss": "there is, to have"
+            },
+            {
+              "at": "朋",
+              "gloss": "friend, companion",
+              "note": "An old commentary says those who study under the same teacher are 朋."
+            },
+            {
+              "at": "有朋",
+              "gloss": "to have friends"
+            },
+            {
+              "at": "自",
+              "gloss": "from"
+            },
+            {
+              "at": "遠方",
+              "gloss": "a distant place"
+            },
+            {
+              "at": "來",
+              "gloss": "to come"
+            },
+            {
+              "at": "自遠方來",
+              "gloss": "come from far away"
+            },
+            {
+              "at": "有朋自遠方來",
+              "gloss": "to have friends come from far away"
+            },
+            {
+              "at": "樂",
+              "gloss": "joy, delight",
+              "note": "Read lè, 'joy'. The other reading, yuè, means 'music'. Commentators contrast the inward pleasure of 說 with the shared joy of 樂."
+            },
+            {
+              "at": "不亦樂乎",
+              "gloss": "is that not a joy?"
+            }
+          ]
+        },
+        {
+          "text": "人不知而不慍，不亦君子乎？」",
+          "simp": "人不知而不愠，不亦君子乎？」",
+          "pinyin": "rén bù zhī ér bù yùn bù yì jūn zǐ hū",
+          "gloss": "To go unrecognised and feel no resentment: is that not the mark of a noble person?",
+          "notes": [
+            {
+              "at": "知",
+              "gloss": "to know; here, to recognise one's worth"
+            },
+            {
+              "at": "人不知",
+              "gloss": "others do not recognise you"
+            },
+            {
+              "at": "慍",
+              "gloss": "to feel resentment, to sulk"
+            },
+            {
+              "at": "不慍",
+              "gloss": "without resentment"
+            },
+            {
+              "at": "人不知而不慍",
+              "gloss": "unrecognised by others, yet not resentful"
+            },
+            {
+              "at": "不亦君子乎",
+              "gloss": "is that not being a noble person?"
+            }
+          ]
+        },
+        {
+          "label": "1.2",
+          "text": "有子曰：",
+          "simp": "有子曰：",
+          "pinyin": "yǒu zǐ yuē",
+          "gloss": "Master You said:",
+          "notes": [
+            {
+              "at": "有",
+              "gloss": "You (a surname here)"
+            },
+            {
+              "at": "子",
+              "gloss": "Master (a title of respect)"
+            },
+            {
+              "at": "有子",
+              "gloss": "Master You (You Ruo), a disciple of Confucius",
+              "note": "Only a few disciples get the title 子 in the Analects, which suggests his own students helped compile it."
+            }
+          ]
+        },
+        {
+          "text": "「其為人也孝弟，而好犯上者，鮮矣；",
+          "simp": "「其为人也孝弟，而好犯上者，鲜矣；",
+          "pinyin": "qí wéi rén yě xiào tì ér hào fàn shàng zhě xiǎn yǐ",
+          "gloss": "Those who are filial and fraternal by character, yet fond of defying their superiors, are rare;",
+          "notes": [
+            {
+              "at": "為人",
+              "gloss": "to conduct oneself as a person; one's character"
+            },
+            {
+              "at": "其為人也",
+              "gloss": "as for his character",
+              "note": "也 marks the topic and pauses before the comment."
+            },
+            {
+              "at": "孝",
+              "gloss": "devotion to one's parents"
+            },
+            {
+              "at": "弟",
+              "gloss": "respect for elder brothers",
+              "note": "Read tì, standing for 悌. Its everyday reading is dì, 'younger brother'."
+            },
+            {
+              "at": "其為人也孝弟",
+              "gloss": "one whose character is filial and fraternal"
+            },
+            {
+              "at": "犯",
+              "gloss": "to offend against, to defy"
+            },
+            {
+              "at": "上",
+              "gloss": "superiors, those above"
+            },
+            {
+              "at": "好犯上",
+              "gloss": "fond of defying superiors"
+            },
+            {
+              "at": "而好犯上者",
+              "gloss": "yet who is fond of defying superiors"
+            },
+            {
+              "at": "鮮矣",
+              "gloss": "is rare indeed"
+            }
+          ]
+        },
+        {
+          "text": "不好犯上，而好作亂者，未之有也。",
+          "simp": "不好犯上，而好作乱者，未之有也。",
+          "pinyin": "bù hào fàn shàng ér hào zuò luàn zhě wèi zhī yǒu yě",
+          "gloss": "there has never been one who dislikes defying superiors yet is fond of stirring up disorder.",
+          "notes": [
+            {
+              "at": "犯",
+              "gloss": "to offend against, to defy"
+            },
+            {
+              "at": "上",
+              "gloss": "superiors, those above"
+            },
+            {
+              "at": "不好犯上",
+              "gloss": "not fond of defying superiors"
+            },
+            {
+              "at": "作",
+              "gloss": "to make, to start"
+            },
+            {
+              "at": "亂",
+              "gloss": "disorder, chaos"
+            },
+            {
+              "at": "作亂",
+              "gloss": "to stir up disorder, to rebel"
+            },
+            {
+              "at": "而好作亂者",
+              "gloss": "yet who is fond of stirring up disorder"
+            },
+            {
+              "at": "未",
+              "gloss": "not yet, never"
+            },
+            {
+              "at": "有",
+              "gloss": "there is, to exist"
+            },
+            {
+              "at": "未之有也",
+              "gloss": "there has never been such a one",
+              "note": "In a negative sentence a pronoun object moves in front of the verb: 未之有 for 未有之. Here 之 means that kind of person."
+            }
+          ]
+        },
+        {
+          "text": "君子務本，本立而道生。",
+          "simp": "君子务本，本立而道生。",
+          "pinyin": "jūn zǐ wù běn běn lì ér dào shēng",
+          "gloss": "The noble person attends to the root; once the root is set, the Way grows.",
+          "notes": [
+            {
+              "at": "務",
+              "gloss": "to devote effort to, to attend to"
+            },
+            {
+              "at": "務本",
+              "gloss": "to attend to the root"
+            },
+            {
+              "at": "君子務本",
+              "gloss": "the noble person attends to the root"
+            },
+            {
+              "at": "立",
+              "gloss": "to stand, to be established"
+            },
+            {
+              "at": "本立",
+              "gloss": "the root is established"
+            },
+            {
+              "at": "道",
+              "gloss": "the Way, the right course"
+            },
+            {
+              "at": "生",
+              "gloss": "to be born, to grow"
+            },
+            {
+              "at": "道生",
+              "gloss": "the Way comes to life"
+            },
+            {
+              "at": "本立而道生",
+              "gloss": "once the root is established, the Way grows"
+            }
+          ]
+        },
+        {
+          "text": "孝弟也者，其為仁之本與！」",
+          "simp": "孝弟也者，其为仁之本与！」",
+          "pinyin": "xiào tì yě zhě qí wéi rén zhī běn yú",
+          "gloss": "Filial and fraternal conduct: surely that is the root of humaneness!",
+          "notes": [
+            {
+              "at": "孝",
+              "gloss": "devotion to one's parents"
+            },
+            {
+              "at": "弟",
+              "gloss": "respect for elder brothers",
+              "note": "Read tì, standing for 悌."
+            },
+            {
+              "at": "也者",
+              "gloss": "as for … (sets up the topic)",
+              "note": "也者 after a term marks it as the thing about to be defined."
+            },
+            {
+              "at": "孝弟也者",
+              "gloss": "as for filial and fraternal conduct"
+            },
+            {
+              "at": "仁之本",
+              "gloss": "the root of humaneness"
+            },
+            {
+              "at": "與",
+              "gloss": "surely … ! (closing particle)",
+              "note": "Read yú at the end of a sentence, later written 歟. It softens a claim into 'surely it is'. The everyday reading yǔ means 'and, with'."
+            },
+            {
+              "at": "其為仁之本與",
+              "gloss": "surely this is the root of humaneness!",
+              "note": "Zhu Xi groups 為仁 together: 'the root of practising humaneness'. For him humaneness itself is the deeper root."
+            }
+          ]
+        },
+        {
+          "label": "1.3",
+          "text": "子曰：「巧言令色，鮮矣仁！」",
+          "simp": "子曰：「巧言令色，鲜矣仁！」",
+          "pinyin": "zǐ yuē qiǎo yán lìng sè xiǎn yǐ rén",
+          "gloss": "The Master said: Smooth talk and an ingratiating face: rarely is there humaneness in these!",
+          "notes": [
+            {
+              "at": "子",
+              "gloss": "the Master"
+            },
+            {
+              "at": "子曰",
+              "gloss": "the Master said"
+            },
+            {
+              "at": "巧",
+              "gloss": "clever, artful"
+            },
+            {
+              "at": "言",
+              "gloss": "words, speech"
+            },
+            {
+              "at": "巧言",
+              "gloss": "clever words, smooth talk"
+            },
+            {
+              "at": "令",
+              "gloss": "fine, pleasing",
+              "note": "An adjective here. More often 令 is the verb 'to order'."
+            },
+            {
+              "at": "色",
+              "gloss": "facial expression, countenance"
+            },
+            {
+              "at": "令色",
+              "gloss": "an ingratiating expression"
+            },
+            {
+              "at": "巧言令色",
+              "gloss": "smooth talk and an ingratiating face"
+            },
+            {
+              "at": "鮮矣仁",
+              "gloss": "rare indeed is humaneness",
+              "note": "Inverted for emphasis. The plain order would be 仁鮮矣."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
