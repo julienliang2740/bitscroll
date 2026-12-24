@@ -32,7 +32,7 @@ describe("the kit's books", () => {
     expect(listings.find(({ id }) => id === 'daodejing')).toEqual({
       id: 'daodejing',
       title: { zh: '道德經', simp: '道德经', pinyin: 'Dào Dé Jīng', en: 'Tao Te Ching' },
-      about: { simplifiedOnly: false },
+      about: { simplifiedOnly: false, translated: true },
       chapters: [
         { id: '1', title: { zh: '第一章', en: 'Chapter 1' } },
         { id: '8', title: { zh: '第八章', en: 'Chapter 8' } },

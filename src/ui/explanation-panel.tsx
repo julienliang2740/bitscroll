@@ -105,9 +105,11 @@ function LadderRung({ rung, line, glossLanguage, isActive, selection, simplified
           <span class="rung-pinyin">{line.pinyin.slice(rung.start, rung.end).join(' ')}</span>
         </span>
         {rung.gloss === undefined ? (
-          <span class="rung-gloss">
-            <span class="is-missing">{nothing}</span>
-          </span>
+          rung.note === undefined && (
+            <span class="rung-gloss">
+              <span class="is-missing">{nothing}</span>
+            </span>
+          )
         ) : (
           <span class="rung-gloss" lang={glossLanguage}>
             {rung.gloss}

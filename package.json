@@ -13,6 +13,7 @@
     "lint": "eslint --max-warnings 0 .",
     "typecheck": "tsc -p src/core && tsc -p src/ui && tsc -p tools && tsc -p tests && tsc -p e2e && tsc -p .",
     "test": "vitest run",
+    "public-edition": "node tools/public-edition.ts",
     "check-books": "node tools/check-books.ts",
     "e2e": "npm run build && vite build --mode kit --logLevel warn && playwright test",
     "side-by-side": "vite build --mode kit --logLevel warn && node tools/side-by-side.ts",

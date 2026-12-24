@@ -18,6 +18,8 @@ export interface Title {
 export interface About {
   /** Is the text itself in simplified script, with no traditional version? */
   readonly simplifiedOnly: boolean;
+  /** Does any line have a translation? */
+  readonly translated: boolean;
   /** The language of its explanations, as a language tag. */
   readonly glossLanguage: string | undefined;
   /** Where its text and explanations come from. */
@@ -93,9 +95,9 @@ export class Book {
     const id = readBookId(fields);
     const title = readTitle(fields, id);
     fields.text('attribution');
-    const about = readAbout(fields, format);
     const glossary = readGlossary(fields.object('glossary'), format, report);
     const chapters = readChapters(raw['chapters'], glossary, format, report);
+    const about = readAbout(fields, format, chapters);
     if (raw['chapters'].length === 0) fields.report.add('"chapters" needs at least one chapter.');
 
     const book = chapters.length === 0 ? null : new Book(format, { id, title, about }, chapters, fields);
@@ -138,8 +140,8 @@ function readTitle(fields: Fields, fallback: string): Title {
   };
 }
 
-function readAbout(fields: Fields, format: Format): About {
-  if (!format.describesItself) return { simplifiedOnly: false, glossLanguage: undefined, credit: undefined };
+function readAbout(fields: Fields, format: Format, chapters: readonly SourcedChapter[]): About {
+  if (!format.describesItself) return { simplifiedOnly: false, translated: true, glossLanguage: undefined, credit: undefined };
   const script = fields.raw('script');
   if (script !== undefined && script !== 'simplified' && script !== 'traditional') {
     fields.report.add('"script" must be "simplified" or "traditional".');
@@ -148,6 +150,7 @@ function readAbout(fields: Fields, format: Format): About {
   const language = fields.text('gloss_lang');
   return {
     simplifiedOnly,
+    translated: chapters.some(({ chapter }) => chapter.lines.some((line) => line.gloss !== undefined)),
     glossLanguage: language === 'zh' && simplifiedOnly ? 'zh-Hans' : language,
     credit: fields.text('credit'),
   };

@@ -5,3 +5,6 @@ proof/
 test-results/
 playwright-report/
 /judou-kit.zip
+
+# Originals that may not be published. The site gets what tools/public-edition.ts makes of them.
+private/

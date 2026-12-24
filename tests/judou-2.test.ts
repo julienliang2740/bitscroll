@@ -31,7 +31,7 @@ describe('a judou/2 book', () => {
   });
 
   test('says what it is', () => {
-    expect(book.about).toEqual({ simplifiedOnly: true, glossLanguage: 'zh-Hans', credit: '测试用书，出处写在这里。' });
+    expect(book.about).toEqual({ simplifiedOnly: true, translated: true, glossLanguage: 'zh-Hans', credit: '测试用书，出处写在这里。' });
     expect(book.chapters[0]?.title).toMatchObject({ short: '一', pinyin: 'dì yī guà' });
   });
 
@@ -48,6 +48,6 @@ describe('a judou/2 book', () => {
 test('the same fields in a judou/1 book are ignored, as its spec says of unknown fields', () => {
   const raw = readJson(PATH);
   const first = Book.check({ ...(isObject(raw) ? raw : {}), format: 'judou/1', glossary: {} }).book;
-  expect(first?.about).toEqual({ simplifiedOnly: false, glossLanguage: undefined, credit: undefined });
+  expect(first?.about).toEqual({ simplifiedOnly: false, translated: true, glossLanguage: undefined, credit: undefined });
   expect(first?.chapters[0]?.lines[0]?.spans.map(({ gloss }) => gloss)).toEqual(['可以说']);
 });

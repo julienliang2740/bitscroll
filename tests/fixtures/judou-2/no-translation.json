@@ -1,0 +1,27 @@
+{
+  "format": "judou/2",
+  "id": "wu",
+  "script": "simplified",
+  "gloss_lang": "zh",
+  "title": {
+    "zh": "无译文"
+  },
+  "credit": "出处。",
+  "chapters": [
+    {
+      "id": "1",
+      "title": {
+        "zh": "一"
+      },
+      "lines": [
+        {
+          "text": "道可道。",
+          "note": "整行的说明。"
+        },
+        {
+          "text": "非常道。"
+        }
+      ]
+    }
+  ]
+}

@@ -31,6 +31,11 @@ A book is in one of two formats: `judou/1`, described in [`judou-kit/format/SPEC
 
 To try a file without adding it, open the library in the app and choose **Open a book file (.json)**.
 
+
+### The I Ching
+
+`public/books/yijing.json` is a public edition: the owner's original without the wording of the printed translation it was made from. Do not edit it by hand. The original is `private/yijing.json`, which Git ignores, so keep a copy of it somewhere safe. After changing it, run `npm run public-edition`. What is left out, and why, is at the top of [`tools/public-edition.ts`](tools/public-edition.ts).
+
 ## Put it online
 
 The build works from any path on any static host. On Cloudflare Pages, enter:

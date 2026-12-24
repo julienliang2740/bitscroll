@@ -32,5 +32,9 @@
       "Book \"credit\" must be written as text, in quotes."
     ],
     "stillLoads": true
+  },
+  "no-translation.json": {
+    "errors": [],
+    "stillLoads": true
   }
 }

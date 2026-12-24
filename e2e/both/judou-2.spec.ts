@@ -59,3 +59,16 @@ test('axe finds nothing, and nothing scrolls sideways at 320px', async ({ reader
     expect(await area.evaluate((element) => element.scrollWidth - element.clientWidth)).toBe(0);
   }
 });
+
+test('a book without translations offers no Translation button, and a line’s note stands alone', async ({ reader }) => {
+  await expect(reader.toggle('Translation')).toBeVisible();
+  await reader.slip.tap();
+  await reader.openFile('tests/fixtures/judou-2/no-translation.json');
+  await expect(reader.chapterTitle).toHaveText('一');
+  await expect(reader.toggle('Translation')).toHaveCount(0);
+  await reader.lineNumber(1).tap();
+  await expect(reader.activeRung).toContainText('整行的说明。');
+  await expect(reader.activeRung).not.toContainText('No note yet.');
+  await reader.lineNumber(2).tap();
+  await expect(reader.activeRung).toContainText('No note yet.');
+});

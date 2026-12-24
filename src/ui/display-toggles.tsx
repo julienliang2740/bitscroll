@@ -1,3 +1,4 @@
+import type { About } from '../core/book.ts';
 import type { Display, Prefs } from '../core/prefs.ts';
 import type { Dispatch } from './dispatch.ts';
 
@@ -10,15 +11,20 @@ const TOGGLES: readonly { readonly display: keyof Display; readonly label: strin
 
 interface Props {
   readonly prefs: Prefs;
-  /** The book has one script, so there is nothing to switch. */
-  readonly simplifiedOnly: boolean;
+  readonly about: About;
   readonly dispatch: Dispatch;
 }
 
-export function DisplayToggles({ prefs, simplifiedOnly, dispatch }: Props) {
+/** A switch that would do nothing in this book is not offered. */
+function isUseful(display: keyof Display, { simplifiedOnly, translated }: About): boolean {
+  if (display === 'simplified') return !simplifiedOnly;
+  return display !== 'translation' || translated;
+}
+
+export function DisplayToggles({ prefs, about, dispatch }: Props) {
   return (
     <section class="display-toggles" aria-label="Display options">
-      {TOGGLES.filter(({ display }) => display !== 'simplified' || !simplifiedOnly).map(({ display, label }) => (
+      {TOGGLES.filter(({ display }) => isUseful(display, about)).map(({ display, label }) => (
         <button
           key={display}
           class="toggle"
