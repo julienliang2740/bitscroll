@@ -45,3 +45,10 @@ function toRung({ level, start, end, gloss, note }: Span): Rung {
 function width({ start, end }: { readonly start: number; readonly end: number }): number {
   return end - start;
 }
+
+/** The short label for a character under the pointer: its pinyin and its own gloss, or failing that a word's or phrase's. */
+export function preview(line: Line, character: number): string {
+  const [first, second] = ladder(line, character);
+  const wider = second?.level === 'line' ? undefined : second?.gloss;
+  return [line.pinyin[character], first?.gloss ?? wider].filter((part) => part !== undefined).join(' · ');
+}

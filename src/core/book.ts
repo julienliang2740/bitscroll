@@ -163,3 +163,8 @@ function readHexagram(fields: Fields): string | undefined {
   fields.report.add('"hexagram" must be six digits, each 0 or 1.');
   return undefined;
 }
+
+/** A title in the script being shown. A title with no simplified form stays as it is. */
+export function chineseTitle(title: Title, simplified: boolean): string {
+  return (simplified ? title.simp : undefined) ?? title.zh;
+}
