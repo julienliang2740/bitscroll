@@ -1,14 +1,15 @@
-import type { Book, Title } from './book.ts';
+import type { About, Book, Title } from './book.ts';
 
 /** What the library shows of a book before it is loaded. */
 export interface Listing {
   readonly id: string;
   readonly title: Title;
+  readonly about: About;
   readonly chapters: readonly { readonly id: string; readonly title: Title }[];
 }
 
-export function listingOf({ id, title, chapters }: Book): Listing {
-  return { id, title, chapters: chapters.map((chapter) => ({ id: chapter.id, title: chapter.title })) };
+export function listingOf({ id, title, about, chapters }: Book): Listing {
+  return { id, title, about, chapters: chapters.map((chapter) => ({ id: chapter.id, title: chapter.title })) };
 }
 
 /** One place in the library. A book is open once its file has been read. */

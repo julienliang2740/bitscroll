@@ -10,17 +10,18 @@ test('the library lists every book in public/books, and nothing else', async ({ 
 });
 
 for (const { id, chapters } of listings) {
-  test(`every chapter of ${id} opens at its address, without errors or sideways scrolling`, async ({ reader, page }) => {
-    const errors: string[] = [];
-    page.on('pageerror', (error) => errors.push(error.message));
-    for (const chapter of chapters) {
-      await page.goto(`./#${id}-${chapter.id}`);
-      await page.reload();
+  for (const chapter of chapters) {
+    test(`${id}-${chapter.id} opens at its address, without errors or sideways scrolling`, async ({ reader, page }) => {
+      const errors: string[] = [];
+      page.on('pageerror', (error) => errors.push(error.message));
+      await reader.open(`#${id}-${chapter.id}`);
       await expect(reader.chapterTitle).toHaveText(chapter.title.zh);
       await reader.lineNumber(1).tap();
       await expect(reader.activeRung).toBeVisible();
-      expect(await page.getByRole('main').evaluate((main) => main.scrollWidth - main.clientWidth)).toBe(0);
-    }
-    expect(errors).toEqual([]);
-  });
+      for (const area of [page.getByRole('main'), reader.panel]) {
+        expect(await area.evaluate((element) => element.scrollWidth - element.clientWidth)).toBe(0);
+      }
+      expect(errors).toEqual([]);
+    });
+  }
 }

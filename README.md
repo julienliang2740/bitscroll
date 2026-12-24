@@ -27,7 +27,7 @@ npm run dev
 
 Put one file in `public/books/`, named after the book's id: `public/books/yijing.json`. That is all. The library finds it, in order of file name.
 
-The format is `judou/1`, described in [`judou-kit/format/SPEC.md`](judou-kit/format/SPEC.md). Run `npm run check-books` before you commit; a book with a problem does not build.
+A book is in one of two formats: `judou/1`, described in [`judou-kit/format/SPEC.md`](judou-kit/format/SPEC.md), or `judou/2`, described in [`JUDOU-2.md`](JUDOU-2.md). Run `npm run check-books` before you commit; a book with a problem does not build.
 
 To try a file without adding it, open the library in the app and choose **Open a book file (.json)**.
 

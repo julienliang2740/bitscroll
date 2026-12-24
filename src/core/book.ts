@@ -1,7 +1,8 @@
 import { Fields } from './fields.ts';
+import { FALLBACK, FORMAT_PROBLEM, formatCalled, type Format } from './format.ts';
 import { isList, isObject } from './json.ts';
 import { readLine, type Line } from './line.ts';
-import { readGlossary, type Glossary } from './meaning.ts';
+import { joinGlossaries, readGlossary, type Glossary } from './meaning.ts';
 import { Report } from './report.ts';
 
 export interface Title {
@@ -9,6 +10,18 @@ export interface Title {
   readonly simp: string | undefined;
   readonly pinyin: string | undefined;
   readonly en: string | undefined;
+  /** A very short form, for a chapter with no English title. */
+  readonly short: string | undefined;
+}
+
+/** What a book says about itself. A `judou/1` book has no way to say any of it. */
+export interface About {
+  /** Is the text itself in simplified script, with no traditional version? */
+  readonly simplifiedOnly: boolean;
+  /** The language of its explanations, as a language tag. */
+  readonly glossLanguage: string | undefined;
+  /** Where its text and explanations come from. */
+  readonly credit: string | undefined;
 }
 
 export interface Chapter {
@@ -28,20 +41,28 @@ export interface Checked {
   readonly problems: readonly string[];
 }
 
-const FORMAT = 'judou/1';
 const ID = /^[A-Za-z0-9]+$/;
 
 /** A checked book. Checking a file is the only way to get one. */
 export class Book {
   readonly id: string;
   readonly title: Title;
+  readonly about: About;
   readonly chapters: readonly Chapter[];
+  readonly #format: Format;
   readonly #source: Fields;
   readonly #chapterSources: readonly unknown[];
 
-  private constructor(id: string, title: Title, chapters: readonly SourcedChapter[], source: Fields) {
+  private constructor(
+    format: Format,
+    { id, title, about }: Pick<Book, 'id' | 'title' | 'about'>,
+    chapters: readonly SourcedChapter[],
+    source: Fields,
+  ) {
+    this.#format = format;
     this.id = id;
     this.title = title;
+    this.about = about;
     this.chapters = chapters.map(({ chapter }) => chapter);
     this.#chapterSources = chapters.map(({ source }) => source);
     this.#source = source;
@@ -66,24 +87,28 @@ export class Book {
     const report = Report.empty();
     const fields = new Fields(raw, report.inside('Book '));
 
-    if (fields.raw('format') !== FORMAT) fields.report.add(`"format" must be "${FORMAT}".`);
+    const named = formatCalled(fields.raw('format'));
+    if (named === undefined) fields.report.add(FORMAT_PROBLEM);
+    const format = named ?? FALLBACK;
     const id = readBookId(fields);
     const title = readTitle(fields, id);
     fields.text('attribution');
-    const glossary = readGlossary(fields.object('glossary'), report);
-    const chapters = readChapters(raw['chapters'], glossary, report);
+    const about = readAbout(fields, format);
+    const glossary = readGlossary(fields.object('glossary'), format, report);
+    const chapters = readChapters(raw['chapters'], glossary, format, report);
     if (raw['chapters'].length === 0) fields.report.add('"chapters" needs at least one chapter.');
 
-    const book = chapters.length === 0 ? null : new Book(id, title, chapters, fields);
+    const book = chapters.length === 0 ? null : new Book(format, { id, title, about }, chapters, fields);
     return { book, problems: report.problems };
   }
 
   /** A book file holding one chapter of this book, as it was written. */
   chapterFile(chapter: number): string {
+    const chapters = this.#chapterSources.slice(chapter, chapter + 1);
+    if (this.#format.describesItself) return JSON.stringify(this.#source.replacing('chapters', chapters), null, 2);
     const [format, id, title, attribution, glossary] = ['format', 'id', 'title', 'attribution', 'glossary'].map(
       (field) => this.#source.raw(field),
     );
-    const chapters = this.#chapterSources.slice(chapter, chapter + 1);
     return JSON.stringify({ format, id, title, attribution, glossary, chapters }, null, 2);
   }
 }
@@ -109,10 +134,26 @@ function readTitle(fields: Fields, fallback: string): Title {
     simp: title?.raw('simp') === undefined ? undefined : title.requiredText('simp', () => title.report.add('"simp" is empty.')),
     pinyin: title?.text('pinyin'),
     en: title?.text('en'),
+    short: title?.text('short'),
   };
 }
 
-function readChapters(values: readonly unknown[], glossary: Glossary, report: Report): readonly SourcedChapter[] {
+function readAbout(fields: Fields, format: Format): About {
+  if (!format.describesItself) return { simplifiedOnly: false, glossLanguage: undefined, credit: undefined };
+  const script = fields.raw('script');
+  if (script !== undefined && script !== 'simplified' && script !== 'traditional') {
+    fields.report.add('"script" must be "simplified" or "traditional".');
+  }
+  const simplifiedOnly = script === 'simplified';
+  const language = fields.text('gloss_lang');
+  return {
+    simplifiedOnly,
+    glossLanguage: language === 'zh' && simplifiedOnly ? 'zh-Hans' : language,
+    credit: fields.text('credit'),
+  };
+}
+
+function readChapters(values: readonly unknown[], glossary: Glossary, format: Format, report: Report): readonly SourcedChapter[] {
   const written = values.map(writtenId);
   const taken = new Set<string>();
   return values.flatMap((source, index) => {
@@ -121,7 +162,7 @@ function readChapters(values: readonly unknown[], glossary: Glossary, report: Re
     if (fields === undefined) return [];
     const id = readChapterId(fields, index, written, taken);
     taken.add(id);
-    return [{ chapter: readChapter(fields, id, glossary, report), source }];
+    return [{ chapter: readChapter(fields, id, glossary, format, report), source }];
   });
 }
 
@@ -143,16 +184,18 @@ function readChapterId(fields: Fields, index: number, written: readonly (string 
   return String(position);
 }
 
-function readChapter(fields: Fields, id: string, glossary: Glossary, report: Report): Chapter {
+function readChapter(fields: Fields, id: string, shared: Glossary, format: Format, report: Report): Chapter {
   const title = readTitle(fields, id);
   const summary = fields.text('summary');
   const hexagram = readHexagram(fields);
+  const own = format.chapterGlossary ? readGlossary(fields.object('glossary'), format, fields.report) : [];
+  const glossary = joinGlossaries(own, shared);
   const values = fields.list('lines');
   if (values?.length === 0 || fields.raw('lines') === undefined) fields.report.add('"lines" needs at least one line.');
   const lines = (values ?? []).flatMap((value, index) => {
     const number = index + 1;
     const line = Fields.of(value, `Chapter ${id}, line ${number}`, report);
-    return (line === undefined ? undefined : readLine(line, number, glossary)) ?? [];
+    return (line === undefined ? undefined : readLine(line, number, glossary, format)) ?? [];
   });
   return { id, title, summary, hexagram, lines };
 }

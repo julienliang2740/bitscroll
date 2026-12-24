@@ -1,13 +1,13 @@
 {
   "format-missing.json": {
     "errors": [
-      "Book \"format\" must be \"judou/1\"."
+      "Book \"format\" must be \"judou/1\" or \"judou/2\"."
     ],
     "stillLoads": true
   },
   "format-other.json": {
     "errors": [
-      "Book \"format\" must be \"judou/1\"."
+      "Book \"format\" must be \"judou/1\" or \"judou/2\"."
     ],
     "stillLoads": true
   },

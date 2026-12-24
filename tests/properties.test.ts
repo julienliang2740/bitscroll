@@ -29,6 +29,16 @@ describe('for any valid book', () => {
     );
   });
 
+  test('it reads the same as a judou/2 book', async () => {
+    await fc.assert(
+      fc.property(rawBook, (raw) => {
+        const second = Book.check({ ...raw, format: 'judou/2' });
+        expect(second.problems).toEqual([]);
+        expect(second.book?.chapters).toEqual(Book.check(raw).book?.chapters);
+      }),
+    );
+  });
+
   test('every rung contains the tapped character', async () => {
     await forEveryLadder((_line, character, rungs) => {
       expect(rungs.every(({ start, end }) => start <= character && character < end)).toBe(true);

@@ -1,5 +1,6 @@
 import { Fields } from './fields.ts';
-import { readMeaning, type Glossary, type Meaning } from './meaning.ts';
+import type { Format, Kind } from './format.ts';
+import { readMeaning, wantedCharacters, type Glossary, type Meaning } from './meaning.ts';
 import type { Report } from './report.ts';
 import { codePoints, isHan, occurrences } from './text.ts';
 
@@ -7,7 +8,7 @@ import { codePoints, isHan, occurrences } from './text.ts';
 export interface Span extends Meaning {
   readonly start: number;
   readonly end: number;
-  readonly level: 'char' | 'word' | 'phrase';
+  readonly level: 'char' | Kind;
   readonly from: 'note' | 'glossary';
 }
 
@@ -28,7 +29,7 @@ export interface Line {
   readonly label: string | undefined;
 }
 
-export function readLine(fields: Fields, number: number, glossary: Glossary): Line | undefined {
+export function readLine(fields: Fields, number: number, glossary: Glossary, format: Format): Line | undefined {
   const text = readText(fields);
   if (text === undefined) return undefined;
   const characters = text.filter(isHan);
@@ -41,7 +42,7 @@ export function readLine(fields: Fields, number: number, glossary: Glossary): Li
     gloss: fields.text('gloss'),
     note: fields.text('note'),
     label: fields.text('label'),
-    spans: addGlossary(readNotes(fields, characters), characters, glossary),
+    spans: addGlossary(readNotes(fields, characters, format), characters, glossary),
   };
 }
 
@@ -79,10 +80,10 @@ function readPinyin(fields: Fields, characters: readonly string[]): readonly str
   return [];
 }
 
-function readNotes(fields: Fields, characters: readonly string[]): readonly Span[] {
+function readNotes(fields: Fields, characters: readonly string[], format: Format): readonly Span[] {
   const spans: Span[] = [];
   for (const [index, value] of (fields.list('notes') ?? []).entries()) {
-    const span = readNote(value, `note ${index + 1}`, characters, spans, fields.report);
+    const span = readNote(value, `note ${index + 1}`, characters, spans, format, fields.report);
     if (span !== undefined) spans.push(span);
   }
   return spans;
@@ -93,6 +94,7 @@ function readNote(
   position: string,
   characters: readonly string[],
   earlier: readonly Span[],
+  format: Format,
   line: Report,
 ): Span | undefined {
   const note = Fields.of(value, position, line);
@@ -100,7 +102,7 @@ function readNote(
   if (note === undefined || at === undefined) return undefined;
 
   const name = `note "${at}"`;
-  const meaning = readMeaning(value, name, line);
+  const meaning = readMeaning(value, name, format, line);
   if (meaning === undefined) return undefined;
 
   const n = note.raw('n');
@@ -108,7 +110,7 @@ function readNote(
     line.add(`${name}: "n" must be a whole number, 1 or more.`);
     return undefined;
   }
-  const wanted = codePoints(at);
+  const wanted = wantedCharacters(at, format);
   const start = occurrences(characters, wanted)[(n ?? 1) - 1];
   if (start === undefined) {
     line.add(`${name}${n === undefined ? '' : ` (n=${n})`} is not in the text.`);

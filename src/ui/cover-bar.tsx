@@ -9,6 +9,10 @@ interface Props {
   readonly dispatch: Dispatch;
 }
 
+function PlainPlace({ chapter: { id, title } }: Pick<Here, 'chapter'>) {
+  return title.short === undefined ? id : <span lang="zh-Hans">{title.short}</span>;
+}
+
 export function CoverBar({ here: { book, chapter }, simplified, dispatch }: Props) {
   return (
     <header class="cover-bar">
@@ -22,7 +26,7 @@ export function CoverBar({ here: { book, chapter }, simplified, dispatch }: Prop
           {chineseTitle(book.title, simplified)}
         </span>
         <span class="title-slip-place">
-          {book.title.en} · {chapter.title.en ?? chapter.id}
+          {book.title.en} · {chapter.title.en ?? <PlainPlace chapter={chapter} />}
         </span>
         <span class="title-slip-arrow" aria-hidden="true">
           ▾

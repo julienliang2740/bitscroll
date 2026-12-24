@@ -1,0 +1,36 @@
+{
+  "good.json": {
+    "errors": [],
+    "stillLoads": true
+  },
+  "note-kind.json": {
+    "errors": [
+      "Chapter 1, line 1: note \"常道\": \"kind\" must be \"word\", \"phrase\" or \"sentence\"."
+    ],
+    "stillLoads": true
+  },
+  "note-with-punctuation.json": {
+    "errors": [
+      "Chapter 1, line 1: note \"道，可\" (n=2) is not in the text.",
+      "Chapter 1, line 1: note \"，\" is not in the text.",
+      "Chapter 1, line 1: two notes cover \"道，非\" at the same place."
+    ],
+    "stillLoads": true
+  },
+  "glossary.json": {
+    "errors": [
+      "Glossary \"，\" has no Chinese characters in it.",
+      "Chapter 1: Glossary \"。\" has no Chinese characters in it.",
+      "Chapter 1: Glossary \"道\" has no \"gloss\"."
+    ],
+    "stillLoads": true
+  },
+  "script.json": {
+    "errors": [
+      "Book \"script\" must be \"simplified\" or \"traditional\".",
+      "Book \"gloss_lang\" must be written as text, in quotes.",
+      "Book \"credit\" must be written as text, in quotes."
+    ],
+    "stillLoads": true
+  }
+}

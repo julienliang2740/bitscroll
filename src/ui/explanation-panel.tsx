@@ -20,6 +20,7 @@ interface Props {
 export function ExplanationPanel({ here, selected, selection, simplified, dispatch }: Props) {
   const panel = useRef<HTMLElement>(null);
   useStartAtTop(panel, selection);
+  const { glossLanguage } = here.book.about;
 
   return (
     <aside class="panel" ref={panel} aria-label="Explanation" aria-live="polite">
@@ -41,6 +42,7 @@ export function ExplanationPanel({ here, selected, selection, simplified, dispat
                 key={index}
                 rung={rung}
                 line={selected.line}
+                glossLanguage={glossLanguage}
                 isActive={rung === selected.active}
                 selection={selection}
                 simplified={simplified}
@@ -49,7 +51,7 @@ export function ExplanationPanel({ here, selected, selection, simplified, dispat
             ))}
           </ol>
           {selected.anchor === undefined ? (
-            <Parts selected={selected} simplified={simplified} dispatch={dispatch} />
+            <Parts selected={selected} glossLanguage={glossLanguage} simplified={simplified} dispatch={dispatch} />
           ) : (
             <p class="hint">{selected.rungs.length > 1 && 'Tap the same character again to step wider.'}</p>
           )}
@@ -74,19 +76,21 @@ const LEVELS: Readonly<Record<Rung['level'], string>> = {
   char: 'Character',
   word: 'Word',
   phrase: 'Phrase',
+  sentence: 'Sentence',
   line: 'Whole line',
 };
 
 interface RungProps {
   readonly rung: Rung;
   readonly line: Line;
+  readonly glossLanguage: string | undefined;
   readonly isActive: boolean;
   readonly selection: Selection | undefined;
   readonly simplified: boolean;
   readonly onTap: () => void;
 }
 
-function LadderRung({ rung, line, isActive, selection, simplified, onTap }: RungProps) {
+function LadderRung({ rung, line, glossLanguage, isActive, selection, simplified, onTap }: RungProps) {
   const item = useRef<HTMLLIElement>(null);
   useKeepRungInView(item, isActive, selection);
   const nothing = rung.bare ? 'No note for this character alone. See the wider levels below.' : 'No note yet.';
@@ -100,22 +104,44 @@ function LadderRung({ rung, line, isActive, selection, simplified, onTap }: Rung
           </span>
           <span class="rung-pinyin">{line.pinyin.slice(rung.start, rung.end).join(' ')}</span>
         </span>
-        <span class="rung-gloss">{rung.gloss ?? <span class="is-missing">{nothing}</span>}</span>
-        {isActive && rung.note !== undefined && <span class="rung-note">{rung.note}</span>}
+        {rung.gloss === undefined ? (
+          <span class="rung-gloss">
+            <span class="is-missing">{nothing}</span>
+          </span>
+        ) : (
+          <span class="rung-gloss" lang={glossLanguage}>
+            {rung.gloss}
+          </span>
+        )}
+        {isActive && rung.note !== undefined && (
+          <span class="rung-note" lang={glossLanguage}>
+            {rung.note}
+          </span>
+        )}
       </button>
     </li>
   );
 }
 
-function Parts({ selected: { line, parts }, simplified, dispatch }: Pick<Props, 'simplified' | 'dispatch'> & { readonly selected: Selected }) {
+interface PartsProps extends Pick<RungProps, 'glossLanguage' | 'simplified'> {
+  readonly selected: Selected;
+  readonly dispatch: Dispatch;
+}
+
+function Parts({ selected: { line, parts }, glossLanguage, simplified, dispatch }: PartsProps) {
   if (parts.length === 0) return <p class="hint">Tap a character in the line for its own note.</p>;
   return (
     <div class="parts">
       <h2>Parts of this line</h2>
       {parts.map((part) => (
-        <button key={`${part.start}-${part.end}`} class="part" type="button" onClick={() => dispatch({ type: 'choosePart', part })}>
+        <button
+          key={`${part.start}-${part.end}`}
+          class={part.level === 'sentence' ? 'part is-sentence' : 'part'}
+          type="button"
+          onClick={() => dispatch({ type: 'choosePart', part })}
+        >
           <b lang="zh">{charactersOf(line, part, simplified)}</b>
-          <span>{part.gloss}</span>
+          <span lang={glossLanguage}>{part.gloss}</span>
         </button>
       ))}
     </div>

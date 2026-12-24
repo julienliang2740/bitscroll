@@ -17,6 +17,7 @@ export function App({ start }: { readonly start: Reader }) {
   const { prefs, selection } = reader;
   const place = here(reader);
   const selected = selectedIn(reader);
+  const { simplifiedOnly } = place.book.about;
   useAddress(reader, dispatch);
   useCurrentBook(place, dispatch);
   useKeyboard(reader, dispatch);
@@ -25,14 +26,14 @@ export function App({ start }: { readonly start: Reader }) {
   const classes = [
     'app',
     selected && 'has-selection',
-    prefs.simplified && 'is-simplified',
+    (prefs.simplified || simplifiedOnly) && 'is-simplified',
     !prefs.pinyin && 'without-pinyin',
   ].filter(Boolean);
 
   return (
     <div class={classes.join(' ')}>
       <CoverBar here={place} simplified={prefs.simplified} dispatch={dispatch} />
-      <DisplayToggles prefs={prefs} dispatch={dispatch} />
+      <DisplayToggles prefs={prefs} simplifiedOnly={simplifiedOnly} dispatch={dispatch} />
       <ChapterPage
         key={reader.visit}
         here={place}

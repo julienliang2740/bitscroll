@@ -1,0 +1,20 @@
+/* Books explained in Chinese. Last in index.css, because it adjusts what the other files set up for English. */
+[lang='zh-Hans'],
+:is(.library-title b, .library-chapter i)[lang='zh-Hans'] {
+  font-family: var(--han-s);
+}
+
+/* Chinese has no italics. A browser would only slant it. */
+:is(.chapter-summary, .translation)[lang='zh-Hans'] {
+  font-style: normal;
+}
+
+/* A sentence is too long to stand beside its meaning. */
+.part.is-sentence {
+  flex-direction: column;
+  gap: 2px;
+}
+
+.part.is-sentence b {
+  white-space: normal;
+}

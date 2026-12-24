@@ -1,0 +1,89 @@
+{
+  "format": "judou/2",
+  "id": "er",
+  "script": "simplified",
+  "gloss_lang": "zh",
+  "title": {
+    "zh": "第二式",
+    "pinyin": "dì èr shì",
+    "en": "Second Format"
+  },
+  "credit": "测试用书，出处写在这里。",
+  "sources": {
+    "a": {
+      "title": "《甲》"
+    }
+  },
+  "glossary": {
+    "道": "全书的道",
+    "天，地": {
+      "gloss": "全书的天地"
+    },
+    "常": "全书的常"
+  },
+  "chapters": [
+    {
+      "id": "1",
+      "title": {
+        "zh": "第一卦",
+        "pinyin": "dì yī guà",
+        "short": "一"
+      },
+      "summary": "一句提要。",
+      "hexagram": "111000",
+      "glossary": {
+        "道": {
+          "gloss": "本章的道",
+          "src": [
+            {
+              "ref": "a",
+              "quote": "道也"
+            }
+          ]
+        }
+      },
+      "lines": [
+        {
+          "id": "1.1",
+          "label": "卦",
+          "role": "guaci",
+          "text": "“天，地。”道可道，非常道。",
+          "pinyin": "tiān dì dào kě dào fēi cháng dào",
+          "gloss": "整行的译文。",
+          "note": "整行的说明。",
+          "notes": [
+            {
+              "at": "道可道，非常道",
+              "kind": "sentence",
+              "gloss": "一整句的意思。",
+              "note": "一整句的说明。",
+              "src": [
+                {
+                  "ref": "a",
+                  "quote": "句也"
+                }
+              ]
+            },
+            {
+              "at": "可道",
+              "gloss": "可以说",
+              "kind": "word"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "b",
+      "title": {
+        "zh": "后传"
+      },
+      "lines": [
+        {
+          "text": "道",
+          "gloss": "道。"
+        }
+      ]
+    }
+  ]
+}

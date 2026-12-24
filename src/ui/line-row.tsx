@@ -11,6 +11,7 @@ import { hasMouse } from './platform/screen.ts';
 
 interface Props {
   readonly line: Line;
+  readonly glossLanguage: string | undefined;
   readonly index: number;
   /** Set when the selection is in this line. */
   readonly selected: Selected | undefined;
@@ -20,13 +21,13 @@ interface Props {
   readonly dispatch: Dispatch;
 }
 
-export function LineRow({ line, index, selected, selection, prefs, onPreview, dispatch }: Props) {
+export function LineRow({ line, glossLanguage, index, selected, selection, prefs, onPreview, dispatch }: Props) {
   const row = useRef<HTMLLIElement>(null);
   useKeepLineInView(row, selected !== undefined, selection, prefs);
 
   return (
     <li ref={row} class={selected === undefined ? 'line' : 'line is-current'}>
-      {line.label !== undefined && <div class="line-label">{line.label}</div>}
+      {line.label !== undefined && <div class="line-label" lang={glossLanguage}>{line.label}</div>}
       <button
         class="line-number"
         type="button"
@@ -51,7 +52,11 @@ export function LineRow({ line, index, selected, selection, prefs, onPreview, di
             />
           ))}
         </div>
-        {prefs.translation && line.gloss !== undefined && <p class="translation">{line.gloss}</p>}
+        {prefs.translation && line.gloss !== undefined && (
+          <p class="translation" lang={glossLanguage}>
+            {line.gloss}
+          </p>
+        )}
       </div>
     </li>
   );

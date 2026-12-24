@@ -4,7 +4,7 @@ import { Book } from '../src/core/book.ts';
 import { isObject } from '../src/core/json.ts';
 import { fitsSchema, goodBook, readJson, readText } from './support.ts';
 
-const FOLDERS = ['judou-kit/fixtures/invalid', 'tests/fixtures/stricter'];
+const FOLDERS = ['judou-kit/fixtures/invalid', 'tests/fixtures/stricter', 'tests/fixtures/judou-2'];
 const PARSER_WORDING = '<parser message>';
 
 function check(path: string) {
@@ -12,7 +12,7 @@ function check(path: string) {
   return { errors: problems, stillLoads: book !== null };
 }
 
-describe.each(FOLDERS)('broken books in %s', (folder) => {
+describe.each(FOLDERS)('the books in %s', (folder) => {
   const expected = readJson(`${folder}/expected-errors.json`);
   if (!isObject(expected)) throw new Error('expected-errors.json is not an object.');
 

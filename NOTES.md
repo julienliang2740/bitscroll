@@ -6,6 +6,7 @@
 2. **Order of the library.** With no list to keep, books are in order of file name. It happens to match the prototype. More books may call for an order of your choosing, and that needs a place to write it down.
 3. **Google Fonts.** Kept, as `DESIGN.md` asks. It means readers' devices contact Google, the fonts may not load in mainland China, and offline use will need local copies.
 4. **One thing to look at on your iPad.** Open the library, close it, and see whether the title slip keeps a blue outline. The Linux build of Safari's engine draws one because it focuses a button when it is tapped. As far as I know Safari on iPad does not, but I could not try a real one.
+5. **Quotes and warnings in `judou/2`.** The I Ching has 13,212 quotes from the commentaries and 28 warnings about its printed translation. The reader does not show them. The prototype has nothing like them, so how they look is yours to decide.
 
 No golden file looked like a bug. All of them match.
 
@@ -25,6 +26,14 @@ What you can see or hear:
 | The hover preview does not appear when it has nothing to say | The prototype showed an empty label. |
 | Going back or forward closes an open card | Otherwise it covers the chapter you went to. |
 
+Only in a `judou/2` book, which the prototype could not open:
+
+- A step called **Sentence**, new wording for you to approve. Among the parts of a line, a sentence stands above its meaning, not beside it.
+- No Simplified button when the book is in simplified script only.
+- The chapter's pinyin under its title and its short name on the title slip, when it has no English title.
+- Chinese explanations in the simplified font, never in italics.
+- New checker messages: `tests/fixtures/judou-2/expected-errors.json`. `"format" must be "judou/1".` now names both formats.
+
 What the checker does beyond the prototype:
 
 - It reports every problem in the stricter list of `SPEC.md`, and also fields of the wrong kind, such as a number where there should be text. The wording is in `tests/fixtures/stricter/expected-errors.json`.
@@ -42,7 +51,8 @@ The prototype wins in each.
 ## Decisions
 
 - **The name is Bitscroll to readers**, with a capital, and `bitscroll` in the repository, the package and the storage key. The owner confirmed it. What readers see is in `src/ui/brand.ts` and the title in `index.html`.
-- **The draft notice stays as it is.** It is a placeholder, as the sample books are, until the real book files are finished. The owner decided against a notice for each book, so the format needs no new field.
+- **The reader opens `judou/1` and `judou/2`.** The owner's I Ching came in `judou/2`, with no description, so [`JUDOU-2.md`](JUDOU-2.md) was worked out from the file. A `judou/1` book is read exactly as before.
+- **The draft notice is for sample books only.** It was a placeholder until the real book files were finished. A book with a `credit` of its own shows that instead, and the library stops calling itself a sample once every book has one.
 - **Only the checker makes a book.** `Book` can only be made by checking a file. The type has a private field, so an object that looks like a book does not pass for one.
 - **The index is part of the app's code**, not a file in `books/`. It cannot go stale apart from the app, and no book id can collide with it.
 - **A build stops when `check-books` would fail.** While developing, problems are printed and the app still runs.

@@ -25,6 +25,7 @@ export function ChapterPage({ here, chapter, selected, selection, prefs, onRetry
   const [preview, setPreview] = useState<Preview>();
   useSwipe(page, dispatch);
   const { title } = here.chapter;
+  const { glossLanguage, credit } = here.book.about;
 
   return (
     <main class="page" ref={page} tabIndex={-1} aria-busy={here.status === 'waiting'} onScroll={() => setPreview(undefined)}>
@@ -35,8 +36,8 @@ export function ChapterPage({ here, chapter, selected, selection, prefs, onRetry
             <h1 class="chapter-title" lang="zh">
               {chineseTitle(title, prefs.simplified)}
             </h1>
-            <p class="chapter-english">{title.en}</p>
-            {chapter?.summary !== undefined && <p class="chapter-summary">{chapter.summary}</p>}
+            <p class="chapter-english">{title.en ?? title.pinyin}</p>
+            {chapter?.summary !== undefined && <p class="chapter-summary" lang={glossLanguage}>{chapter.summary}</p>}
           </div>
         </header>
         {here.status === 'failed' && <LoadProblem onRetry={onRetry} />}
@@ -50,6 +51,7 @@ export function ChapterPage({ here, chapter, selected, selection, prefs, onRetry
                 <LineRow
                   key={line.number}
                   line={line}
+                  glossLanguage={glossLanguage}
                   index={index}
                   selected={selected?.line === line ? selected : undefined}
                   selection={selection}
@@ -59,7 +61,13 @@ export function ChapterPage({ here, chapter, selected, selection, prefs, onRetry
                 />
               ))}
             </ol>
-            <p class="footer-note">Sample edition. Translations and notes were drafted by Claude for this demo.</p>
+            {credit === undefined ? (
+              <p class="footer-note">Sample edition. Translations and notes were drafted by Claude for this demo.</p>
+            ) : (
+              <p class="footer-note" lang={glossLanguage}>
+                {credit}
+              </p>
+            )}
           </>
         )}
       </div>

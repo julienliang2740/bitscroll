@@ -1,0 +1,30 @@
+{
+  "format": "judou/2",
+  "id": "er",
+  "title": {
+    "zh": "二"
+  },
+  "chapters": [
+    {
+      "id": "1",
+      "title": {
+        "zh": "一"
+      },
+      "lines": [
+        {
+          "text": "道可道，非常道。",
+          "notes": []
+        }
+      ],
+      "glossary": {
+        "。": "b",
+        "道": {
+          "note": "c"
+        }
+      }
+    }
+  ],
+  "glossary": {
+    "，": "a"
+  }
+}

@@ -52,6 +52,11 @@ export class Fields {
     return value === undefined ? undefined : Fields.of(value, `"${field}"`, this.report);
   }
 
+  /** The object as it was written, with one field set to something else. */
+  replacing(field: string, value: unknown): Readonly<Record<string, unknown>> {
+    return { ...this.#object, [field]: value };
+  }
+
   entries(): readonly (readonly [name: string, value: unknown])[] {
     return Object.entries(this.#object);
   }

@@ -5,7 +5,7 @@ Lint, types and tests hold most rules here, and their messages say what to do. T
 - `npm run check` must pass before each commit. Keep commits small.
 - `judou-kit/` is frozen. If something in it looks wrong, write it up in `NOTES.md` and ask.
 - Do not write or change what books say. The translations and notes are drafts waiting for a scholar.
-- Do not change the `judou/1` format. Proposals go in `NOTES.md`.
+- Do not change the `judou/1` or `judou/2` format. Proposals go in `NOTES.md`. What differs between them is in `src/core/format.ts`, and `JUDOU-2.md` describes the second.
 - Use the names in `judou-kit/reference/FEATURE_MAP.md` for components, tests and commits.
 - When the look may have changed, run `npm run side-by-side` and look at the pictures. Only the name should differ.
 - When you make a mistake or are corrected, turn it into a type, a lint rule or a test, not a line in this file.
