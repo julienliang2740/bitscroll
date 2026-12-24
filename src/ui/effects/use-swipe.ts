@@ -1,5 +1,5 @@
 import type { RefObject } from 'preact';
-import { useEffect } from 'preact/hooks';
+import { useLayoutEffect } from 'preact/hooks';
 import type { Dispatch } from '../dispatch.ts';
 
 const FAR = 80;
@@ -8,7 +8,7 @@ const QUICK = 600;
 
 /** A quick sideways swipe on the element turns to the next or previous chapter. */
 export function useSwipe(element: RefObject<HTMLElement | null>, dispatch: Dispatch): void {
-  useEffect(() => {
+  useLayoutEffect(() => {
     const target = element.current;
     if (target === null) return undefined;
     let from: { x: number; y: number; time: number } | undefined;

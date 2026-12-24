@@ -1,10 +1,10 @@
-import { useEffect } from 'preact/hooks';
+import { useLayoutEffect } from 'preact/hooks';
 import { keyAction } from '../../core/keys.ts';
 import type { Reader } from '../../core/reader.ts';
 import type { Dispatch } from '../dispatch.ts';
 
 export function useKeyboard(reader: Reader, dispatch: Dispatch): void {
-  useEffect(() => {
+  useLayoutEffect(() => {
     const press = (event: KeyboardEvent) => {
       if (event.metaKey || event.ctrlKey || event.altKey) return;
       const action = keyAction(reader, event.key);

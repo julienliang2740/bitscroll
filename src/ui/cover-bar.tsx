@@ -15,9 +15,9 @@ export function CoverBar({ here: { book, chapter }, simplified, dispatch }: Prop
       <button
         class="title-slip"
         type="button"
-        aria-label="Choose a book and chapter"
         onClick={() => dispatch({ type: 'openCard', card: 'library' })}
       >
+        <span class="for-screen-readers">Choose a book and chapter</span>
         <span class="title-slip-book" lang="zh">
           {chineseTitle(book.title, simplified)}
         </span>

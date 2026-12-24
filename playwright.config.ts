@@ -19,5 +19,10 @@ export default defineConfig({
       testMatch: ['both/**', 'ipad/**'],
       use: { viewport: { width: 1180, height: 820 }, hasTouch: true, isMobile: true },
     },
+    {
+      name: 'mouse',
+      testMatch: 'mouse/**',
+      use: { viewport: { width: 1280, height: 800 } },
+    },
   ],
 });
