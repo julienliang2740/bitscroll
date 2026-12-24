@@ -43,8 +43,8 @@ test('Simplified shows the simplified text and titles in the simplified font', a
   await reader.toggle('Simplified').tap();
   expect(await reader.text(3)).toBe('无名，天地之始；');
   await expect(reader.slip).toContainText('道德经');
-  await expect(reader.character(3, 1).locator('.glyph')).toHaveCSS('font-family', /^"Noto Serif SC"/);
-  await expect(reader.chapterTitle).toHaveCSS('font-family', /^"Noto Serif SC"/);
+  await expect(reader.character(3, 1).locator('.glyph')).toHaveCSS('font-family', /^"?Noto Serif SC/);
+  await expect(reader.chapterTitle).toHaveCSS('font-family', /^"?Noto Serif SC/);
 });
 
 test('Simplified leaves lines without simplified text as they are', async ({ reader }) => {

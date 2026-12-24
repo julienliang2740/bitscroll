@@ -1,12 +1,15 @@
 import { defineConfig } from '@playwright/test';
 import { ADDRESS } from './tools/serve-dist.ts';
 
+/** Chromium unless asked otherwise. iPhones and iPads run WebKit, so CI goes through everything in both. */
+const browserName = process.env['BROWSER'] === 'webkit' ? 'webkit' : 'chromium';
+
 export default defineConfig({
   testDir: 'e2e',
   fullyParallel: true,
   forbidOnly: true,
   reporter: 'list',
-  use: { baseURL: ADDRESS, trace: 'retain-on-failure' },
+  use: { browserName, baseURL: ADDRESS, trace: 'retain-on-failure' },
   webServer: { command: 'node tools/serve-dist.ts', url: ADDRESS },
   projects: [
     {
