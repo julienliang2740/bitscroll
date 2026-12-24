@@ -2,20 +2,12 @@
 
 ## Questions for you
 
-1. **The name.** You first asked for lowercase, then wrote Bitscroll and left the capitals to me. Readers see **Bitscroll**, like any proper name; the repository, package and storage key are `bitscroll`. To change what readers see, edit `src/ui/brand.ts` and the title in `index.html`.
-2. **The draft notice is the same on every book.** The page says "Sample edition. Translations and notes were drafted by Claude for this demo." even under a book someone opens from their own device, and the library says "three short excerpts" however many there are. I kept both word for word. See the proposal below.
-3. **The footer note says less than the feature map does.** The map says it tells readers to check a scholarly edition. In the prototype only the library says that. I kept the prototype's wording. Should the footer say it too?
-4. **Library titles in simplified script.** `DESIGN.md` says every Chinese string changes font when Simplified is on. In the prototype the library's titles change text but not font. The prototype wins, so that is what I built. Is it what you want?
-5. **A note on a one-character line can never be seen.** The ladder of such a line is only the whole line. For longer lines the checker reports a note that covers everything; for one character neither the prototype nor the list of stricter checks does, so mine stays silent. Should it speak up?
-6. **Order of the library.** With no list to keep, books are in order of file name. It happens to match the prototype. More books may call for an order of your choosing, and that needs a place to write it down.
-7. **Google Fonts.** Kept, as `DESIGN.md` asks. It means readers' devices contact Google, the fonts may not load in mainland China, and offline use will need local copies.
-8. **One thing to look at on your iPad.** Open the library, close it, and see whether the title slip keeps a blue outline. The Linux build of Safari's engine draws one because it focuses a button when it is tapped. As far as I know Safari on iPad does not, but I could not try a real one.
+1. **A note on a one-character line can never be seen.** The ladder of such a line is only the whole line. For longer lines the checker reports a note that covers everything; for one character neither the prototype nor the list of stricter checks does, so mine stays silent. Should it speak up?
+2. **Order of the library.** With no list to keep, books are in order of file name. It happens to match the prototype. More books may call for an order of your choosing, and that needs a place to write it down.
+3. **Google Fonts.** Kept, as `DESIGN.md` asks. It means readers' devices contact Google, the fonts may not load in mainland China, and offline use will need local copies.
+4. **One thing to look at on your iPad.** Open the library, close it, and see whether the title slip keeps a blue outline. The Linux build of Safari's engine draws one because it focuses a button when it is tapped. As far as I know Safari on iPad does not, but I could not try a real one.
 
 No golden file looked like a bug. All of them match.
-
-### Proposal for the format, not built
-
-An optional text field on a book, such as `notice`, shown as the footer note. Each book could then say what it is, a draft or an edition with a named translator, and a book without one would say nothing.
 
 ## Where the build differs from the prototype
 
@@ -44,11 +36,13 @@ What the checker does beyond the prototype:
 
 The prototype wins in each.
 
-- The font of library titles in simplified script: question 4.
+- The font of library titles in simplified script. `DESIGN.md` says it changes with the text. In the prototype it does not, and that is settled: it stays.
 - The text on the title slip is `#1A1D23` in dark too. It is not in the colour table, so it has a token of its own, `--on-slip`.
 
 ## Decisions
 
+- **The name is Bitscroll to readers**, with a capital, and `bitscroll` in the repository, the package and the storage key. The owner confirmed it. What readers see is in `src/ui/brand.ts` and the title in `index.html`.
+- **The draft notice stays as it is.** It is a placeholder, as the sample books are, until the real book files are finished. The owner decided against a notice for each book, so the format needs no new field.
 - **Only the checker makes a book.** `Book` can only be made by checking a file. The type has a private field, so an object that looks like a book does not pass for one.
 - **The index is part of the app's code**, not a file in `books/`. It cannot go stale apart from the app, and no book id can collide with it.
 - **A build stops when `check-books` would fail.** While developing, problems are printed and the app still runs.
