@@ -15,6 +15,7 @@
     "test": "vitest run",
     "check-books": "node tools/check-books.ts",
     "e2e": "playwright test",
+    "side-by-side": "npm run build && node tools/side-by-side.ts",
     "check": "npm run lint && npm run typecheck && npm test && npm run check-books && npm run build && npm run e2e"
   },
   "dependencies": {
