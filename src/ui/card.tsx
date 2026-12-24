@@ -11,7 +11,7 @@ interface Props {
   readonly children: ComponentChildren;
 }
 
-/** A sheet over the page. The dialog fills the screen and is its own backdrop. */
+/** A sheet over the page. The dialog fills the screen and is its own backdrop. The card takes the focus when it opens. */
 export function Card({ title, isOpen, onClose, actions, children }: Props) {
   const dialog = useRef<HTMLDialogElement>(null);
   useModal(dialog, isOpen);
@@ -26,7 +26,7 @@ export function Card({ title, isOpen, onClose, actions, children }: Props) {
       }}
     >
       {isOpen && (
-        <div class="card">
+        <div class="card" tabIndex={-1} autofocus>
           <div class="card-top">
             <h2>{title}</h2>
             {actions}

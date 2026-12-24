@@ -65,7 +65,17 @@ test('focus shows for the keyboard and not for a tap', async ({ reader, page }) 
 test('a card keeps the focus inside, and gives it back when it closes', async ({ reader, page }) => {
   await reader.slip.focus();
   await page.keyboard.press('Enter');
+  await expect(reader.library).toBeVisible();
+  await page.keyboard.press('Tab');
   await expect(reader.library.getByRole('button', { name: 'Close' })).toBeFocused();
+  await expect(reader.library.getByRole('button', { name: 'Close' })).toHaveCSS('outline-style', 'solid');
   await page.keyboard.press('Escape');
   await expect(reader.slip).toBeFocused();
+});
+
+test('a card opened by touch shows no focus outline', async ({ reader }) => {
+  await reader.slip.tap();
+  await expect(reader.library).toBeVisible();
+  await expect(reader.library.locator('.card')).toHaveCSS('outline-style', 'none');
+  await expect(reader.library.getByRole('button', { name: 'Close' })).toHaveCSS('outline-style', 'none');
 });
